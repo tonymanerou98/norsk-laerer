@@ -1,0 +1,1203 @@
+{
+  "no": 5,
+  "title": "Bolig og privatøkonomi",
+  "title_ar": "السكن والاقتصاد الشخصي",
+  "pages": [
+    63,
+    77
+  ],
+  "emoji": "🏠",
+  "theme_ar": "أنواع السكن، الإيجار أم التملك، شراء بيت (قرض، فوائد، مزايدة)، الديون والميزانية، ونصائح للتوفير.",
+  "grammar": [
+    "adjectives",
+    "subordinate"
+  ],
+  "lessons": [
+    {
+      "id": "5.1",
+      "title": "Hvordan bor du?",
+      "title_ar": "كيف تسكن؟",
+      "page": 64,
+      "pageEnd": 67,
+      "emoji": "🏘️",
+      "summary_ar": "ثلاثة أفراد من عائلة واحدة: يوهانّه (22) في غرفة طلابية صغيرة جداً، إيفيند (29) في شقة بثلاث غرف مع شريكته وابنته ويبحث عن شقة أكبر، والوالدان غونهيلد وشتاينار في بيت كبير منفصل خارج المركز. ثم إعلان عن شقة للبيع.",
+      "goals_ar": [
+        "مفردات أنواع السكن",
+        "مطابقة الصفة (en stor / et stort / store)",
+        "både … og / verken … eller",
+        "gjerne – heller – helst"
+      ],
+      "text": [
+        {
+          "no": "Johanne er student og leier en bitteliten hybel, der hun må dele kjøkken og bad med tre andre.",
+          "ar": "يوهانه طالبة وتستأجر غرفة صغيرة جداً، تتقاسم فيها المطبخ والحمّام مع ثلاثة آخرين."
+        },
+        {
+          "no": "Kjøkkenet er alltid fullt av oppvask, men husleien er ganske lav.",
+          "ar": "المطبخ دائماً مليء بالأطباق المتسخة، لكن الإيجار منخفض نسبياً."
+        },
+        {
+          "no": "Eivind bor i en treromsleilighet med samboeren Lina og dattera Nora. Leiligheten er trivelig og ligger sentralt.",
+          "ar": "إيفيند يسكن في شقة من ثلاث غرف مع شريكته لينا وابنتهما نورا. الشقة لطيفة وتقع في المركز."
+        },
+        {
+          "no": "Nå venter de barn nummer to, og de trenger en større leilighet med et soverom til.",
+          "ar": "الآن ينتظران طفلاً ثانياً، ويحتاجان شقة أكبر بغرفة نوم إضافية."
+        },
+        {
+          "no": "De vil heller bo sentralt enn i en enebolig utenfor byen, og de har verken tid eller penger til oppussing.",
+          "ar": "يفضّلان السكن في المركز على بيت منفصل خارج المدينة، وليس لديهما لا الوقت ولا المال للتجديد."
+        },
+        {
+          "no": "Gunnhild og Steinar, foreldrene hennes, har en stor enebolig. Den er egentlig for stor for dem to, men de liker å ha plass når barnebarna kommer.",
+          "ar": "غونهيلد وشتاينار، والداها، يملكان بيتاً مستقلاً كبيراً. هو في الحقيقة كبير جداً عليهما، لكنهما يحبان أن يكون هناك مكان عندما يأتي الأحفاد."
+        },
+        {
+          "no": "De ønsker å hjelpe barna med egenkapitalen, siden det er vanskelig for unge å kjøpe sin første bolig.",
+          "ar": "يرغبان في مساعدة أبنائهما في الدفعة الأولى (رأس المال الخاص)، لأن شراء أول مسكن صعب على الشباب."
+        }
+      ],
+      "vocab": [
+        {
+          "no": "en hybel",
+          "ar": "غرفة مستأجرة (للطلاب غالباً)",
+          "emoji": "🛏️",
+          "pos": "subst. m",
+          "forms": "en hybel – hybelen – hybler",
+          "ex": "Han leier en hybel i kjelleren.",
+          "ex_ar": "يستأجر غرفة في القبو.",
+          "img": "student room"
+        },
+        {
+          "no": "en enebolig",
+          "ar": "بيت منفصل (فيلا)",
+          "emoji": "🏡",
+          "pos": "subst. m",
+          "forms": "en enebolig – eneboligen – eneboliger",
+          "ex": "De bor i en stor enebolig.",
+          "ex_ar": "يسكنون في بيت منفصل كبير.",
+          "img": "detached house"
+        },
+        {
+          "no": "en leilighet",
+          "ar": "شقة",
+          "emoji": "🏢",
+          "pos": "subst. m",
+          "forms": "en leilighet – leiligheten – leiligheter",
+          "ex": "Leiligheten har tre soverom.",
+          "ex_ar": "في الشقة ثلاث غرف نوم.",
+          "img": "apartment building"
+        },
+        {
+          "no": "et soverom",
+          "ar": "غرفة نوم",
+          "emoji": "🛌",
+          "pos": "subst. n",
+          "forms": "et soverom – soverommet – soverom",
+          "ex": "Vi trenger et soverom til.",
+          "ex_ar": "نحتاج غرفة نوم إضافية.",
+          "img": "bedroom"
+        },
+        {
+          "no": "et kjøkken",
+          "ar": "مطبخ",
+          "emoji": "🍳",
+          "pos": "subst. n",
+          "forms": "et kjøkken – kjøkkenet – kjøkken",
+          "ex": "Kjøkkenet er nytt og moderne.",
+          "ex_ar": "المطبخ جديد وحديث.",
+          "img": "kitchen"
+        },
+        {
+          "no": "et bad",
+          "ar": "حمّام",
+          "emoji": "🛁",
+          "pos": "subst. n",
+          "forms": "et bad – badet – bad",
+          "ex": "Badet må pusses opp.",
+          "ex_ar": "يجب تجديد الحمام.",
+          "img": "bathroom"
+        },
+        {
+          "no": "en husleie",
+          "ar": "إيجار",
+          "emoji": "🧾",
+          "pos": "subst. m",
+          "forms": "en husleie – husleien/husleia",
+          "ex": "Husleien er 9000 kroner i måneden.",
+          "ex_ar": "الإيجار 9000 كرونة في الشهر.",
+          "img": ""
+        },
+        {
+          "no": "å pusse opp",
+          "ar": "يجدّد (البيت)",
+          "emoji": "🎨",
+          "pos": "verb",
+          "forms": "pusser opp – pusset opp – har pusset opp",
+          "ex": "Vi pusset opp kjøkkenet i fjor.",
+          "ex_ar": "جددنا المطبخ العام الماضي.",
+          "img": "home renovation"
+        },
+        {
+          "no": "romslig",
+          "ar": "واسع، فسيح",
+          "emoji": "↔️",
+          "pos": "adj.",
+          "forms": "romslig – romslig – romslige",
+          "ex": "Stua er lys og romslig.",
+          "ex_ar": "غرفة المعيشة مضيئة وواسعة.",
+          "img": ""
+        },
+        {
+          "no": "en egenkapital",
+          "ar": "رأس مال ذاتي (دفعة أولى)",
+          "emoji": "🐖",
+          "pos": "subst. m",
+          "forms": "en egenkapital – egenkapitalen",
+          "ex": "Du trenger 15 prosent egenkapital.",
+          "ex_ar": "تحتاج 15% دفعة أولى.",
+          "img": ""
+        },
+        {
+          "no": "sentralt",
+          "ar": "في المركز",
+          "emoji": "📍",
+          "pos": "adv.",
+          "forms": "",
+          "ex": "Vi bor sentralt.",
+          "ex_ar": "نسكن في مركز المدينة.",
+          "img": ""
+        }
+      ],
+      "expressions": [
+        {
+          "no": "å holde på å bli gal",
+          "ar": "يكاد يُجَن"
+        },
+        {
+          "no": "å være på utkikk etter",
+          "ar": "يبحث عن"
+        },
+        {
+          "no": "å komme inn på boligmarkedet",
+          "ar": "يدخل سوق العقارات"
+        },
+        {
+          "no": "både … og / verken … eller",
+          "ar": "كلٌّ من … و… / لا … ولا…"
+        },
+        {
+          "no": "gjerne – heller – helst",
+          "ar": "بكل سرور – يفضّل – يفضّل أكثر شيء"
+        }
+      ],
+      "exercises": [
+        {
+          "type": "mcq",
+          "q": "Hvorfor vil Eivind og Lina flytte?",
+          "q_ar": "لماذا يريد إيفيند ولينا الانتقال؟",
+          "options": [
+            "De venter barn nummer to",
+            "Husleien er for høy",
+            "De vil bo på landet",
+            "Leiligheten er gammel"
+          ],
+          "answer": "De venter barn nummer to",
+          "explain_ar": "لينا حامل مرة أخرى.",
+          "tag": "reading"
+        },
+        {
+          "type": "mcq",
+          "q": "De har ___ tid ___ penger til oppussing.",
+          "q_ar": "لا … ولا",
+          "options": [
+            "verken … eller",
+            "både … og",
+            "enten … eller",
+            "ikke … og"
+          ],
+          "answer": "verken … eller",
+          "explain_ar": "نفي الاثنين ← verken … eller.",
+          "tag": "conjunctions"
+        },
+        {
+          "type": "mcq",
+          "q": "De bor i et ___ hus utenfor sentrum.",
+          "q_ar": "كبير",
+          "options": [
+            "stort",
+            "stor",
+            "store",
+            "storet"
+          ],
+          "answer": "stort",
+          "explain_ar": "et hus ← stort.",
+          "tag": "adjective"
+        },
+        {
+          "type": "mcq",
+          "q": "Jeg vil ___ bo sentralt enn på landet.",
+          "q_ar": "أفضّل",
+          "options": [
+            "heller",
+            "helst",
+            "gjerne",
+            "mer"
+          ],
+          "answer": "heller",
+          "explain_ar": "مقارنة بين خيارين ← heller … enn.",
+          "tag": "comparison"
+        },
+        {
+          "type": "fill",
+          "q": "Leilighetene i sentrum er ___ (dyr).",
+          "q_ar": "الصفة",
+          "answer": "dyre",
+          "explain_ar": "جمع ← dyre.",
+          "tag": "adjective"
+        },
+        {
+          "type": "match",
+          "q": "Koble",
+          "q_ar": "صِل",
+          "pairs": [
+            {
+              "no": "en hybel",
+              "ar": "غرفة مستأجرة"
+            },
+            {
+              "no": "en enebolig",
+              "ar": "بيت منفصل"
+            },
+            {
+              "no": "å pusse opp",
+              "ar": "يجدّد"
+            },
+            {
+              "no": "en husleie",
+              "ar": "إيجار"
+            }
+          ],
+          "answer": "",
+          "explain_ar": "راجع المفردات.",
+          "tag": "vocabulary"
+        },
+        {
+          "type": "open",
+          "q": "Beskriv boligen din. Bruk minst tre adjektiv.",
+          "q_ar": "صف سكنك مستخدماً ثلاث صفات على الأقل.",
+          "answer": "",
+          "reference": "Jeg bor i en liten leilighet i sentrum. Den har to soverom og et lyst kjøkken. Badet er gammelt, men stua er koselig.",
+          "keywords": [
+            "bor i",
+            "kjøkken|soverom|stue|bad",
+            "liten|stor|lys|koselig|gammel|ny|romslig"
+          ],
+          "explain_ar": "انتبه لمطابقة الصفات: et lyst kjøkken.",
+          "tag": "adjective"
+        }
+      ],
+      "speaking": [
+        {
+          "no": "Hvordan bor du? Beskriv boligen din.",
+          "ar": "كيف تسكن؟ صف سكنك."
+        },
+        {
+          "no": "Vil du helst bo i byen eller på landet? Hvorfor?",
+          "ar": "هل تفضّل السكن في المدينة أم في الريف؟ لماذا؟"
+        }
+      ]
+    },
+    {
+      "id": "5.2",
+      "title": "Leie eller eie?",
+      "title_ar": "الإيجار أم التملك؟",
+      "page": 68,
+      "pageEnd": 69,
+      "emoji": "🔑",
+      "summary_ar": "حوار بين يوهانّه وأخيها إيفيند: إيفيند يرى أن الإيجار «رمي للمال من النافذة» ويريد الشراء الآن بعد أن حصل هو ولينا على عمل دائم، والوالدان سيكونان كفيلين للقرض. يوهانّه تبحث عن شقة للإيجار وفي النهاية تحصل عليها.",
+      "goals_ar": [
+        "مقارنة الإيجار والتملك",
+        "التعابير: å kaste penger ut av vinduet، å krysse fingrene",
+        "الجمل التابعة (fordi, når, hvis)"
+      ],
+      "text": [
+        {
+          "no": "Eivind synes det er dumt å leie: «Tenk på alle pengene vi kaster ut av vinduet!»",
+          "ar": "إيفيند يرى أن الإيجار غباء: «فكّري في كل المال الذي نرميه من النافذة!»"
+        },
+        {
+          "no": "Johanne mener at de har fått noe igjen for pengene, fordi de har hatt det bra i leiligheten.",
+          "ar": "ترى يوهانّه أنهم حصلوا على مقابل لمالهم، لأنهم عاشوا جيداً في الشقة."
+        },
+        {
+          "no": "Nå som både Eivind og Lina har fast jobb, vil de kjøpe noe eget.",
+          "ar": "الآن بعد أن حصل كل من إيفيند ولينا على عمل دائم، يريدان شراء شيء خاص بهما."
+        },
+        {
+          "no": "De har ikke så mye egenkapital, så foreldrene skal være kausjonister for lånet.",
+          "ar": "ليس لديهما مال كثير، لذلك سيكون الوالدان كفيلين للقرض."
+        },
+        {
+          "no": "Johanne skal på visning, men hun tipper at mange er interessert.",
+          "ar": "يوهانّه ذاهبة لمعاينة شقة، لكنها تتوقع أن كثيرين مهتمون."
+        },
+        {
+          "no": "To dager senere får hun leiligheten. Aldri mer grønn ost og gammel oppvask!",
+          "ar": "بعد يومين تحصل على الشقة. لا جبن أخضر ولا أطباق قديمة بعد اليوم!"
+        }
+      ],
+      "vocab": [
+        {
+          "no": "å leie",
+          "ar": "يستأجر",
+          "emoji": "📝",
+          "pos": "verb",
+          "forms": "leier – leide – har leid",
+          "ex": "Vi leier en leilighet.",
+          "ex_ar": "نستأجر شقة.",
+          "img": ""
+        },
+        {
+          "no": "å eie",
+          "ar": "يملك",
+          "emoji": "🔑",
+          "pos": "verb",
+          "forms": "eier – eide – har eid",
+          "ex": "De eier huset sitt.",
+          "ex_ar": "يملكون بيتهم.",
+          "img": ""
+        },
+        {
+          "no": "en visning",
+          "ar": "معاينة (عرض البيت للمشترين)",
+          "emoji": "👀",
+          "pos": "subst. m",
+          "forms": "en visning – visningen – visninger",
+          "ex": "Det var mange folk på visningen.",
+          "ex_ar": "كان هناك ناس كثيرون في المعاينة.",
+          "img": "open house"
+        },
+        {
+          "no": "en kausjonist",
+          "ar": "كفيل (لقرض)",
+          "emoji": "🖋️",
+          "pos": "subst. m",
+          "forms": "en kausjonist – -en – -er",
+          "ex": "Foreldrene er kausjonister for lånet.",
+          "ex_ar": "الوالدان كفيلان للقرض.",
+          "img": ""
+        },
+        {
+          "no": "et lån",
+          "ar": "قرض",
+          "emoji": "🏦",
+          "pos": "subst. n",
+          "forms": "et lån – lånet – lån",
+          "ex": "Vi tok opp lån i banken.",
+          "ex_ar": "أخذنا قرضاً من البنك.",
+          "img": ""
+        },
+        {
+          "no": "en huseier",
+          "ar": "مالك البيت",
+          "emoji": "🧑‍💼",
+          "pos": "subst. m",
+          "forms": "en huseier – -en – -e",
+          "ex": "Huseieren var hyggelig.",
+          "ex_ar": "كان مالك البيت لطيفاً.",
+          "img": ""
+        },
+        {
+          "no": "å misunne",
+          "ar": "يحسد، يغبط",
+          "emoji": "😒",
+          "pos": "verb",
+          "forms": "misunner – misunte – har misunt",
+          "ex": "Jeg misunner deg!",
+          "ex_ar": "أغبطك!",
+          "img": ""
+        },
+        {
+          "no": "å tippe",
+          "ar": "يخمّن، يتوقع",
+          "emoji": "🎯",
+          "pos": "verb",
+          "forms": "tipper – tippet – har tippet",
+          "ex": "Jeg tipper det koster mye.",
+          "ex_ar": "أتوقع أنه يكلف كثيراً.",
+          "img": ""
+        }
+      ],
+      "expressions": [
+        {
+          "no": "å kaste penger ut av vinduet",
+          "ar": "يرمي المال من النافذة (يهدره)"
+        },
+        {
+          "no": "å krysse fingrene for noen",
+          "ar": "يتمنى له الحظ"
+        },
+        {
+          "no": "å være på jakt etter",
+          "ar": "يبحث عن"
+        },
+        {
+          "no": "Lykke til!",
+          "ar": "حظاً موفقاً!"
+        }
+      ],
+      "exercises": [
+        {
+          "type": "mcq",
+          "q": "Hvem skal være kausjonister for lånet?",
+          "q_ar": "من سيكون كفيلاً للقرض؟",
+          "options": [
+            "Foreldrene til Eivind",
+            "Johanne",
+            "Banken",
+            "Lina"
+          ],
+          "answer": "Foreldrene til Eivind",
+          "explain_ar": "«Mamma og pappa har sagt at de kan være kausjonister».",
+          "tag": "reading"
+        },
+        {
+          "type": "tf",
+          "q": "Johanne fikk leiligheten hun var på visning på.",
+          "q_ar": "صح أم خطأ؟",
+          "options": [
+            "Riktig",
+            "Galt"
+          ],
+          "answer": "Riktig",
+          "explain_ar": "بعد يومين حصلت عليها.",
+          "tag": "reading"
+        },
+        {
+          "type": "mcq",
+          "q": "De vil kjøpe leilighet fordi ___.",
+          "q_ar": "اختر الترتيب الصحيح",
+          "options": [
+            "de ikke vil leie lenger",
+            "de vil ikke leie lenger",
+            "vil de ikke leie lenger",
+            "ikke de vil leie lenger"
+          ],
+          "answer": "de ikke vil leie lenger",
+          "explain_ar": "جملة تابعة ← ikke قبل الفعل.",
+          "tag": "subordinate_clause"
+        },
+        {
+          "type": "fill",
+          "q": "Jeg krysser ___ for deg!",
+          "q_ar": "أصابعي",
+          "answer": "fingrene",
+          "explain_ar": "å krysse fingrene.",
+          "tag": "expressions"
+        },
+        {
+          "type": "open",
+          "q": "Hva er fordeler og ulemper med å leie og å eie bolig?",
+          "q_ar": "ما مزايا وعيوب الإيجار والتملك؟",
+          "answer": "",
+          "reference": "Når man leier, trenger man ikke egenkapital, og det er lett å flytte. Men man kaster penger ut av vinduet. Når man eier, sparer man penger på lang sikt, men man må ta opp et stort lån.",
+          "keywords": [
+            "leie|leier",
+            "eie|eier",
+            "lån|egenkapital|penger",
+            "fordel|ulempe|men"
+          ],
+          "explain_ar": "قارن بين الخيارين.",
+          "tag": "reading"
+        }
+      ],
+      "speaking": [
+        {
+          "no": "Er det vanligst å leie eller eie i hjemlandet ditt?",
+          "ar": "هل الأشيع في بلدك الإيجار أم التملك؟"
+        },
+        {
+          "no": "Har du vært på visning? Fortell.",
+          "ar": "هل حضرت معاينة شقة؟ احكِ."
+        }
+      ]
+    },
+    {
+      "id": "5.3",
+      "title": "Boligkjøp",
+      "title_ar": "شراء مسكن",
+      "page": 70,
+      "pageEnd": 71,
+      "emoji": "🏦",
+      "summary_ar": "نص معلوماتي عن شراء البيت: القرض، الأقساط (avdrag)، الفوائد (renter)، الدفعة الأولى، الكفيل، نشرة البيع، السعر المقترح، التقييم (takst)، المعاينة، والمزايدة الملزمة (bud).",
+      "goals_ar": [
+        "المصطلحات الأساسية لشراء البيت",
+        "شرح مفهوم بكلماتك",
+        "المبني للمجهول البسيط (blir, kan)"
+      ],
+      "text": [
+        {
+          "no": "De fleste som kjøper bolig, må låne penger av banken.",
+          "ar": "معظم من يشترون مسكناً يضطرون إلى اقتراض المال من البنك."
+        },
+        {
+          "no": "Hver måned betaler man tilbake en del av lånet, som kalles avdrag, og i tillegg betaler man renter, som er prisen for å låne.",
+          "ar": "كل شهر تسدّد جزءاً من القرض يُسمّى القسط، وتدفع إضافة إلى ذلك الفائدة، وهي ثمن الاقتراض."
+        },
+        {
+          "no": "Banken ser på inntektene og utgiftene dine for å se om du har råd til lånet.",
+          "ar": "ينظر البنك إلى دخلك ومصاريفك ليرى إن كنت تستطيع تحمّل القرض."
+        },
+        {
+          "no": "I boligannonsen står prisantydningen, altså forventet pris, og taksten, som forteller hva boligen er verdt.",
+          "ar": "في إعلان البيع يوجد السعر المقترح أي السعر المتوقع، والتقييم الذي يبيّن قيمة المسكن."
+        },
+        {
+          "no": "På visningen viser eiendomsmegleren boligen. Hvis du vil kjøpe, legger du inn bud.",
+          "ar": "في المعاينة يعرض الوسيط العقاري المسكن. إذا أردت الشراء تقدّم عرضاً (مزايدة)."
+        },
+        {
+          "no": "Et bud er bindende. Du kan ikke ombestemme deg, så du må ha en klar avtale med banken først.",
+          "ar": "العرض مُلزِم. لا يمكنك تغيير رأيك، لذلك يجب أن يكون لديك اتفاق واضح مع البنك أولاً."
+        }
+      ],
+      "vocab": [
+        {
+          "no": "et avdrag",
+          "ar": "قسط (من أصل القرض)",
+          "emoji": "📆",
+          "pos": "subst. n",
+          "forms": "et avdrag – avdraget – avdrag",
+          "ex": "Avdraget er 5000 kroner i måneden.",
+          "ex_ar": "القسط 5000 كرونة شهرياً.",
+          "img": ""
+        },
+        {
+          "no": "en rente",
+          "ar": "فائدة",
+          "emoji": "📈",
+          "pos": "subst. m",
+          "forms": "en rente – renten/renta – renter",
+          "ex": "Rentene har gått opp.",
+          "ex_ar": "ارتفعت الفوائد.",
+          "img": ""
+        },
+        {
+          "no": "et bud",
+          "ar": "عرض شراء (مزايدة)",
+          "emoji": "🙋",
+          "pos": "subst. n",
+          "forms": "et bud – budet – bud",
+          "ex": "Vi la inn bud på leiligheten.",
+          "ex_ar": "قدمنا عرضاً على الشقة.",
+          "img": ""
+        },
+        {
+          "no": "bindende",
+          "ar": "مُلزِم",
+          "emoji": "⛓️",
+          "pos": "adj.",
+          "forms": "uendret",
+          "ex": "Budet er bindende.",
+          "ex_ar": "العرض ملزم.",
+          "img": ""
+        },
+        {
+          "no": "en prisantydning",
+          "ar": "السعر المقترح",
+          "emoji": "🏷️",
+          "pos": "subst. m",
+          "forms": "en prisantydning – -en",
+          "ex": "Prisantydningen er 3,2 millioner.",
+          "ex_ar": "السعر المقترح 3.2 مليون.",
+          "img": ""
+        },
+        {
+          "no": "en takst",
+          "ar": "تقييم رسمي لقيمة العقار",
+          "emoji": "📋",
+          "pos": "subst. m",
+          "forms": "en takst – taksten – takster",
+          "ex": "Taksten var lavere enn prisen.",
+          "ex_ar": "كان التقييم أقل من السعر.",
+          "img": ""
+        },
+        {
+          "no": "en eiendomsmegler",
+          "ar": "وسيط عقاري",
+          "emoji": "🤵",
+          "pos": "subst. m",
+          "forms": "en eiendomsmegler – -en – -e",
+          "ex": "Eiendomsmegleren viste oss huset.",
+          "ex_ar": "عرض علينا الوسيط البيت.",
+          "img": "real estate agent"
+        },
+        {
+          "no": "å ombestemme seg",
+          "ar": "يغيّر رأيه",
+          "emoji": "🔀",
+          "pos": "verb (refl.)",
+          "forms": "ombestemmer – ombestemte",
+          "ex": "Hun ombestemte seg.",
+          "ex_ar": "غيّرت رأيها.",
+          "img": ""
+        },
+        {
+          "no": "en utgift",
+          "ar": "مصروف",
+          "emoji": "💸",
+          "pos": "subst. m",
+          "forms": "en utgift – utgiften – utgifter",
+          "ex": "Vi har store utgifter.",
+          "ex_ar": "لدينا مصاريف كبيرة.",
+          "img": ""
+        }
+      ],
+      "expressions": [
+        {
+          "no": "å ta opp lån",
+          "ar": "يأخذ قرضاً"
+        },
+        {
+          "no": "å legge inn bud",
+          "ar": "يقدّم عرض شراء"
+        },
+        {
+          "no": "å ha råd til",
+          "ar": "يستطيع تحمّل تكلفة"
+        }
+      ],
+      "exercises": [
+        {
+          "type": "mcq",
+          "q": "Hva er et avdrag?",
+          "q_ar": "ما هو الـ avdrag؟",
+          "options": [
+            "En fast del av lånet som man betaler hver måned",
+            "En avgift til banken",
+            "Hvor mye boligen er verdt",
+            "Pengene man har spart"
+          ],
+          "answer": "En fast del av lånet som man betaler hver måned",
+          "explain_ar": "قسط من أصل القرض.",
+          "tag": "reading"
+        },
+        {
+          "type": "mcq",
+          "q": "Hva forteller taksten?",
+          "q_ar": "ماذا يبيّن التقييم؟",
+          "options": [
+            "Hvor mye boligen er verdt",
+            "Hvor mange som var på visning",
+            "Hvor stort lånet er",
+            "Hvor høye rentene er"
+          ],
+          "answer": "Hvor mye boligen er verdt",
+          "explain_ar": "«hvor mye boligen er verdt».",
+          "tag": "reading"
+        },
+        {
+          "type": "tf",
+          "q": "Man kan trekke budet sitt hvis man ombestemmer seg.",
+          "q_ar": "صح أم خطأ؟",
+          "options": [
+            "Riktig",
+            "Galt"
+          ],
+          "answer": "Galt",
+          "explain_ar": "العرض ملزم.",
+          "tag": "reading"
+        },
+        {
+          "type": "match",
+          "q": "Koble",
+          "q_ar": "صِل",
+          "pairs": [
+            {
+              "no": "en rente",
+              "ar": "فائدة"
+            },
+            {
+              "no": "et bud",
+              "ar": "عرض شراء"
+            },
+            {
+              "no": "en takst",
+              "ar": "تقييم"
+            },
+            {
+              "no": "en egenkapital",
+              "ar": "دفعة أولى من مالك"
+            }
+          ],
+          "answer": "",
+          "explain_ar": "راجع المفردات.",
+          "tag": "vocabulary"
+        },
+        {
+          "type": "fill",
+          "q": "Banken sjekker om du har råd ___ lånet.",
+          "q_ar": "حرف الجر",
+          "answer": "til",
+          "explain_ar": "å ha råd til.",
+          "tag": "preposition"
+        },
+        {
+          "type": "open",
+          "q": "Forklar med egne ord hva som skjer på en visning og etter visningen.",
+          "q_ar": "اشرح بكلماتك ماذا يحدث في المعاينة وبعدها.",
+          "answer": "",
+          "reference": "På visningen ser man på boligen sammen med eiendomsmegleren. Hvis man er interessert, skriver man navnet sitt på en liste. Etterpå kan man legge inn bud, og de andre kan by høyere.",
+          "keywords": [
+            "eiendomsmegler|megler",
+            "liste|navn",
+            "bud|by"
+          ],
+          "explain_ar": "استخدم: først, så, etterpå.",
+          "tag": "reading"
+        }
+      ],
+      "speaking": [
+        {
+          "no": "Hvordan kjøper man bolig i hjemlandet ditt?",
+          "ar": "كيف يشتري المرء مسكناً في بلدك؟"
+        },
+        {
+          "no": "Hva er viktig for deg når du skal velge bolig?",
+          "ar": "ما المهم لك عند اختيار مسكن؟"
+        }
+      ]
+    },
+    {
+      "id": "5.4",
+      "title": "Få orden på økonomien!",
+      "title_ar": "نظّم أمورك المالية!",
+      "page": 72,
+      "pageEnd": 73,
+      "emoji": "💳",
+      "summary_ar": "حوار مرح بين زميلين: تونيه تريد الخروج يوم الراتب، لكن غير «مفلس» لأنه يسدد ديون بطاقة الائتمان. لديه الآن ميزانية وحساب خاص للفواتير، وسيسدد الدين خلال سنتين. تونيه تدعوه للعشاء عندها.",
+      "goals_ar": [
+        "مفردات المال والديون",
+        "الجمل الشرطية بـ hvis",
+        "تعابير يومية: å være blakk, å ta seg råd til"
+      ],
+      "text": [
+        {
+          "no": "Tonje og Geir er kollegaer. Det er lønningsdag, og Tonje vil gå ut og spise.",
+          "ar": "تونيه وغير زميلان. إنه يوم الراتب، وتونيه تريد الخروج لتناول الطعام."
+        },
+        {
+          "no": "Geir har ikke råd. Han er helt blakk, fordi han bruker hele lønna på å betale kredittkortgjeld.",
+          "ar": "غير لا يستطيع. هو مفلس تماماً لأنه يصرف الراتب كله على سداد ديون بطاقة الائتمان."
+        },
+        {
+          "no": "For noen år siden tok han noen uheldige økonomiske valg, men i dag har han styr på pengene.",
+          "ar": "قبل بضع سنوات اتخذ بعض القرارات المالية السيئة، لكنه اليوم يتحكم في أمواله."
+        },
+        {
+          "no": "Mesteparten av lønna går rett inn på en regningskonto.",
+          "ar": "معظم الراتب يذهب مباشرة إلى حساب الفواتير."
+        },
+        {
+          "no": "Holder han seg til budsjettet, er all gjeld betalt tilbake om to år.",
+          "ar": "إذا التزم بالميزانية فسيكون قد سدّد كل ديونه خلال سنتين."
+        },
+        {
+          "no": "Tonje inviterer ham på middag hjemme i stedet. Det er jo enda hyggeligere!",
+          "ar": "تونيه تدعوه للعشاء في بيتها بدلاً من ذلك. هذا ألطف حتى!"
+        }
+      ],
+      "vocab": [
+        {
+          "no": "blakk",
+          "ar": "مفلس (عامية)",
+          "emoji": "🪹",
+          "pos": "adj.",
+          "forms": "blakk – blakt – blakke",
+          "ex": "Jeg er blakk til neste lønning.",
+          "ex_ar": "أنا مفلس حتى الراتب القادم.",
+          "img": ""
+        },
+        {
+          "no": "ei gjeld",
+          "ar": "دَين",
+          "emoji": "📉",
+          "pos": "subst. f/m",
+          "forms": "ei gjeld – gjelda/gjelden",
+          "ex": "Han har mye gjeld.",
+          "ex_ar": "عليه ديون كثيرة.",
+          "img": ""
+        },
+        {
+          "no": "et kredittkort",
+          "ar": "بطاقة ائتمان",
+          "emoji": "💳",
+          "pos": "subst. n",
+          "forms": "et kredittkort – -kortet – -kort",
+          "ex": "Ikke bruk kredittkortet for mye!",
+          "ex_ar": "لا تستخدم بطاقة الائتمان كثيراً!",
+          "img": "credit card"
+        },
+        {
+          "no": "et budsjett",
+          "ar": "ميزانية",
+          "emoji": "📊",
+          "pos": "subst. n",
+          "forms": "et budsjett – budsjettet – budsjetter",
+          "ex": "Vi lager budsjett hver måned.",
+          "ex_ar": "نضع ميزانية كل شهر.",
+          "img": ""
+        },
+        {
+          "no": "ei lønn",
+          "ar": "راتب",
+          "emoji": "💵",
+          "pos": "subst. f/m",
+          "forms": "ei lønn – lønna/lønnen",
+          "ex": "Lønna kommer den 20. hver måned.",
+          "ex_ar": "يصل الراتب في العشرين من كل شهر.",
+          "img": ""
+        },
+        {
+          "no": "en regning",
+          "ar": "فاتورة",
+          "emoji": "🧾",
+          "pos": "subst. m",
+          "forms": "en regning – regningen – regninger",
+          "ex": "Jeg må betale regningene.",
+          "ex_ar": "يجب أن أدفع الفواتير.",
+          "img": ""
+        },
+        {
+          "no": "å nedbetale",
+          "ar": "يسدّد (ديناً)",
+          "emoji": "✔️",
+          "pos": "verb",
+          "forms": "nedbetaler – nedbetalte – har nedbetalt",
+          "ex": "Lånet er nedbetalt.",
+          "ex_ar": "القرض مسدَّد.",
+          "img": ""
+        },
+        {
+          "no": "en kollega",
+          "ar": "زميل عمل",
+          "emoji": "👩‍💼",
+          "pos": "subst. m",
+          "forms": "en kollega – kollegaen – kollegaer",
+          "ex": "Kollegaene mine er hyggelige.",
+          "ex_ar": "زملائي لطفاء.",
+          "img": ""
+        }
+      ],
+      "expressions": [
+        {
+          "no": "å ta seg råd til",
+          "ar": "يسمح لنفسه بإنفاق المال على"
+        },
+        {
+          "no": "å betale ned gjeld",
+          "ar": "يسدّد الديون"
+        },
+        {
+          "no": "å sjekke opp noen",
+          "ar": "يغازل أحداً"
+        },
+        {
+          "no": "Avtale!",
+          "ar": "اتفقنا!"
+        }
+      ],
+      "exercises": [
+        {
+          "type": "mcq",
+          "q": "Hvorfor kan ikke Geir gå ut og spise?",
+          "q_ar": "لماذا لا يستطيع غير الخروج للأكل؟",
+          "options": [
+            "Han betaler ned kredittkortgjeld",
+            "Han er syk",
+            "Han jobber overtid",
+            "Han er på slanking"
+          ],
+          "answer": "Han betaler ned kredittkortgjeld",
+          "explain_ar": "يسدد ديون البطاقة.",
+          "tag": "reading"
+        },
+        {
+          "type": "mcq",
+          "q": "Hvis han følger budsjettet, ___ gjelda nedbetalt om to år.",
+          "q_ar": "اختر",
+          "options": [
+            "er",
+            "han er",
+            "vil han",
+            "det er"
+          ],
+          "answer": "er",
+          "explain_ar": "الجملة الشرطية في البداية ← الفعل مباشرة: er gjelda.",
+          "tag": "word_order"
+        },
+        {
+          "type": "mcq",
+          "q": "Jeg har ikke ___ å gå på kino.",
+          "q_ar": "لا أستطيع تحمّل تكلفة",
+          "options": [
+            "råd til",
+            "råd for",
+            "penger til å",
+            "råd av"
+          ],
+          "answer": "råd til",
+          "explain_ar": "å ha råd til.",
+          "tag": "expressions"
+        },
+        {
+          "type": "tf",
+          "q": "Geir har fortsatt ikke kontroll over økonomien.",
+          "q_ar": "صح أم خطأ؟",
+          "options": [
+            "Riktig",
+            "Galt"
+          ],
+          "answer": "Galt",
+          "explain_ar": "«nå begynner jeg endelig å få litt kontroll».",
+          "tag": "reading"
+        },
+        {
+          "type": "translate",
+          "q": "Oversett til norsk",
+          "q_ar": "إذا وضعت ميزانية، ستوفر المال.",
+          "answer": "Hvis du lager budsjett, sparer du penger",
+          "accept": [
+            "Hvis du lager et budsjett, sparer du penger",
+            "Hvis du lager budsjett, kommer du til å spare penger",
+            "Hvis du lager et budsjett, vil du spare penger",
+            "Hvis du lager budsjett, vil du spare penger"
+          ],
+          "explain_ar": "Hvis … , + فعل + فاعل.",
+          "tag": "subordinate_clause"
+        }
+      ],
+      "speaking": [
+        {
+          "no": "Lager du budsjett? Hvorfor / hvorfor ikke?",
+          "ar": "هل تضع ميزانية؟ لماذا/لماذا لا؟"
+        },
+        {
+          "no": "Hvilke råd vil du gi til en person med mye gjeld?",
+          "ar": "ما النصائح التي تعطيها لشخص عليه ديون كثيرة؟"
+        }
+      ]
+    },
+    {
+      "id": "5.5",
+      "title": "Slik kan du spare mer enn 100 000 kroner i året",
+      "title_ar": "هكذا يمكنك توفير أكثر من 100 ألف كرونة سنوياً",
+      "page": 74,
+      "pageEnd": 77,
+      "emoji": "🐷",
+      "summary_ar": "خبيرة الاقتصاد الاستهلاكي سيلْيه ساندمل تساعد عائلة على تقليل مصاريفها. أكبر «ثقب» للمال: الطعام والمشتريات الصغيرة. الحل: التخطيط، شراء الطعام مرة أسبوعياً، وأخذ علبة الغداء.",
+      "goals_ar": [
+        "فهم مقال صحفي عن التوفير",
+        "تقديم نصائح بالأمر والأفعال المساعدة",
+        "مفردات الاستهلاك"
+      ],
+      "text": [
+        {
+          "no": "Med litt bedre planlegging kan en vanlig norsk familie spare rundt 13 000 kroner hver måned.",
+          "ar": "مع تخطيط أفضل قليلاً تستطيع عائلة نرويجية عادية أن توفّر نحو 13 ألف كرونة كل شهر."
+        },
+        {
+          "no": "Det mener forbrukerøkonom Silje Sandmæl.",
+          "ar": "هذا ما تراه خبيرة الاقتصاد الاستهلاكي سيلْيه ساندمل."
+        },
+        {
+          "no": "Sammen med en småbarnsfamilie så hun på alle utgiftene de hadde hatt i løpet av et år.",
+          "ar": "نظرت مع عائلة لديها أطفال صغار إلى كل مصاريفها خلال سنة."
+        },
+        {
+          "no": "Det var et sjokk for familien å se hvor mye de brukte på mat og klær.",
+          "ar": "كانت صدمة للعائلة أن ترى كم صرفت على الطعام والملابس."
+        },
+        {
+          "no": "Nå handler de mat én gang i uka og tar med matpakke på jobben.",
+          "ar": "الآن يشترون الطعام مرة في الأسبوع ويأخذون علبة الغداء إلى العمل."
+        },
+        {
+          "no": "Ifølge Sandmæl er mat og småinnkjøp i dagligvarebutikken den største verstingen.",
+          "ar": "حسب ساندمل، الطعام والمشتريات الصغيرة في البقالة هي أكبر مشكلة."
+        }
+      ],
+      "vocab": [
+        {
+          "no": "å spare",
+          "ar": "يوفّر، يدّخر",
+          "emoji": "🐷",
+          "pos": "verb",
+          "forms": "sparer – sparte – har spart",
+          "ex": "Vi sparer til ferie.",
+          "ex_ar": "ندّخر للعطلة.",
+          "img": "piggy bank"
+        },
+        {
+          "no": "en matpakke",
+          "ar": "علبة الغداء",
+          "emoji": "🥪",
+          "pos": "subst. m",
+          "forms": "en matpakke – matpakken – matpakker",
+          "ex": "Nordmenn tar med matpakke på jobben.",
+          "ex_ar": "النرويجيون يأخذون علبة غداء إلى العمل.",
+          "img": "packed lunch"
+        },
+        {
+          "no": "en dagligvarebutikk",
+          "ar": "بقالة، متجر أغذية",
+          "emoji": "🛒",
+          "pos": "subst. m",
+          "forms": "en dagligvarebutikk – -en – -er",
+          "ex": "Jeg handler i dagligvarebutikken.",
+          "ex_ar": "أتسوق في البقالة.",
+          "img": "supermarket"
+        },
+        {
+          "no": "et beløp",
+          "ar": "مبلغ",
+          "emoji": "💲",
+          "pos": "subst. n",
+          "forms": "et beløp – beløpet – beløp",
+          "ex": "Det er et stort beløp.",
+          "ex_ar": "إنه مبلغ كبير.",
+          "img": ""
+        },
+        {
+          "no": "å kutte",
+          "ar": "يقطع، يخفّض",
+          "emoji": "✂️",
+          "pos": "verb",
+          "forms": "kutter – kuttet – har kuttet",
+          "ex": "Vi må kutte utgiftene.",
+          "ex_ar": "يجب أن نخفض المصاريف.",
+          "img": ""
+        },
+        {
+          "no": "et sjokk",
+          "ar": "صدمة",
+          "emoji": "😱",
+          "pos": "subst. n",
+          "forms": "et sjokk – sjokket – sjokk",
+          "ex": "Regningen var et sjokk.",
+          "ex_ar": "كانت الفاتورة صدمة.",
+          "img": ""
+        },
+        {
+          "no": "en versting",
+          "ar": "الأسوأ (المشكلة الأكبر)",
+          "emoji": "👎",
+          "pos": "subst. m",
+          "forms": "en versting – verstingen",
+          "ex": "Mat er verstingen.",
+          "ex_ar": "الطعام هو المشكلة الأكبر.",
+          "img": ""
+        },
+        {
+          "no": "et pengesluk",
+          "ar": "شيء يستهلك المال (ثقب)",
+          "emoji": "🕳️",
+          "pos": "subst. n",
+          "forms": "et pengesluk – pengesluket",
+          "ex": "Bilen er et pengesluk.",
+          "ex_ar": "السيارة تستهلك المال.",
+          "img": ""
+        }
+      ],
+      "expressions": [
+        {
+          "no": "å kutte utgifter",
+          "ar": "يخفّض المصاريف"
+        },
+        {
+          "no": "å se nærmere på",
+          "ar": "يتفحّص عن قرب"
+        },
+        {
+          "no": "i løpet av",
+          "ar": "خلال"
+        }
+      ],
+      "exercises": [
+        {
+          "type": "mcq",
+          "q": "Hva bruker familien mest penger på, ifølge Sandmæl?",
+          "q_ar": "على ماذا تنفق العائلة أكثر حسب ساندمل؟",
+          "options": [
+            "Mat og småinnkjøp",
+            "Bil",
+            "Ferie",
+            "Husleie"
+          ],
+          "answer": "Mat og småinnkjøp",
+          "explain_ar": "«mat og småinnkjøp … er verstingen».",
+          "tag": "reading"
+        },
+        {
+          "type": "tf",
+          "q": "Familien handler mat hver dag nå.",
+          "q_ar": "صح أم خطأ؟",
+          "options": [
+            "Riktig",
+            "Galt"
+          ],
+          "answer": "Galt",
+          "explain_ar": "مرة في الأسبوع.",
+          "tag": "reading"
+        },
+        {
+          "type": "fill",
+          "q": "___ (lage) en handleliste før du går i butikken! (imperativ)",
+          "q_ar": "صيغة الأمر",
+          "answer": "Lag",
+          "explain_ar": "lage ← lag.",
+          "tag": "imperative"
+        },
+        {
+          "type": "mcq",
+          "q": "Det er ___ å lage mat hjemme enn å spise ute.",
+          "q_ar": "أرخص",
+          "options": [
+            "billigere",
+            "mer billig",
+            "billigst",
+            "billig"
+          ],
+          "answer": "billigere",
+          "explain_ar": "مقارنة ← billigere enn.",
+          "tag": "comparison"
+        },
+        {
+          "type": "open",
+          "q": "Skriv tre råd for å spare penger.",
+          "q_ar": "اكتب ثلاث نصائح للتوفير.",
+          "answer": "",
+          "reference": "Lag budsjett hver måned. Ta med matpakke på jobben. Handle mat én gang i uka og bruk handleliste.",
+          "keywords": [
+            "budsjett|handleliste",
+            "matpakke|mat",
+            "spare|kutte|handle"
+          ],
+          "explain_ar": "استخدم صيغة الأمر أو Du bør…",
+          "tag": "imperative"
+        }
+      ],
+      "speaking": [
+        {
+          "no": "Hva er ditt største pengesluk?",
+          "ar": "ما أكبر شيء يستهلك مالك؟"
+        },
+        {
+          "no": "Hva gjør du for å spare penger?",
+          "ar": "ماذا تفعل لتوفير المال؟"
+        }
+      ]
+    }
+  ]
+}

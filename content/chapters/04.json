@@ -1,0 +1,1145 @@
+{
+  "no": 4,
+  "title": "Livets gang",
+  "title_ar": "مراحل الحياة",
+  "pages": [
+    49,
+    61
+  ],
+  "emoji": "🌱",
+  "theme_ar": "مراحل الحياة من الشباب إلى التقاعد، الطلاق والأسر الجديدة، رعاية المسنين، الحب في سن متأخرة، ومقتطف من رواية.",
+  "grammar": [
+    "v2",
+    "conjunctions"
+  ],
+  "lessons": [
+    {
+      "id": "4.1",
+      "title": "Livsfaser – Ola Nordmanns liv",
+      "title_ar": "مراحل الحياة – حياة أولا نوردمان",
+      "page": 50,
+      "pageEnd": 51,
+      "emoji": "⏳",
+      "summary_ar": "نتابع «أولا» من 22 إلى 75 سنة: عمل دائم وشقة، الخطوبة والزواج، الأطفال، حياة مزدحمة مع المراهقين، البيت الفارغ، ثم التقاعد والانتقال إلى شقة صغيرة.",
+      "goals_ar": [
+        "مفردات مراحل الحياة",
+        "قاعدة V2 والقلب بعد ظروف الزمان",
+        "سرد حياة شخص بالترتيب"
+      ],
+      "text": [
+        {
+          "no": "Når Ola er 22 år, får han fast jobb som elektriker. Nå kan han og kjæresten Kari flytte sammen.",
+          "ar": "عندما يكون أولا في الثانية والعشرين يحصل على عمل دائم ككهربائي. الآن يستطيع هو وحبيبته كاري أن يسكنا معاً."
+        },
+        {
+          "no": "To år senere frir han til Kari, og hun sier ja. Med to inntekter får de bedre økonomi.",
+          "ar": "بعد سنتين يطلب يد كاري، فتوافق. مع دخلين يتحسن وضعهما المالي."
+        },
+        {
+          "no": "Som 31-åring er Ola småbarnsfar. Andreas går i barnehagen, og lille Oline er hjemme med Kari.",
+          "ar": "في الحادية والثلاثين أولا أبٌ لأطفال صغار. أندرياس في الروضة، والصغيرة أولينه في البيت مع كاري."
+        },
+        {
+          "no": "Da Ola er 45, er hverdagen hektisk: kjøring til fritidsaktiviteter, dugnader og lekser.",
+          "ar": "عندما يكون في الخامسة والأربعين تكون الحياة اليومية مزدحمة: توصيل للأنشطة، أعمال تطوعية، وواجبات."
+        },
+        {
+          "no": "Når han er 52, har begge barna flyttet hjemmefra. Huset er tomt og stille, men nå har de tid til egne interesser.",
+          "ar": "في الثانية والخمسين يكون الطفلان قد غادرا البيت. البيت فارغ وهادئ، لكن لديهما الآن وقت لاهتماماتهما."
+        },
+        {
+          "no": "For ti år siden ble de pensjonister og flyttet inn i en liten leilighet.",
+          "ar": "قبل عشر سنوات تقاعدا وانتقلا إلى شقة صغيرة."
+        }
+      ],
+      "vocab": [
+        {
+          "no": "en livsfase",
+          "ar": "مرحلة من مراحل الحياة",
+          "emoji": "🔄",
+          "pos": "subst. m",
+          "forms": "en livsfase – livsfasen – livsfaser",
+          "ex": "Hver livsfase har sine utfordringer.",
+          "ex_ar": "لكل مرحلة من الحياة تحدياتها.",
+          "img": ""
+        },
+        {
+          "no": "å fri",
+          "ar": "يطلب يد (للزواج)",
+          "emoji": "💍",
+          "pos": "verb",
+          "forms": "frir – fridde – har fridd",
+          "ex": "Han fridde til henne i Paris.",
+          "ex_ar": "طلب يدها في باريس.",
+          "img": "marriage proposal"
+        },
+        {
+          "no": "en inntekt",
+          "ar": "دخل",
+          "emoji": "💰",
+          "pos": "subst. m",
+          "forms": "en inntekt – inntekten – inntekter",
+          "ex": "Det er vanskelig å klare seg på én inntekt.",
+          "ex_ar": "من الصعب العيش بدخل واحد.",
+          "img": ""
+        },
+        {
+          "no": "en elektriker",
+          "ar": "كهربائي",
+          "emoji": "💡",
+          "pos": "subst. m",
+          "forms": "en elektriker – -en – -e",
+          "ex": "Elektrikeren kommer i morgen.",
+          "ex_ar": "الكهربائي سيأتي غداً.",
+          "img": "electrician"
+        },
+        {
+          "no": "hektisk",
+          "ar": "مزدحم، محموم",
+          "emoji": "🏃",
+          "pos": "adj.",
+          "forms": "hektisk – hektisk – hektiske",
+          "ex": "Hverdagen er hektisk.",
+          "ex_ar": "الحياة اليومية مزدحمة.",
+          "img": ""
+        },
+        {
+          "no": "tom",
+          "ar": "فارغ",
+          "emoji": "🫙",
+          "pos": "adj.",
+          "forms": "tom – tomt – tomme",
+          "ex": "Huset ble tomt.",
+          "ex_ar": "أصبح البيت فارغاً.",
+          "img": ""
+        },
+        {
+          "no": "en pensjonist",
+          "ar": "متقاعد",
+          "emoji": "👴",
+          "pos": "subst. m",
+          "forms": "en pensjonist – -en – -er",
+          "ex": "Besteforeldrene mine er pensjonister.",
+          "ex_ar": "أجدادي متقاعدون.",
+          "img": ""
+        },
+        {
+          "no": "et barnebarn",
+          "ar": "حفيد",
+          "emoji": "👶",
+          "pos": "subst. n",
+          "forms": "et barnebarn – barnebarnet – barnebarn",
+          "ex": "De har fem barnebarn.",
+          "ex_ar": "لديهما خمسة أحفاد.",
+          "img": ""
+        },
+        {
+          "no": "ei hytte",
+          "ar": "كوخ ريفي (بيت عطلة)",
+          "emoji": "🛖",
+          "pos": "subst. f",
+          "forms": "ei hytte – hytta – hytter",
+          "ex": "Vi drar på hytta i påsken.",
+          "ex_ar": "نذهب إلى الكوخ في عيد الفصح.",
+          "img": "Norwegian cabin"
+        }
+      ],
+      "expressions": [
+        {
+          "no": "Det er på tide at …",
+          "ar": "حان الوقت لـ…"
+        },
+        {
+          "no": "å klare seg på én inntekt",
+          "ar": "يعيش بدخل واحد"
+        },
+        {
+          "no": "å stille opp for noen",
+          "ar": "يقف بجانب أحد ويساعده"
+        },
+        {
+          "no": "å ha bruk for",
+          "ar": "يحتاج إلى"
+        }
+      ],
+      "exercises": [
+        {
+          "type": "mcq",
+          "q": "Hva jobber Ola som?",
+          "q_ar": "ما عمل أولا؟",
+          "options": [
+            "Elektriker",
+            "Lærer",
+            "Ingeniør",
+            "Snekker"
+          ],
+          "answer": "Elektriker",
+          "explain_ar": "«fast jobb som elektriker».",
+          "tag": "reading"
+        },
+        {
+          "type": "mcq",
+          "q": "Neste sommer ___.",
+          "q_ar": "الصيف القادم سيتزوجان",
+          "options": [
+            "skal de gifte seg",
+            "de skal gifte seg",
+            "de gifte seg skal",
+            "skal gifte de seg"
+          ],
+          "answer": "skal de gifte seg",
+          "explain_ar": "ظرف زمان في البداية ← فعل + فاعل.",
+          "tag": "word_order"
+        },
+        {
+          "type": "order",
+          "q": "Lag en setning",
+          "q_ar": "رتّب (ابدأ بـ For ti år siden)",
+          "options": [
+            "For ti år siden",
+            "de",
+            "ble",
+            "pensjonister"
+          ],
+          "answer": "For ti år siden ble de pensjonister",
+          "explain_ar": "V2: ble في المكان الثاني.",
+          "tag": "word_order"
+        },
+        {
+          "type": "fill",
+          "q": "Når barna får egne familier, ___ vi større plass. (trenge)",
+          "q_ar": "اكتب الفعل في الحاضر",
+          "answer": "trenger",
+          "explain_ar": "بعد الجملة التابعة ← الفعل مباشرة: trenger vi.",
+          "tag": "word_order"
+        },
+        {
+          "type": "tf",
+          "q": "Ola og Kari fikk barn med mange års mellomrom.",
+          "q_ar": "صح أم خطأ؟",
+          "options": [
+            "Riktig",
+            "Galt"
+          ],
+          "answer": "Galt",
+          "explain_ar": "أنجبا الأطفال «ganske tett» أي متقاربين.",
+          "tag": "reading"
+        },
+        {
+          "type": "open",
+          "q": "Fortell om Ola og Karis liv med egne ord. Bruk minst tre tidsuttrykk (først, senere, til slutt …).",
+          "q_ar": "احكِ حياة أولا وكاري بكلماتك مستخدماً ثلاثة تعابير زمنية على الأقل.",
+          "answer": "",
+          "reference": "Først fikk Ola fast jobb, og han flyttet sammen med Kari. Senere giftet de seg og fikk to barn. Da barna var tenåringer, var livet hektisk. Til slutt ble de pensjonister og flyttet inn i en liten leilighet.",
+          "keywords": [
+            "først",
+            "senere|etterpå|deretter|så",
+            "til slutt",
+            "giftet|barn|pensjonister"
+          ],
+          "explain_ar": "انتبه للقلب بعد الظروف: Senere giftet de seg.",
+          "tag": "word_order"
+        }
+      ],
+      "speaking": [
+        {
+          "no": "Hvilken livsfase er du i nå? Hvordan er hverdagen din?",
+          "ar": "في أي مرحلة من الحياة أنت الآن؟ كيف هي حياتك اليومية؟"
+        },
+        {
+          "no": "Hvordan bor eldre mennesker i hjemlandet ditt?",
+          "ar": "كيف يعيش كبار السن في بلدك؟"
+        }
+      ]
+    },
+    {
+      "id": "4.2",
+      "title": "Livet som skilt",
+      "title_ar": "الحياة بعد الطلاق",
+      "page": 52,
+      "pageEnd": 53,
+      "emoji": "💔",
+      "summary_ar": "بياته (46 سنة) تطلقت قبل سنتين. لديهما حضانة مشتركة (الأطفال أسبوعاً عند كل واحد) ويتعاونان جيداً. التقت رجلاً عبر الإنترنت لكنهما لا يخططان للسكن معاً بسبب تعقيد «أطفالي وأطفالك وأطفالنا».",
+      "goals_ar": [
+        "مفردات الأسرة والطلاق",
+        "أدوات الربط og/men/for/så",
+        "الحديث عن أشكال الحياة المشتركة في النرويج"
+      ],
+      "text": [
+        {
+          "no": "Beate og mannen hennes ble skilt for to år siden. De gled fra hverandre og kranglet om småting.",
+          "ar": "تطلقت بياته وزوجها قبل سنتين. ابتعدا عن بعضهما وكانا يتشاجران على أتفه الأمور."
+        },
+        {
+          "no": "Det var en tøff tid, men hun er sikker på at de gjorde det rette.",
+          "ar": "كانت فترة صعبة، لكنها متأكدة أنهما فعلا الصواب."
+        },
+        {
+          "no": "De har delt omsorg, så barna bor hos dem annenhver uke.",
+          "ar": "لديهما حضانة مشتركة، فالأطفال يسكنون عند كل واحد منهما أسبوعاً بأسبوع."
+        },
+        {
+          "no": "Heldigvis samarbeider de godt, for det er viktig for barna.",
+          "ar": "لحسن الحظ يتعاونان جيداً، لأن ذلك مهم للأطفال."
+        },
+        {
+          "no": "Beate har truffet en ny mann på nettet, men barna har ikke møtt ham ennå.",
+          "ar": "تعرّفت بياته على رجل جديد عبر الإنترنت، لكن الأطفال لم يلتقوا به بعد."
+        },
+        {
+          "no": "Hun vil ta det rolig, for det kan være vanskelig å få en bonusmamma eller bonuspappa.",
+          "ar": "تريد أن تتمهل، لأنه قد يكون صعباً أن يحصل الأطفال على زوجة أب أو زوج أم."
+        },
+        {
+          "no": "I Norge er nesten 30 prosent av alle par samboere.",
+          "ar": "في النرويج تقريباً 30% من الأزواج يعيشون معاً بدون زواج."
+        }
+      ],
+      "vocab": [
+        {
+          "no": "skilt",
+          "ar": "مطلَّق",
+          "emoji": "💔",
+          "pos": "adj.",
+          "forms": "skilt – skilt – skilte",
+          "ex": "Foreldrene mine er skilt.",
+          "ex_ar": "والداي مطلقان.",
+          "img": ""
+        },
+        {
+          "no": "en skilsmisse",
+          "ar": "طلاق",
+          "emoji": "📄",
+          "pos": "subst. m",
+          "forms": "en skilsmisse – -n – -r",
+          "ex": "Skilsmissen var vanskelig for barna.",
+          "ex_ar": "كان الطلاق صعباً على الأطفال.",
+          "img": ""
+        },
+        {
+          "no": "en samboer",
+          "ar": "شريك يسكن معك بلا زواج",
+          "emoji": "🏠",
+          "pos": "subst. m",
+          "forms": "en samboer – samboeren – samboere",
+          "ex": "Han bor med samboeren sin.",
+          "ex_ar": "يسكن مع شريكته.",
+          "img": ""
+        },
+        {
+          "no": "en omsorg",
+          "ar": "رعاية، حضانة",
+          "emoji": "🤱",
+          "pos": "subst. m",
+          "forms": "en omsorg – omsorgen",
+          "ex": "De har delt omsorg for barna.",
+          "ex_ar": "لديهما حضانة مشتركة للأطفال.",
+          "img": ""
+        },
+        {
+          "no": "annenhver",
+          "ar": "كل ثاني (بالتناوب)",
+          "emoji": "🔁",
+          "pos": "pron.",
+          "forms": "annenhver / annethvert",
+          "ex": "Barna er hos meg annenhver uke.",
+          "ex_ar": "الأطفال عندي أسبوعاً بعد أسبوع.",
+          "img": ""
+        },
+        {
+          "no": "å samarbeide",
+          "ar": "يتعاون",
+          "emoji": "🤝",
+          "pos": "verb",
+          "forms": "samarbeider – samarbeidet – har samarbeidet",
+          "ex": "Vi samarbeider godt.",
+          "ex_ar": "نتعاون جيداً.",
+          "img": ""
+        },
+        {
+          "no": "tøff",
+          "ar": "صعب، قاسٍ؛ قوي",
+          "emoji": "🪨",
+          "pos": "adj.",
+          "forms": "tøff – tøft – tøffe",
+          "ex": "Det var en tøff tid.",
+          "ex_ar": "كانت فترة صعبة.",
+          "img": ""
+        },
+        {
+          "no": "et forbilde",
+          "ar": "قدوة",
+          "emoji": "🌟",
+          "pos": "subst. n",
+          "forms": "et forbilde – forbildet – forbilder",
+          "ex": "Foreldre må være gode forbilder.",
+          "ex_ar": "يجب أن يكون الأهل قدوة حسنة.",
+          "img": ""
+        }
+      ],
+      "expressions": [
+        {
+          "no": "å gli fra hverandre",
+          "ar": "يبتعدان عن بعضهما تدريجياً"
+        },
+        {
+          "no": "å være nødt til",
+          "ar": "يكون مضطراً لـ"
+        },
+        {
+          "no": "å ta det rolig",
+          "ar": "يتمهّل، يأخذ الأمور ببساطة"
+        },
+        {
+          "no": "rett og slett",
+          "ar": "ببساطة"
+        }
+      ],
+      "exercises": [
+        {
+          "type": "mcq",
+          "q": "Hvorfor ble Beate og mannen skilt?",
+          "q_ar": "لماذا تطلقا؟",
+          "options": [
+            "De gled fra hverandre og kranglet mye",
+            "Han flyttet til Sverige",
+            "De hadde dårlig økonomi",
+            "Hun traff en ny mann"
+          ],
+          "answer": "De gled fra hverandre og kranglet mye",
+          "explain_ar": "«Vi gled fra hverandre … kranglet hele tiden».",
+          "tag": "reading"
+        },
+        {
+          "type": "mcq",
+          "q": "Vi er skilt, ___ barna bor hos oss annenhver uke.",
+          "q_ar": "نتيجة",
+          "options": [
+            "så",
+            "for",
+            "men",
+            "eller"
+          ],
+          "answer": "så",
+          "explain_ar": "نتيجة ← så.",
+          "tag": "conjunctions"
+        },
+        {
+          "type": "mcq",
+          "q": "Vi samarbeider godt, ___ det er viktig for barna.",
+          "q_ar": "سبب",
+          "options": [
+            "for",
+            "så",
+            "eller",
+            "men"
+          ],
+          "answer": "for",
+          "explain_ar": "سبب ← for.",
+          "tag": "conjunctions"
+        },
+        {
+          "type": "tf",
+          "q": "Barna til Beate har truffet den nye kjæresten.",
+          "q_ar": "صح أم خطأ؟",
+          "options": [
+            "Riktig",
+            "Galt"
+          ],
+          "answer": "Galt",
+          "explain_ar": "«foreløpig har ikke barna truffet ham».",
+          "tag": "reading"
+        },
+        {
+          "type": "fill",
+          "q": "Vi er ___ til å samarbeide. (مضطرون)",
+          "q_ar": "اكتب الكلمة",
+          "answer": "nødt",
+          "explain_ar": "å være nødt til.",
+          "tag": "expressions"
+        },
+        {
+          "type": "open",
+          "q": "Hva er de største utfordringene for barn når foreldrene skiller seg?",
+          "q_ar": "ما أكبر التحديات للأطفال عند طلاق الوالدين؟",
+          "answer": "",
+          "reference": "Barna må bo to steder og flytte annenhver uke. De kan føle seg triste, og det kan være vanskelig å få en bonusmamma eller bonuspappa.",
+          "keywords": [
+            "to steder|annenhver|flytte",
+            "trist|vanskelig|savne",
+            "bonus|ny"
+          ],
+          "explain_ar": "استخدم men / for / så.",
+          "tag": "conjunctions"
+        }
+      ],
+      "speaking": [
+        {
+          "no": "Er skilsmisse vanlig i hjemlandet ditt?",
+          "ar": "هل الطلاق شائع في بلدك؟"
+        },
+        {
+          "no": "Hva synes du om å være samboer i stedet for å gifte seg?",
+          "ar": "ما رأيك في العيش معاً بدلاً من الزواج؟"
+        }
+      ]
+    },
+    {
+      "id": "4.3",
+      "title": "Med mor på sykehjem",
+      "title_ar": "أمي في دار رعاية المسنين",
+      "page": 54,
+      "pageEnd": 55,
+      "emoji": "🏥",
+      "summary_ar": "حوار بين مورتن ويوهانس: أم مورتن (76 سنة) مصابة بالخرف وتعيش في دار رعاية بعد أن نسيت إطفاء الموقد. في الزيارة الأخيرة لم تتعرف على أحفادها. مورتن يشعر بتأنيب الضمير لأنه لا يزورها كثيراً.",
+      "goals_ar": [
+        "مفردات الصحة والشيخوخة",
+        "فهم حوار عاطفي",
+        "V2 والقلب في الكلام اليومي"
+      ],
+      "text": [
+        {
+          "no": "Morten skal besøke moren sin på sykehjemmet i helga. Hun har blitt dement.",
+          "ar": "سيزور مورتن أمه في دار الرعاية في عطلة نهاية الأسبوع. لقد أصيبت بالخرف."
+        },
+        {
+          "no": "I mange år etter at faren gikk bort, greide hun seg godt alene, men etter hvert ble hun stadig mer glemsk.",
+          "ar": "لسنوات كثيرة بعد وفاة الأب تدبّرت أمورها وحدها جيداً، لكن مع الوقت صارت تنسى أكثر فأكثر."
+        },
+        {
+          "no": "Én gang lot hun kokeplata stå på, og det tok fyr på kjøkkenet.",
+          "ar": "ذات مرة تركت الموقد مشتعلاً، فاشتعلت النار في المطبخ."
+        },
+        {
+          "no": "Sist familien var på besøk, visste hun ikke hvem barnebarna var.",
+          "ar": "في آخر زيارة للعائلة لم تعرف مَن هم أحفادها."
+        },
+        {
+          "no": "Morten og kona jobber fulltid, og han får dårlig samvittighet fordi de ikke klarer å besøke henne så ofte.",
+          "ar": "مورتن وزوجته يعملان بدوام كامل، ويشعر بتأنيب الضمير لأنهما لا يستطيعان زيارتها كثيراً."
+        },
+        {
+          "no": "De fleste eldre i Norge, omtrent 80 prosent, bor hjemme og trenger ikke hjelp fra kommunen.",
+          "ar": "معظم كبار السن في النرويج، نحو 80 بالمئة، يعيشون في بيوتهم ولا يحتاجون مساعدة من البلدية."
+        }
+      ],
+      "vocab": [
+        {
+          "no": "et sykehjem",
+          "ar": "دار رعاية المسنين",
+          "emoji": "🏥",
+          "pos": "subst. n",
+          "forms": "et sykehjem – sykehjemmet – sykehjem",
+          "ex": "Bestemor bor på sykehjem.",
+          "ex_ar": "جدتي تسكن في دار رعاية.",
+          "img": "nursing home"
+        },
+        {
+          "no": "dement",
+          "ar": "مصاب بالخرف",
+          "emoji": "🧠",
+          "pos": "adj.",
+          "forms": "dement – dement – demente",
+          "ex": "Mange eldre blir demente.",
+          "ex_ar": "كثير من المسنين يصابون بالخرف.",
+          "img": ""
+        },
+        {
+          "no": "ei kokeplate",
+          "ar": "موقد كهربائي",
+          "emoji": "🍳",
+          "pos": "subst. f",
+          "forms": "ei kokeplate – kokeplata – kokeplater",
+          "ex": "Husk å skru av kokeplata!",
+          "ex_ar": "تذكّر أن تطفئ الموقد!",
+          "img": "electric stove"
+        },
+        {
+          "no": "å brenne",
+          "ar": "يحترق",
+          "emoji": "🔥",
+          "pos": "verb",
+          "forms": "brenner – brant – har brent",
+          "ex": "Det brant i huset.",
+          "ex_ar": "اشتعلت النار في البيت.",
+          "img": ""
+        },
+        {
+          "no": "å kjenne igjen",
+          "ar": "يتعرّف على (شخص يعرفه)",
+          "emoji": "👀",
+          "pos": "verb",
+          "forms": "kjenner igjen – kjente igjen",
+          "ex": "Hun kjente meg ikke igjen.",
+          "ex_ar": "لم تتعرف عليّ.",
+          "img": ""
+        },
+        {
+          "no": "en samvittighet",
+          "ar": "ضمير",
+          "emoji": "😣",
+          "pos": "subst. m",
+          "forms": "en samvittighet – samvittigheten",
+          "ex": "Jeg har dårlig samvittighet.",
+          "ex_ar": "أشعر بتأنيب الضمير.",
+          "img": ""
+        },
+        {
+          "no": "sprek",
+          "ar": "نشيط، بصحة جيدة",
+          "emoji": "🏃‍♀️",
+          "pos": "adj.",
+          "forms": "sprek – sprekt – spreke",
+          "ex": "Han er sprek for alderen.",
+          "ex_ar": "هو نشيط بالنسبة لعمره.",
+          "img": ""
+        },
+        {
+          "no": "en kommune",
+          "ar": "بلدية",
+          "emoji": "🏛️",
+          "pos": "subst. m",
+          "forms": "en kommune – kommunen – kommuner",
+          "ex": "Kommunen gir hjemmehjelp.",
+          "ex_ar": "البلدية تقدم المساعدة المنزلية.",
+          "img": ""
+        }
+      ],
+      "expressions": [
+        {
+          "no": "å ha dårlig samvittighet",
+          "ar": "يشعر بتأنيب الضمير"
+        },
+        {
+          "no": "å stikke innom",
+          "ar": "يمرّ لزيارة قصيرة"
+        },
+        {
+          "no": "å få tida til å strekke til",
+          "ar": "يكفيه الوقت لكل شيء"
+        },
+        {
+          "no": "Så leit!",
+          "ar": "يا للأسف!"
+        }
+      ],
+      "exercises": [
+        {
+          "type": "mcq",
+          "q": "Hvorfor fikk moren plass på sykehjem?",
+          "q_ar": "لماذا انتقلت الأم إلى دار الرعاية؟",
+          "options": [
+            "Det ble for farlig å bo alene",
+            "Hun ville bo nær sønnen",
+            "Hun brakk beinet",
+            "Huset ble solgt"
+          ],
+          "answer": "Det ble for farlig å bo alene",
+          "explain_ar": "بعد حادثة الموقد أصبح العيش وحدها خطراً.",
+          "tag": "reading"
+        },
+        {
+          "type": "tf",
+          "q": "Søsteren til Morten besøker moren oftere enn ham.",
+          "q_ar": "صح أم خطأ؟",
+          "options": [
+            "Riktig",
+            "Galt"
+          ],
+          "answer": "Riktig",
+          "explain_ar": "أخته تسكن أقرب وتمر عليها أكثر.",
+          "tag": "reading"
+        },
+        {
+          "type": "mcq",
+          "q": "I morgen ___ mora mi.",
+          "q_ar": "غداً سأزور أمي",
+          "options": [
+            "skal jeg besøke",
+            "jeg skal besøke",
+            "skal besøke jeg",
+            "jeg besøke skal"
+          ],
+          "answer": "skal jeg besøke",
+          "explain_ar": "V2.",
+          "tag": "word_order"
+        },
+        {
+          "type": "mcq",
+          "q": "Hun kjente ___ barnebarna sine.",
+          "q_ar": "لم تتعرف على",
+          "options": [
+            "ikke igjen",
+            "igjen ikke",
+            "ikke kjent",
+            "ikke kjenne"
+          ],
+          "answer": "ikke igjen",
+          "explain_ar": "kjente ikke igjen — ikke بعد الفعل وقبل الجسيم igjen.",
+          "tag": "word_order"
+        },
+        {
+          "type": "fill",
+          "q": "Jeg har dårlig ___ fordi jeg ikke besøker henne.",
+          "q_ar": "ضمير",
+          "answer": "samvittighet",
+          "explain_ar": "dårlig samvittighet.",
+          "tag": "vocabulary"
+        },
+        {
+          "type": "translate",
+          "q": "Oversett til norsk",
+          "q_ar": "أمي تسكن في دار رعاية المسنين.",
+          "answer": "Mora mi bor på sykehjem",
+          "accept": [
+            "Moren min bor på sykehjem",
+            "Min mor bor på sykehjem",
+            "Mora mi bor på et sykehjem",
+            "Moren min bor på et sykehjem"
+          ],
+          "explain_ar": "på sykehjem.",
+          "tag": "preposition"
+        }
+      ],
+      "speaking": [
+        {
+          "no": "Hvem tar vare på eldre i hjemlandet ditt – familien eller staten?",
+          "ar": "من يعتني بالمسنين في بلدك – العائلة أم الدولة؟"
+        },
+        {
+          "no": "Hva synes du om sykehjem?",
+          "ar": "ما رأيك في دور الرعاية؟"
+        }
+      ]
+    },
+    {
+      "id": "4.4",
+      "title": "En historie fra virkeligheten",
+      "title_ar": "قصة من الواقع",
+      "page": 56,
+      "pageEnd": 57,
+      "emoji": "💌",
+      "summary_ar": "ريدون التقت سفين السويدي في رحلة وأحبّا بعضهما، لكنه كان متزوجاً فعاد لزوجته. بعد أكثر من ثلاثين سنة اتصل بها بعد وفاة زوجته، وأصبحا حبيبين في سن 72.",
+      "goals_ar": [
+        "سرد قصة في الماضي",
+        "preteritum و pluskvamperfektum (hadde + اسم المفعول)",
+        "أدوات الربط في القصة"
+      ],
+      "text": [
+        {
+          "no": "Da Reidun var 39 år, ble hun skilt. Noen år senere dro hun på sydentur med ei venninne.",
+          "ar": "عندما كانت ريدون في التاسعة والثلاثين تطلقت. بعد بضع سنوات ذهبت في رحلة إلى الجنوب مع صديقة."
+        },
+        {
+          "no": "Der traff hun svensken Sven, og de ble veldig forelsket i hverandre.",
+          "ar": "هناك التقت السويدي سفين، ووقعا في حب بعضهما بشدة."
+        },
+        {
+          "no": "Men Sven var gift og hadde barn, og etter en stund valgte han å satse på ekteskapet sitt.",
+          "ar": "لكن سفين كان متزوجاً ولديه أطفال، وبعد فترة اختار أن يحافظ على زواجه."
+        },
+        {
+          "no": "Reidun fant aldri noen ny mann. Hun hadde gitt opp håpet.",
+          "ar": "لم تجد ريدون رجلاً جديداً أبداً. كانت قد فقدت الأمل."
+        },
+        {
+          "no": "For ett år siden ringte Sven plutselig. Han hadde blitt enkemann og hadde aldri glemt henne.",
+          "ar": "قبل سنة اتصل سفين فجأة. كان قد أصبح أرملاً ولم ينسها أبداً."
+        },
+        {
+          "no": "Følelsene fra ungdomstida hadde aldri forsvunnet, og som 72-åringer er de nå et par.",
+          "ar": "المشاعر من أيام الشباب لم تختفِ أبداً، وهما الآن في الثانية والسبعين وصارا زوجين حبيبين."
+        }
+      ],
+      "vocab": [
+        {
+          "no": "forelsket",
+          "ar": "واقع في الحب",
+          "emoji": "😍",
+          "pos": "adj.",
+          "forms": "forelsket – forelsket – forelskede",
+          "ex": "De ble forelsket i hverandre.",
+          "ex_ar": "وقعا في حب بعضهما.",
+          "img": ""
+        },
+        {
+          "no": "et ekteskap",
+          "ar": "زواج",
+          "emoji": "💒",
+          "pos": "subst. n",
+          "forms": "et ekteskap – ekteskapet – ekteskap",
+          "ex": "Ekteskapet varte i 40 år.",
+          "ex_ar": "استمر الزواج 40 سنة.",
+          "img": ""
+        },
+        {
+          "no": "en enkemann",
+          "ar": "أرمل",
+          "emoji": "🖤",
+          "pos": "subst. m",
+          "forms": "en enkemann – -mannen – -menn",
+          "ex": "Han ble enkemann i fjor.",
+          "ex_ar": "أصبح أرملاً العام الماضي.",
+          "img": ""
+        },
+        {
+          "no": "et minne",
+          "ar": "ذكرى",
+          "emoji": "📸",
+          "pos": "subst. n",
+          "forms": "et minne – minnet – minner",
+          "ex": "Det er et godt minne.",
+          "ex_ar": "إنها ذكرى جميلة.",
+          "img": ""
+        },
+        {
+          "no": "å overtale",
+          "ar": "يُقنع",
+          "emoji": "🗣️",
+          "pos": "verb",
+          "forms": "overtaler – overtalte – har overtalt",
+          "ex": "Han overtalte meg til å komme.",
+          "ex_ar": "أقنعني بالمجيء.",
+          "img": ""
+        },
+        {
+          "no": "skeptisk",
+          "ar": "متشكك",
+          "emoji": "🤨",
+          "pos": "adj.",
+          "forms": "skeptisk – skeptisk – skeptiske",
+          "ex": "Jeg var skeptisk først.",
+          "ex_ar": "كنت متشككاً في البداية.",
+          "img": ""
+        },
+        {
+          "no": "fremdeles",
+          "ar": "لا يزال",
+          "emoji": "⏸️",
+          "pos": "adv.",
+          "forms": "",
+          "ex": "Han bor fremdeles i Bergen.",
+          "ex_ar": "لا يزال يسكن في بيرغن.",
+          "img": ""
+        },
+        {
+          "no": "en sydentur",
+          "ar": "رحلة إلى بلد دافئ جنوباً",
+          "emoji": "🏖️",
+          "pos": "subst. m",
+          "forms": "en sydentur – sydenturen",
+          "ex": "Vi skal på sydentur i vinter.",
+          "ex_ar": "سنذهب في رحلة جنوبية هذا الشتاء.",
+          "img": "beach holiday"
+        }
+      ],
+      "expressions": [
+        {
+          "no": "å slå seg til ro med",
+          "ar": "يتقبّل الأمر ويرضى به"
+        },
+        {
+          "no": "å gi opp håpet",
+          "ar": "يفقد الأمل"
+        },
+        {
+          "no": "Vi har ingen tid å miste.",
+          "ar": "ليس لدينا وقت لنضيعه."
+        },
+        {
+          "no": "Det er nesten ikke til å tro.",
+          "ar": "يكاد لا يُصدَّق."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "mcq",
+          "q": "Hvorfor ble ikke Reidun og Sven kjærester første gang?",
+          "q_ar": "لماذا لم يصبحا حبيبين في المرة الأولى؟",
+          "options": [
+            "Sven var gift",
+            "Reidun var gift",
+            "De bodde for langt fra hverandre",
+            "Familien sa nei"
+          ],
+          "answer": "Sven var gift",
+          "explain_ar": "كان متزوجاً ولديه أطفال.",
+          "tag": "reading"
+        },
+        {
+          "type": "mcq",
+          "q": "Da Sven ringte, ___ han blitt enkemann.",
+          "q_ar": "كان قد أصبح",
+          "options": [
+            "hadde",
+            "har",
+            "var",
+            "ble"
+          ],
+          "answer": "hadde",
+          "explain_ar": "قبل نقطة في الماضي ← hadde + اسم المفعول.",
+          "tag": "tense_system"
+        },
+        {
+          "type": "mcq",
+          "q": "___ jeg var 39 år, ble jeg skilt.",
+          "q_ar": "عندما (مرة في الماضي)",
+          "options": [
+            "Da",
+            "Når",
+            "Hvis",
+            "Om"
+          ],
+          "answer": "Da",
+          "explain_ar": "حدث واحد في الماضي ← da.",
+          "tag": "subordinate_clause"
+        },
+        {
+          "type": "tf",
+          "q": "Reidun giftet seg igjen etter sydenturen.",
+          "q_ar": "صح أم خطأ؟",
+          "options": [
+            "Riktig",
+            "Galt"
+          ],
+          "answer": "Galt",
+          "explain_ar": "«jeg fant aldri noen ny mann».",
+          "tag": "reading"
+        },
+        {
+          "type": "fill",
+          "q": "Han ___ (overtale, preteritum) meg til å reise til Sverige.",
+          "q_ar": "اكتب الماضي",
+          "answer": "overtalte",
+          "explain_ar": "overtale – overtalte.",
+          "tag": "verb_form"
+        },
+        {
+          "type": "open",
+          "q": "Gjenfortell historien til Reidun og Sven med 4–5 setninger.",
+          "q_ar": "أعد سرد القصة في 4–5 جمل.",
+          "answer": "",
+          "reference": "Reidun traff Sven på en sydentur. De ble forelsket, men Sven var gift. Mange år senere ringte han, fordi kona hans hadde dødd. Nå er de kjærester igjen.",
+          "keywords": [
+            "sydentur|ferie",
+            "gift",
+            "ringte|tretti år|mange år",
+            "kjærester|forelsket"
+          ],
+          "explain_ar": "استخدم الماضي: traff, ble, ringte, hadde.",
+          "tag": "tense_system"
+        }
+      ],
+      "speaking": [
+        {
+          "no": "Tror du på kjærlighet ved første blikk?",
+          "ar": "هل تؤمن بالحب من النظرة الأولى؟"
+        },
+        {
+          "no": "Fortell om et godt minne fra livet ditt.",
+          "ar": "احكِ عن ذكرى جميلة من حياتك."
+        }
+      ]
+    },
+    {
+      "id": "4.5",
+      "title": "En moderne familie (Helga Flatland)",
+      "title_ar": "عائلة حديثة (رواية هيلغا فلاتلاند)",
+      "page": 58,
+      "pageEnd": 61,
+      "emoji": "📖",
+      "summary_ar": "مقتطف من رواية «عائلة حديثة»: الأب سفيرّه يبلغ السبعين ويدعو أولاده الكبار ليفّ وإيلين وهوكون إلى إيطاليا. هناك يعلن الوالدان أنهما سينفصلان، فتهتز العائلة كلها رغم أن الأبناء بالغون.",
+      "goals_ar": [
+        "قراءة نص أدبي",
+        "التعبير عن المشاعر",
+        "الربط بين الجمل في السرد"
+      ],
+      "text": [
+        {
+          "no": "Helga Flatland har skrevet romanen «En moderne familie», som forteller om en familie som faller fra hverandre.",
+          "ar": "كتبت هيلغا فلاتلاند رواية «عائلة حديثة» التي تحكي عن عائلة تتفكك."
+        },
+        {
+          "no": "Faren, Sverre, fyller 70 år, og foreldrene inviterer de voksne barna Liv, Ellen og Håkon på ferie i Italia.",
+          "ar": "الأب سفيرّه يبلغ السبعين، والوالدان يدعوان أبناءهم البالغين ليفّ وإيلين وهوكون إلى عطلة في إيطاليا."
+        },
+        {
+          "no": "De voksne barna skjønner at noe har forandret seg mellom mor og far.",
+          "ar": "يدرك الأبناء الكبار أن شيئاً قد تغيّر بين الأم والأب."
+        },
+        {
+          "no": "Under middagen forteller foreldrene at de skal skilles.",
+          "ar": "أثناء العشاء يخبرهم الوالدان أنهما سينفصلان."
+        },
+        {
+          "no": "Selv om barna er voksne, blir de sjokkerte og lei seg. Familien de kjente, finnes ikke lenger.",
+          "ar": "مع أن الأبناء بالغون، يُصدمون ويحزنون. العائلة التي عرفوها لم تعد موجودة."
+        },
+        {
+          "no": "Boka viser at en skilsmisse påvirker hele familien, uansett hvor gamle barna er.",
+          "ar": "يُظهر الكتاب أن الطلاق يؤثر على العائلة كلها، مهما كان عمر الأبناء."
+        }
+      ],
+      "vocab": [
+        {
+          "no": "en roman",
+          "ar": "رواية",
+          "emoji": "📚",
+          "pos": "subst. m",
+          "forms": "en roman – romanen – romaner",
+          "ex": "Jeg leser en norsk roman.",
+          "ex_ar": "أقرأ رواية نرويجية.",
+          "img": ""
+        },
+        {
+          "no": "en oppløsning",
+          "ar": "تفكك، انحلال",
+          "emoji": "🧩",
+          "pos": "subst. m",
+          "forms": "en oppløsning – oppløsningen",
+          "ex": "Familien gikk i oppløsning.",
+          "ex_ar": "تفككت العائلة.",
+          "img": ""
+        },
+        {
+          "no": "å merke",
+          "ar": "يلاحظ",
+          "emoji": "🔍",
+          "pos": "verb",
+          "forms": "merker – merket – har merket",
+          "ex": "Jeg merket at han var trist.",
+          "ex_ar": "لاحظت أنه كان حزيناً.",
+          "img": ""
+        },
+        {
+          "no": "lei seg",
+          "ar": "حزين، آسف",
+          "emoji": "😢",
+          "pos": "uttrykk",
+          "forms": "",
+          "ex": "Hun ble lei seg.",
+          "ex_ar": "حزنت.",
+          "img": ""
+        },
+        {
+          "no": "å påvirke",
+          "ar": "يؤثر على",
+          "emoji": "🌊",
+          "pos": "verb",
+          "forms": "påvirker – påvirket – har påvirket",
+          "ex": "Det påvirker hele familien.",
+          "ex_ar": "هذا يؤثر على العائلة كلها.",
+          "img": ""
+        },
+        {
+          "no": "en stemning",
+          "ar": "جو، مزاج عام",
+          "emoji": "🌫️",
+          "pos": "subst. m",
+          "forms": "en stemning – stemningen",
+          "ex": "Stemningen var spent.",
+          "ex_ar": "كان الجو متوتراً.",
+          "img": ""
+        },
+        {
+          "no": "å fylle (år)",
+          "ar": "يبلغ (عمراً)",
+          "emoji": "🎉",
+          "pos": "verb",
+          "forms": "fyller – fylte – har fylt",
+          "ex": "Han fyller 70 år i dag.",
+          "ex_ar": "يبلغ السبعين اليوم.",
+          "img": ""
+        }
+      ],
+      "expressions": [
+        {
+          "no": "å gå i oppløsning",
+          "ar": "يتفكك"
+        },
+        {
+          "no": "Det går opp for meg at …",
+          "ar": "أدرك فجأة أن…"
+        },
+        {
+          "no": "uansett hvor gamle",
+          "ar": "مهما كان عمرهم"
+        }
+      ],
+      "exercises": [
+        {
+          "type": "mcq",
+          "q": "Hvorfor reiser familien til Italia?",
+          "q_ar": "لماذا تسافر العائلة إلى إيطاليا؟",
+          "options": [
+            "For å feire farens 70-årsdag",
+            "For å feire et bryllup",
+            "Fordi Liv skal flytte dit",
+            "For å besøke besteforeldrene"
+          ],
+          "answer": "For å feire farens 70-årsdag",
+          "explain_ar": "الأب يبلغ السبعين.",
+          "tag": "reading"
+        },
+        {
+          "type": "tf",
+          "q": "Barna reagerer ikke fordi de er voksne.",
+          "q_ar": "صح أم خطأ؟",
+          "options": [
+            "Riktig",
+            "Galt"
+          ],
+          "answer": "Galt",
+          "explain_ar": "يُصدمون ويحزنون رغم أنهم بالغون.",
+          "tag": "reading"
+        },
+        {
+          "type": "mcq",
+          "q": "Selv om barna er voksne, ___ sjokkerte.",
+          "q_ar": "اختر الترتيب",
+          "options": [
+            "blir de",
+            "de blir",
+            "blir",
+            "de er blir"
+          ],
+          "answer": "blir de",
+          "explain_ar": "الجملة التابعة في البداية ← فعل + فاعل.",
+          "tag": "word_order"
+        },
+        {
+          "type": "fill",
+          "q": "Faren ___ 70 år neste uke. (يبلغ)",
+          "q_ar": "الفعل",
+          "answer": "fyller",
+          "explain_ar": "å fylle år.",
+          "tag": "vocabulary"
+        },
+        {
+          "type": "open",
+          "q": "Hvorfor tror du det er vanskelig for voksne barn når foreldrene skiller seg?",
+          "q_ar": "لماذا يصعب الأمر على الأبناء البالغين برأيك؟",
+          "answer": "",
+          "reference": "Det er vanskelig fordi familien har vært den samme hele livet. Barna mister bildet av familien sin, og høytider og ferier blir annerledes.",
+          "keywords": [
+            "fordi",
+            "familie|familien",
+            "annerledes|mister|trist"
+          ],
+          "explain_ar": "علّل برأيك.",
+          "tag": "reading"
+        }
+      ],
+      "speaking": [
+        {
+          "no": "Hva er en «moderne familie» for deg?",
+          "ar": "ما هي «العائلة الحديثة» بالنسبة لك؟"
+        },
+        {
+          "no": "Har du lest en roman på norsk? Fortell.",
+          "ar": "هل قرأت رواية بالنرويجية؟ احكِ."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,971 @@
+{
+  "no": 9,
+  "title": "Helse og livsstil",
+  "title_ar": "الصحة ونمط الحياة",
+  "pages": [
+    117,
+    130
+  ],
+  "emoji": "🍎",
+  "theme_ar": "كيف نحافظ على صحتنا، الرياضة والتدخين والحمية، الصحة في النرويج، النصائح الغذائية، والصحة النفسية.",
+  "grammar": [
+    "det"
+  ],
+  "lessons": [
+    {
+      "id": "9.1",
+      "title": "Hva gjør du for å ta vare på helsa?",
+      "title_ar": "ماذا تفعل للحفاظ على صحتك؟",
+      "page": 118,
+      "pageEnd": 121,
+      "emoji": "🏃",
+      "summary_ar": "خمسة أشخاص يتحدثون عن الصحة: امرأة ترى أن التركيز على الجسد مبالغ فيه، رجل أقلع عن التدخين، شاب «مدمن» على الرياضة، رجل علاقته بالرياضة مسترخية، وامرأة خسرت 30 كيلو. ثم مقال رأي «كافئ نفسك بكعكة قرفة».",
+      "goals_ar": [
+        "التعبير عن العادات الصحية",
+        "جمل det: Det står en sykkel i kjelleren",
+        "فهم مقال رأي (leserinnlegg)"
+      ],
+      "text": [
+        {
+          "no": "Berit mener at folk er altfor opptatt av kropp og trening nå til dags.",
+          "ar": "ترى بيريت أن الناس منشغلون أكثر من اللازم بالجسم والرياضة هذه الأيام."
+        },
+        {
+          "no": "Det står en treningssykkel i kjelleren hennes, men hun bruker den som tørkestativ.",
+          "ar": "توجد دراجة رياضية في قبوها، لكنها تستعملها منشراً للغسيل."
+        },
+        {
+          "no": "Harald stumpet røyken etter tjue år. Nå kjenner han at pusten fungerer bedre, og han sparer mye penger.",
+          "ar": "أقلع هارالد عن التدخين بعد عشرين سنة. الآن يشعر أن تنفسه أفضل، ويوفر مالاً كثيراً."
+        },
+        {
+          "no": "Samir trener fire ganger i uka og blir sur hvis han ikke får trent.",
+          "ar": "يتمرن سمير أربع مرات في الأسبوع ويصبح متجهماً إذا لم يستطع التمرن."
+        },
+        {
+          "no": "Morten har et avslappet forhold til trening. Han sykler til jobb når været er greit.",
+          "ar": "علاقة مورتن بالرياضة مسترخية. يذهب إلى العمل بالدراجة عندما يكون الطقس مناسباً."
+        },
+        {
+          "no": "Helene var overvektig, og det ble en ond sirkel. Da legen advarte henne mot diabetes, tok hun seg sammen.",
+          "ar": "كانت هيلينه بدينة، وصار الأمر حلقة مفرغة. عندما حذرها الطبيب من السكري، تمالكت نفسها."
+        },
+        {
+          "no": "I løpet av to år har hun gått ned 30 kilo, og hun føler seg som en helt ny person.",
+          "ar": "خلال سنتين خسرت 30 كيلوغراماً، وتشعر أنها شخص جديد تماماً."
+        },
+        {
+          "no": "I et leserinnlegg skriver ei ung kvinne at slankehysteriet har gått for langt: «Unn deg en kanelbolle!»",
+          "ar": "في مقال رأي تكتب شابة أن هوس الحمية تجاوز الحد: «كافئي نفسك بكعكة قرفة!»"
+        }
+      ],
+      "vocab": [
+        {
+          "no": "å ta vare på",
+          "ar": "يعتني بـ، يحافظ على",
+          "emoji": "🤲",
+          "pos": "uttrykk",
+          "forms": "tar – tok – har tatt vare på",
+          "ex": "Du må ta vare på helsa.",
+          "ex_ar": "يجب أن تحافظ على صحتك.",
+          "img": ""
+        },
+        {
+          "no": "å slanke seg",
+          "ar": "يتبع حمية لإنقاص الوزن",
+          "emoji": "⚖️",
+          "pos": "verb refl.",
+          "forms": "slanker – slanket – har slanket seg",
+          "ex": "Mange slanker seg etter jul.",
+          "ex_ar": "كثيرون يتبعون حمية بعد عيد الميلاد.",
+          "img": "diet"
+        },
+        {
+          "no": "å stumpe røyken",
+          "ar": "يقلع عن التدخين",
+          "emoji": "🚭",
+          "pos": "uttrykk",
+          "forms": "stumper – stumpet – har stumpet",
+          "ex": "Han stumpet røyken i fjor.",
+          "ex_ar": "أقلع عن التدخين السنة الماضية.",
+          "img": "no smoking"
+        },
+        {
+          "no": "overvektig",
+          "ar": "بدين، وزنه زائد",
+          "emoji": "🍔",
+          "pos": "adj.",
+          "forms": "overvektig – overvektige",
+          "ex": "Overvekt kan gi diabetes.",
+          "ex_ar": "الوزن الزائد قد يسبب السكري.",
+          "img": ""
+        },
+        {
+          "no": "å legge på seg",
+          "ar": "يزيد وزنه",
+          "emoji": "📈",
+          "pos": "uttrykk",
+          "forms": "legger – la – har lagt på seg",
+          "ex": "Jeg la på meg i ferien.",
+          "ex_ar": "زاد وزني في الإجازة.",
+          "img": ""
+        },
+        {
+          "no": "å trøstespise",
+          "ar": "يأكل للمواساة (أكل عاطفي)",
+          "emoji": "🍫",
+          "pos": "verb",
+          "forms": "trøstespiser – trøstespiste",
+          "ex": "Hun trøstespiste foran tv-en.",
+          "ex_ar": "كانت تأكل للمواساة أمام التلفاز.",
+          "img": "chocolate"
+        },
+        {
+          "no": "en kanelbolle",
+          "ar": "كعكة القرفة",
+          "emoji": "🥐",
+          "pos": "subst. m",
+          "forms": "en kanelbolle – -n – -r",
+          "ex": "Jeg kjøpte en kanelbolle på kafeen.",
+          "ex_ar": "اشتريت كعكة قرفة في المقهى.",
+          "img": "cinnamon roll"
+        },
+        {
+          "no": "et selvbilde",
+          "ar": "صورة الذات",
+          "emoji": "🪞",
+          "pos": "subst. n",
+          "forms": "et selvbilde – -t – -r",
+          "ex": "Mange unge sliter med selvbildet.",
+          "ex_ar": "كثير من الشباب يعانون من صورتهم الذاتية.",
+          "img": ""
+        },
+        {
+          "no": "å unne seg",
+          "ar": "يكافئ نفسه بشيء، يسمح لنفسه",
+          "emoji": "🎁",
+          "pos": "verb refl.",
+          "forms": "unner – unnet – har unnet seg",
+          "ex": "Unn deg noe godt i helga.",
+          "ex_ar": "كافئ نفسك بشيء لذيذ في عطلة الأسبوع.",
+          "img": ""
+        }
+      ],
+      "expressions": [
+        {
+          "no": "Det ble en ond sirkel.",
+          "ar": "صار الأمر حلقة مفرغة."
+        },
+        {
+          "no": "å ta seg sammen",
+          "ar": "يتمالك نفسه، يجمع قواه"
+        },
+        {
+          "no": "å være i god form",
+          "ar": "أن يكون لائقاً بدنياً"
+        },
+        {
+          "no": "Hva er det verste som kan skje?",
+          "ar": "ما أسوأ ما يمكن أن يحدث؟"
+        }
+      ],
+      "exercises": [
+        {
+          "type": "mcq",
+          "q": "Hva gjorde Harald for helsa?",
+          "q_ar": "ماذا فعل هارالد من أجل صحته؟",
+          "options": [
+            "Han sluttet å røyke",
+            "Han begynte å sykle",
+            "Han slanket seg",
+            "Han trente styrke"
+          ],
+          "answer": "Han sluttet å røyke",
+          "explain_ar": "stumpe røyken = الإقلاع عن التدخين.",
+          "tag": "reading"
+        },
+        {
+          "type": "fill",
+          "q": "___ står en treningssykkel i kjelleren.",
+          "q_ar": "توجد دراجة رياضية في القبو.",
+          "answer": "Det",
+          "explain_ar": "جملة det تقدّم شيئاً غير معرّف: Det står/ligger/sitter + فاعل غير معرّف.",
+          "tag": "det_sentence"
+        },
+        {
+          "type": "tf",
+          "q": "Helene gikk ned 30 kilo på ett år.",
+          "q_ar": "خسرت هيلينه 30 كيلو في سنة واحدة.",
+          "answer": "Galt",
+          "explain_ar": "في النص: på to år (في سنتين).",
+          "tag": "reading"
+        },
+        {
+          "type": "mcq",
+          "q": "«Å trøstespise» betyr …",
+          "q_ar": "معنى trøstespise …",
+          "options": [
+            "å spise noe godt for å føle seg bedre",
+            "å spise sunn mat",
+            "å spise sammen med venner",
+            "å slutte å spise"
+          ],
+          "answer": "å spise noe godt for å føle seg bedre",
+          "explain_ar": "trøst = مواساة + spise = أكل.",
+          "tag": "vocabulary"
+        },
+        {
+          "type": "order",
+          "q": "Lag en setning: (en pakke / Det / i skapet / ligger / røyk)",
+          "q_ar": "رتّب: توجد علبة سجائر في الخزانة.",
+          "options": [
+            "Det",
+            "ligger",
+            "en pakke",
+            "røyk",
+            "i skapet"
+          ],
+          "answer": "Det ligger en pakke røyk i skapet",
+          "explain_ar": "Det + فعل الوضعية (ligger) + الفاعل غير المعرّف + المكان.",
+          "tag": "det_sentence"
+        },
+        {
+          "type": "translate",
+          "q": "أقلعت عن التدخين قبل سنة.",
+          "q_ar": "ترجم إلى النرويجية.",
+          "answer": "Jeg sluttet å røyke for et år siden",
+          "accept": [
+            "Jeg stumpet røyken for et år siden",
+            "Jeg sluttet å røyke for ett år siden"
+          ],
+          "explain_ar": "for … siden = قبل (زمن). الماضي البسيط sluttet.",
+          "tag": "verb_tense"
+        },
+        {
+          "type": "open",
+          "q": "Hva gjør du for å ta vare på helsa? Skriv 3–4 setninger.",
+          "q_ar": "ماذا تفعل للحفاظ على صحتك؟ اكتب 3–4 جمل.",
+          "answer": "",
+          "reference": "Jeg prøver å gå tur hver dag. Jeg spiser mye grønnsaker og drikker vann. Jeg røyker ikke, og jeg sover minst sju timer.",
+          "keywords": [
+            "tur|trener|trening|sykler|går",
+            "spiser|mat|grønnsaker|frukt",
+            "sover|søvn|røyker|vann"
+          ],
+          "explain_ar": "استعمل جملاً قصيرة بترتيب V2 وكلمات عن الأكل والرياضة والنوم.",
+          "tag": "vocabulary"
+        }
+      ],
+      "speaking": [
+        {
+          "no": "Jeg har et avslappet forhold til trening.",
+          "ar": "علاقتي بالرياضة مسترخية."
+        },
+        {
+          "no": "Det viktigste jeg har gjort for helsa, er å slutte å røyke.",
+          "ar": "أهم ما فعلته لصحتي هو الإقلاع عن التدخين."
+        },
+        {
+          "no": "Unn deg en kanelbolle – hva er det verste som kan skje?",
+          "ar": "كافئ نفسك بكعكة قرفة – ما أسوأ ما يمكن أن يحدث؟"
+        }
+      ]
+    },
+    {
+      "id": "9.2",
+      "title": "Helse i Norge",
+      "title_ar": "الصحة في النرويج",
+      "page": 122,
+      "pageEnd": 123,
+      "emoji": "🏥",
+      "summary_ar": "معظم النرويجيين راضون عن صحتهم، ومتوسط العمر ارتفع كثيراً. لكن أمراض نمط الحياة مثل أمراض القلب والسكري من النوع الثاني وبعض السرطانات أصبحت شائعة.",
+      "goals_ar": [
+        "قراءة إحصاءات بسيطة",
+        "مفردات الأمراض والخدمات الصحية",
+        "جمل det مع verb: Det finnes / Det blir"
+      ],
+      "text": [
+        {
+          "no": "Åtte av ti nordmenn sier at de er fornøyd med helsa si.",
+          "ar": "ثمانية من كل عشرة نرويجيين يقولون إنهم راضون عن صحتهم."
+        },
+        {
+          "no": "Forventet levealder har økt med rundt 25 år de siste hundre årene.",
+          "ar": "ارتفع متوسط العمر المتوقع بنحو 25 سنة خلال المئة سنة الأخيرة."
+        },
+        {
+          "no": "Det skyldes bedre hygiene, vaksiner, bedre boliger og et godt helsevesen.",
+          "ar": "يعود ذلك إلى نظافة أفضل ولقاحات ومساكن أفضل ونظام صحي جيد."
+        },
+        {
+          "no": "Samtidig er det flere som får livsstilssykdommer.",
+          "ar": "في الوقت نفسه هناك عدد أكبر من الناس يصابون بأمراض نمط الحياة."
+        },
+        {
+          "no": "Hjertesykdom, diabetes type 2 og enkelte kreftformer har sammenheng med hva vi spiser, om vi røyker, og hvor mye vi beveger oss.",
+          "ar": "أمراض القلب والسكري من النوع الثاني وبعض أنواع السرطان مرتبطة بما نأكله، وبالتدخين، وبمقدار حركتنا."
+        },
+        {
+          "no": "Det finnes mye man kan gjøre selv for å forebygge slike sykdommer.",
+          "ar": "هناك الكثير مما يمكن للمرء فعله بنفسه للوقاية من هذه الأمراض."
+        },
+        {
+          "no": "Når man er syk, går man først til fastlegen. Om natta og i helgene kan man ringe legevakta.",
+          "ar": "عندما يمرض المرء يذهب أولاً إلى طبيبه الثابت. وفي الليل وعطلة الأسبوع يمكن الاتصال بالطوارئ الطبية."
+        }
+      ],
+      "vocab": [
+        {
+          "no": "en levealder",
+          "ar": "متوسط العمر",
+          "emoji": "👵",
+          "pos": "subst. m",
+          "forms": "en levealder – levealderen",
+          "ex": "Levealderen øker.",
+          "ex_ar": "متوسط العمر يرتفع.",
+          "img": ""
+        },
+        {
+          "no": "en livsstilssykdom",
+          "ar": "مرض نمط الحياة",
+          "emoji": "🩸",
+          "pos": "subst. m",
+          "forms": "en livsstilssykdom – -men – -mer",
+          "ex": "Diabetes type 2 er en livsstilssykdom.",
+          "ex_ar": "السكري من النوع 2 مرض نمط حياة.",
+          "img": ""
+        },
+        {
+          "no": "et kosthold",
+          "ar": "نظام غذائي",
+          "emoji": "🥗",
+          "pos": "subst. n",
+          "forms": "et kosthold – kostholdet",
+          "ex": "Et sunt kosthold er viktig.",
+          "ex_ar": "النظام الغذائي الصحي مهم.",
+          "img": "healthy food"
+        },
+        {
+          "no": "å forebygge",
+          "ar": "يقي من، يمنع مسبقاً",
+          "emoji": "🛡️",
+          "pos": "verb",
+          "forms": "forebygger – forebygde – har forebygd",
+          "ex": "Trening forebygger sykdom.",
+          "ex_ar": "الرياضة تقي من المرض.",
+          "img": ""
+        },
+        {
+          "no": "en fastlege",
+          "ar": "الطبيب الثابت (طبيب العائلة)",
+          "emoji": "👨‍⚕️",
+          "pos": "subst. m",
+          "forms": "en fastlege – -n – -r",
+          "ex": "Jeg har time hos fastlegen.",
+          "ex_ar": "لدي موعد عند طبيبي.",
+          "img": "doctor"
+        },
+        {
+          "no": "ei legevakt",
+          "ar": "الطوارئ الطبية",
+          "emoji": "🚑",
+          "pos": "subst. f",
+          "forms": "ei legevakt – legevakta",
+          "ex": "Ring legevakta om natta.",
+          "ex_ar": "اتصل بالطوارئ ليلاً.",
+          "img": "ambulance"
+        },
+        {
+          "no": "en vaksine",
+          "ar": "لقاح",
+          "emoji": "💉",
+          "pos": "subst. m",
+          "forms": "en vaksine – -n – -r",
+          "ex": "Barna får vaksiner.",
+          "ex_ar": "الأطفال يأخذون اللقاحات.",
+          "img": "vaccine"
+        },
+        {
+          "no": "å skyldes",
+          "ar": "يعود سببه إلى",
+          "emoji": "🔗",
+          "pos": "verb (s-verb)",
+          "forms": "skyldes – skyldtes",
+          "ex": "Det skyldes dårlig kosthold.",
+          "ex_ar": "يعود ذلك إلى غذاء سيئ.",
+          "img": ""
+        }
+      ],
+      "expressions": [
+        {
+          "no": "å henge sammen med",
+          "ar": "يرتبط بـ"
+        },
+        {
+          "no": "åtte av ti",
+          "ar": "ثمانية من كل عشرة"
+        },
+        {
+          "no": "Det finnes mye man kan gjøre.",
+          "ar": "هناك الكثير مما يمكن فعله."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "mcq",
+          "q": "Hvor mange nordmenn er fornøyd med helsa si?",
+          "q_ar": "كم نرويجياً راضٍ عن صحته؟",
+          "options": [
+            "8 av 10",
+            "5 av 10",
+            "3 av 10",
+            "alle"
+          ],
+          "answer": "8 av 10",
+          "explain_ar": "Åtte av ti = 80%.",
+          "tag": "reading"
+        },
+        {
+          "type": "tf",
+          "q": "Livsstilssykdommer henger sammen med kosthold og aktivitet.",
+          "q_ar": "أمراض نمط الحياة مرتبطة بالغذاء والنشاط.",
+          "answer": "Riktig",
+          "explain_ar": "henger sammen med = مرتبطة بـ.",
+          "tag": "reading"
+        },
+        {
+          "type": "fill",
+          "q": "Det ___ mange typer kreft. (å finnes)",
+          "q_ar": "توجد أنواع كثيرة من السرطان.",
+          "answer": "finnes",
+          "explain_ar": "Det finnes = يوجد. فعل ينتهي بـ -s في المضارع.",
+          "tag": "det_sentence"
+        },
+        {
+          "type": "match",
+          "q": "Koble ordene.",
+          "q_ar": "صِل الكلمات بمعانيها.",
+          "pairs": [
+            {
+              "no": "fastlege",
+              "ar": "طبيب العائلة"
+            },
+            {
+              "no": "legevakt",
+              "ar": "الطوارئ الطبية"
+            },
+            {
+              "no": "kosthold",
+              "ar": "نظام غذائي"
+            },
+            {
+              "no": "vaksine",
+              "ar": "لقاح"
+            }
+          ],
+          "answer": "",
+          "explain_ar": "مفردات الخدمات الصحية.",
+          "tag": "vocabulary"
+        },
+        {
+          "type": "mcq",
+          "q": "Hvor går du først når du er syk?",
+          "q_ar": "إلى أين تذهب أولاً عندما تمرض؟",
+          "options": [
+            "til fastlegen",
+            "til sykehuset",
+            "til apoteket",
+            "til NAV"
+          ],
+          "answer": "til fastlegen",
+          "explain_ar": "في النرويج نبدأ بالطبيب الثابت، والطوارئ في الليل.",
+          "tag": "reading"
+        },
+        {
+          "type": "translate",
+          "q": "الرياضة تقي من الأمراض.",
+          "q_ar": "ترجم.",
+          "answer": "Trening forebygger sykdommer",
+          "accept": [
+            "Trening forebygger sykdom",
+            "Fysisk aktivitet forebygger sykdommer"
+          ],
+          "explain_ar": "forebygge = يقي.",
+          "tag": "vocabulary"
+        }
+      ],
+      "speaking": [
+        {
+          "no": "Forventet levealder har økt med 25 år.",
+          "ar": "ارتفع متوسط العمر المتوقع 25 سنة."
+        },
+        {
+          "no": "Det finnes mye man kan gjøre selv.",
+          "ar": "هناك الكثير مما يمكن فعله بنفسك."
+        }
+      ]
+    },
+    {
+      "id": "9.3",
+      "title": "I butikken",
+      "title_ar": "في المتجر",
+      "page": 124,
+      "pageEnd": 125,
+      "emoji": "🛒",
+      "summary_ar": "حوار مضحك بين رونه الذي يحب البرغر والبيتزا ولا يتمرن، وكريستين التي تتمرن كل يوم وتشرب عصائر السبانخ. ثم نصائح مديرية الصحة الغذائية.",
+      "goals_ar": [
+        "لغة الحوار غير الرسمي والسخرية",
+        "نصائح وتوصيات: bør, anbefaler",
+        "مفردات الطعام الصحي"
+      ],
+      "text": [
+        {
+          "no": "Rune møter Kristin i butikken. Hun kommer rett fra trening.",
+          "ar": "يلتقي رونه بكريستين في المتجر. هي آتية مباشرة من التمرين."
+        },
+        {
+          "no": "Kristin sier: «Uten trening føles dagen meningsløs.»",
+          "ar": "تقول كريستين: «بدون رياضة أشعر أن اليوم بلا معنى.»"
+        },
+        {
+          "no": "Rune har hamburgere og pizza i handlekurven, og Kristin har spinat og grønnkål.",
+          "ar": "في سلة رونه برغر وبيتزا، وفي سلة كريستين سبانخ وكرنب أخضر."
+        },
+        {
+          "no": "Rune mener at de ekstra årene man får av å trene, kommer på slutten av livet.",
+          "ar": "يرى رونه أن السنوات الإضافية التي يكسبها المرء من التمرين تأتي في آخر العمر."
+        },
+        {
+          "no": "Helsedirektoratet anbefaler å spise mer grønnsaker, frukt, bær og fisk.",
+          "ar": "توصي مديرية الصحة بأكل مزيد من الخضار والفواكه والتوت والسمك."
+        },
+        {
+          "no": "Man bør velge grove kornprodukter og drikke vann i stedet for juice og brus.",
+          "ar": "ينبغي اختيار منتجات الحبوب الكاملة وشرب الماء بدل العصير والمشروبات الغازية."
+        },
+        {
+          "no": "Det er også lurt å begrense salt, sukker og rødt kjøtt.",
+          "ar": "ومن الحكمة أيضاً التقليل من الملح والسكر واللحم الأحمر."
+        }
+      ],
+      "vocab": [
+        {
+          "no": "en handlekurv",
+          "ar": "سلة التسوق",
+          "emoji": "🧺",
+          "pos": "subst. m",
+          "forms": "en handlekurv – -en – -er",
+          "ex": "Handlekurven er full.",
+          "ex_ar": "سلة التسوق ممتلئة.",
+          "img": "shopping basket"
+        },
+        {
+          "no": "spinat",
+          "ar": "سبانخ",
+          "emoji": "🥬",
+          "pos": "subst. m",
+          "forms": "spinat – spinaten",
+          "ex": "Hun lager smoothie av spinat.",
+          "ex_ar": "تعدّ عصيراً من السبانخ.",
+          "img": "spinach"
+        },
+        {
+          "no": "grove kornprodukter",
+          "ar": "منتجات الحبوب الكاملة",
+          "emoji": "🌾",
+          "pos": "uttrykk",
+          "forms": "grov – grovt – grove",
+          "ex": "Spis grovt brød.",
+          "ex_ar": "كل خبزاً أسمر.",
+          "img": "whole grain bread"
+        },
+        {
+          "no": "et bær",
+          "ar": "توت (حبة)",
+          "emoji": "🫐",
+          "pos": "subst. n",
+          "forms": "et bær – bæret – bær",
+          "ex": "Blåbær er sunt.",
+          "ex_ar": "التوت الأزرق صحي.",
+          "img": "blueberries"
+        },
+        {
+          "no": "en brus",
+          "ar": "مشروب غازي",
+          "emoji": "🥤",
+          "pos": "subst. m",
+          "forms": "en brus – brusen",
+          "ex": "Drikk vann i stedet for brus.",
+          "ex_ar": "اشرب الماء بدل المشروبات الغازية.",
+          "img": "soda"
+        },
+        {
+          "no": "å anbefale",
+          "ar": "يوصي، ينصح",
+          "emoji": "👍",
+          "pos": "verb",
+          "forms": "anbefaler – anbefalte – har anbefalt",
+          "ex": "Legen anbefaler mer mosjon.",
+          "ex_ar": "الطبيب يوصي بمزيد من الحركة.",
+          "img": ""
+        },
+        {
+          "no": "å begrense",
+          "ar": "يحدّ من، يقلّل",
+          "emoji": "✋",
+          "pos": "verb",
+          "forms": "begrenser – begrenset",
+          "ex": "Begrens sukkeret.",
+          "ex_ar": "قلّل السكر.",
+          "img": ""
+        },
+        {
+          "no": "søppelmat",
+          "ar": "الأكل غير الصحي (الوجبات السريعة)",
+          "emoji": "🍕",
+          "pos": "subst. m",
+          "forms": "søppelmat – søppelmaten",
+          "ex": "Han spiser mye søppelmat.",
+          "ex_ar": "يأكل كثيراً من الوجبات غير الصحية.",
+          "img": "fast food"
+        }
+      ],
+      "expressions": [
+        {
+          "no": "Lenge siden sist!",
+          "ar": "منذ زمن لم نلتقِ!"
+        },
+        {
+          "no": "i hvert fall",
+          "ar": "على الأقل، على كل حال"
+        },
+        {
+          "no": "å kaste bort tida",
+          "ar": "يضيّع الوقت"
+        },
+        {
+          "no": "Den aller største rikdom er god helse.",
+          "ar": "أعظم ثروة هي الصحة الجيدة."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "mcq",
+          "q": "Hva har Kristin i handlekurven?",
+          "q_ar": "ماذا في سلة كريستين؟",
+          "options": [
+            "spinat og grønnkål",
+            "pizza",
+            "hamburgere",
+            "brus"
+          ],
+          "answer": "spinat og grønnkål",
+          "explain_ar": "كريستين تأكل بشكل صحي.",
+          "tag": "reading"
+        },
+        {
+          "type": "tf",
+          "q": "Rune trener hver dag.",
+          "q_ar": "رونه يتمرن كل يوم.",
+          "answer": "Galt",
+          "explain_ar": "رونه لا يتمرن ويحب الوجبات السريعة.",
+          "tag": "reading"
+        },
+        {
+          "type": "fill",
+          "q": "Drikk vann i ___ for brus.",
+          "q_ar": "اشرب الماء بدل المشروبات الغازية.",
+          "answer": "stedet",
+          "explain_ar": "i stedet for = بدلاً من.",
+          "tag": "preposition"
+        },
+        {
+          "type": "mcq",
+          "q": "Hva anbefaler IKKE Helsedirektoratet?",
+          "q_ar": "ماذا لا توصي به مديرية الصحة؟",
+          "options": [
+            "mer juice og brus",
+            "mer fisk",
+            "mer grønnsaker",
+            "grove kornprodukter"
+          ],
+          "answer": "mer juice og brus",
+          "explain_ar": "النصيحة: الماء بدل العصير والغازيات.",
+          "tag": "reading"
+        },
+        {
+          "type": "order",
+          "q": "Lag en setning: (bør / Man / sukker / spise / mindre)",
+          "q_ar": "رتّب: ينبغي أكل سكر أقل.",
+          "options": [
+            "Man",
+            "bør",
+            "spise",
+            "mindre",
+            "sukker"
+          ],
+          "answer": "Man bør spise mindre sukker",
+          "explain_ar": "bør + مصدر بدون å.",
+          "tag": "infinitive"
+        },
+        {
+          "type": "translate",
+          "q": "منذ زمن لم نلتقِ!",
+          "q_ar": "ترجم التحية.",
+          "answer": "Lenge siden sist",
+          "explain_ar": "تحية شائعة عند لقاء شخص بعد مدة.",
+          "tag": "expressions"
+        }
+      ],
+      "speaking": [
+        {
+          "no": "Uten trening føles dagen meningsløs.",
+          "ar": "يوم بلا تمرين يوم بلا معنى."
+        },
+        {
+          "no": "Man bør spise mer grønnsaker, frukt og fisk.",
+          "ar": "ينبغي أكل مزيد من الخضار والفاكهة والسمك."
+        }
+      ]
+    },
+    {
+      "id": "9.4",
+      "title": "Psykisk helse",
+      "title_ar": "الصحة النفسية",
+      "page": 126,
+      "pageEnd": 129,
+      "emoji": "🧠",
+      "summary_ar": "الصحة النفسية تتعلق بالأفكار والمشاعر. كان الحديث عنها محرّماً، والآن هناك انفتاح أكبر. المهاجرون قد يعانون من الحرب والفقد والوحدة ومراحل التكيف. «خمسة في اليوم» للصحة النفسية.",
+      "goals_ar": [
+        "الحديث عن المشاعر",
+        "مراحل التكيف في بلد جديد",
+        "نصائح بصيغة الأمر: Vær sosial!"
+      ],
+      "text": [
+        {
+          "no": "Psykisk helse dreier seg om hva vi tenker og føler, og om hvordan vi har det inni oss.",
+          "ar": "الصحة النفسية تتعلق بما نفكّر فيه ونشعر به، وبحالنا من الداخل."
+        },
+        {
+          "no": "Før var psykiske plager noe man ikke snakket om, men i dag er folk mer åpne.",
+          "ar": "في الماضي كانت المشاكل النفسية شيئاً لا يُتحدّث عنه، لكن الناس اليوم أكثر انفتاحاً."
+        },
+        {
+          "no": "Mange kjente personer har stått fram og fortalt om depresjon og angst.",
+          "ar": "كثير من المشاهير خرجوا للعلن وتحدثوا عن الاكتئاب والقلق."
+        },
+        {
+          "no": "Noen innvandrere har opplevd krig og tap, og mange savner familien sin.",
+          "ar": "بعض المهاجرين عاشوا الحرب والفقد، وكثيرون يشتاقون إلى عائلاتهم."
+        },
+        {
+          "no": "I starten er man ofte optimistisk, men etter en stund blir ikke alt som man hadde håpet.",
+          "ar": "في البداية يكون المرء متفائلاً غالباً، لكن بعد فترة لا يصبح كل شيء كما كان يأمل."
+        },
+        {
+          "no": "Husk at slike følelser er vanlige, og at de fleste kommer seg gjennom en slik periode.",
+          "ar": "تذكّر أن مثل هذه المشاعر عادية، وأن معظم الناس يتجاوزون مثل هذه الفترة."
+        },
+        {
+          "no": "Fem gode råd for psykisk helse: Vær sammen med andre, vær i bevegelse, legg merke til omgivelsene, lær noe nytt og gi noe til andre.",
+          "ar": "خمس نصائح جيدة للصحة النفسية: كن مع الآخرين، تحرّك، انتبه لما حولك، تعلّم شيئاً جديداً، وأعطِ الآخرين شيئاً."
+        }
+      ],
+      "vocab": [
+        {
+          "no": "psykisk",
+          "ar": "نفسي",
+          "emoji": "🧠",
+          "pos": "adj.",
+          "forms": "psykisk – psykiske",
+          "ex": "Psykisk helse er like viktig som fysisk helse.",
+          "ex_ar": "الصحة النفسية مهمة كالجسدية.",
+          "img": ""
+        },
+        {
+          "no": "tabu",
+          "ar": "محرّم (لا يُتحدث عنه)",
+          "emoji": "🤐",
+          "pos": "adj./subst.",
+          "forms": "et tabu – tabuet",
+          "ex": "Det var tabu å snakke om det.",
+          "ex_ar": "كان الحديث عنه محرّماً.",
+          "img": ""
+        },
+        {
+          "no": "å skamme seg",
+          "ar": "يخجل",
+          "emoji": "😳",
+          "pos": "verb refl.",
+          "forms": "skammer – skammet seg",
+          "ex": "Du trenger ikke å skamme deg.",
+          "ex_ar": "لا حاجة لأن تخجل.",
+          "img": ""
+        },
+        {
+          "no": "(en) åpenhet",
+          "ar": "انفتاح، صراحة",
+          "emoji": "🔓",
+          "pos": "subst. m",
+          "forms": "åpenhet – åpenheten",
+          "ex": "Det er mer åpenhet nå.",
+          "ex_ar": "هناك انفتاح أكبر الآن.",
+          "img": ""
+        },
+        {
+          "no": "en angst",
+          "ar": "قلق، رهاب",
+          "emoji": "😰",
+          "pos": "subst. m",
+          "forms": "angst – angsten",
+          "ex": "Hun sliter med angst.",
+          "ex_ar": "تعاني من القلق.",
+          "img": ""
+        },
+        {
+          "no": "et savn",
+          "ar": "شوق، حنين، فقد",
+          "emoji": "💔",
+          "pos": "subst. n",
+          "forms": "et savn – savnet",
+          "ex": "Sorg og savn er tungt.",
+          "ex_ar": "الحزن والحنين ثقيلان.",
+          "img": ""
+        },
+        {
+          "no": "ensom",
+          "ar": "وحيد",
+          "emoji": "🪑",
+          "pos": "adj.",
+          "forms": "ensom – ensomt – ensomme",
+          "ex": "Mange eldre er ensomme.",
+          "ex_ar": "كثير من المسنين وحيدون.",
+          "img": ""
+        },
+        {
+          "no": "å mestre",
+          "ar": "يتمكن من، ينجح في",
+          "emoji": "💪",
+          "pos": "verb",
+          "forms": "mestrer – mestret",
+          "ex": "Det er godt å mestre noe nytt.",
+          "ex_ar": "من الجميل أن تتقن شيئاً جديداً.",
+          "img": ""
+        },
+        {
+          "no": "en fase",
+          "ar": "مرحلة",
+          "emoji": "🌓",
+          "pos": "subst. m",
+          "forms": "en fase – -n – -r",
+          "ex": "Det er bare en fase.",
+          "ex_ar": "إنها مجرد مرحلة.",
+          "img": ""
+        }
+      ],
+      "expressions": [
+        {
+          "no": "å stå fram",
+          "ar": "يخرج للعلن ويتحدث عن أمر صعب"
+        },
+        {
+          "no": "godt for både kropp og sjel",
+          "ar": "مفيد للجسد والروح"
+        },
+        {
+          "no": "å se fram til",
+          "ar": "يتطلع إلى"
+        },
+        {
+          "no": "Det går an.",
+          "ar": "ممكن، يمكن ذلك."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "mcq",
+          "q": "Hva betyr «tabu»?",
+          "q_ar": "ما معنى tabu؟",
+          "options": [
+            "noe man ikke vil snakke om",
+            "noe som er sunt",
+            "en sykdom",
+            "en fase"
+          ],
+          "answer": "noe man ikke vil snakke om",
+          "explain_ar": "tabu = موضوع محرّم الحديث عنه.",
+          "tag": "vocabulary"
+        },
+        {
+          "type": "tf",
+          "q": "Det er mer åpenhet om psykisk helse nå enn før.",
+          "q_ar": "هناك انفتاح أكبر حول الصحة النفسية الآن.",
+          "answer": "Riktig",
+          "explain_ar": "Dette har heldigvis forandret seg.",
+          "tag": "reading"
+        },
+        {
+          "type": "fill",
+          "q": "Vær ___! Hold kontakten med venner og familie. (sosial)",
+          "q_ar": "كن اجتماعياً!",
+          "answer": "sosial",
+          "explain_ar": "صيغة الأمر من være = vær + صفة.",
+          "tag": "imperative"
+        },
+        {
+          "type": "mcq",
+          "q": "Hvorfor kan innvandrere ha dårligere psykisk helse?",
+          "q_ar": "لماذا قد تكون صحة المهاجرين النفسية أسوأ؟",
+          "options": [
+            "De savner familien og har opplevd krig",
+            "De trener for mye",
+            "De spiser for mye sukker",
+            "De har for mange venner"
+          ],
+          "answer": "De savner familien og har opplevd krig",
+          "explain_ar": "النص يذكر الحرب والفقد والحنين والوحدة.",
+          "tag": "reading"
+        },
+        {
+          "type": "order",
+          "q": "Lag en setning: (at / normalt / Husk / dette / er)",
+          "q_ar": "تذكّر أن هذا طبيعي.",
+          "options": [
+            "Husk",
+            "at",
+            "dette",
+            "er",
+            "normalt"
+          ],
+          "answer": "Husk at dette er normalt",
+          "explain_ar": "في الجملة التابعة: الفاعل ثم الفعل (dette er).",
+          "tag": "subordinate_clause"
+        },
+        {
+          "type": "open",
+          "q": "Hva gjør du når du føler deg trist eller stresset? Skriv 3 setninger.",
+          "q_ar": "ماذا تفعل عندما تشعر بالحزن أو التوتر؟",
+          "answer": "",
+          "reference": "Når jeg er trist, ringer jeg en venn. Jeg går ofte en tur i naturen. Det hjelper også å høre på musikk.",
+          "keywords": [
+            "når jeg|hvis jeg",
+            "venn|familie|ringer|snakker",
+            "tur|trener|musikk|leser"
+          ],
+          "explain_ar": "ابدأ بـ Når jeg er trist، ثم الفعل مباشرة (V2 مقلوب).",
+          "tag": "word_order"
+        }
+      ],
+      "speaking": [
+        {
+          "no": "Det handler ikke om hvordan du har det, men om hvordan du tar det.",
+          "ar": "المسألة ليست كيف حالك، بل كيف تتعامل معه."
+        },
+        {
+          "no": "Vær sosial, vær aktiv og lær noe nytt.",
+          "ar": "كن اجتماعياً، كن نشيطاً، وتعلّم شيئاً جديداً."
+        }
+      ]
+    }
+  ]
+}

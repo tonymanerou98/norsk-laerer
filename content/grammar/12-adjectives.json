@@ -1,0 +1,41 @@
+{
+  "id": "adjectives", "order": 12, "tag": "adjective", "level": "A2–B1", "chapter": 5, "bookPages": [69, 236],
+  "title": "Adjektiv – samsvarsbøyning", "title_ar": "مطابقة الصفة للاسم",
+  "intro_ar": "الصفة النرويجية تتغيّر حسب الاسم: ‎-t‎ مع المحايد (et)، ‎-e‎ مع الجمع ومع المعرفة. ومع المعرفة نحتاج «تعريفاً مزدوجاً»: den/det/de قبل الصفة + أداة التعريف في آخر الاسم.",
+  "sections": [
+    {
+      "title": "Grunnregelen", "explain_ar": "en dyr leilighet ← et dyrt hus ← dyre hus (جمع) ← den dyre leiligheten / det dyre huset / de dyre husene (معرفة). الصفة بعد الفعل er تطابق الفاعل: Huset er dyrt. Husene er dyre.",
+      "alt_ar": "تذكّر ثلاث نهايات فقط: لا شيء (en/ei) — t (et) — e (جمع + كل المعرفة). مثل العربية التي تطابق الصفة الموصوف: بيتٌ كبيرٌ / البيتُ الكبيرُ.",
+      "diagram": { "type": "table", "headers": ["", "en / ei", "et", "flertall", "bestemt form"], "rows": [
+        ["stor", "en stor bil", "et stor*t* hus", "store biler", "den stor*e* bilen / det store huset"], ["dyr", "en dyr leilighet", "et dyr*t* hus", "dyr*e* hus", "de dyre husene"], ["fin", "ei fin jakke", "et fin*t* kjøkken", "fin*e* rom", "det fine kjøkkenet"]
+      ], "caption_ar": "-t للمحايد، -e للجمع والمعرفة." },
+      "examples": [
+        { "no": "Vi bor i en *romslig* enebolig, men huset er *altfor stort* for oss to.", "ar": "نسكن في منزل فسيح، لكن البيت كبير جداً علينا نحن الاثنين." },
+        { "no": "Vi håper å finne en *koselig* leilighet.", "ar": "نأمل أن نجد شقة لطيفة." }
+      ]
+    },
+    {
+      "title": "Unntak", "explain_ar": "الصفات المنتهية بـ ‎-ig‎ و ‎-isk‎ لا تأخذ ‎-t‎: et koselig hus, et praktisk kjøkken. الصفات المنتهية بحرف علة مشدد لا تتغير كثيراً: blå, grå. صفات شاذة: liten (en liten, ei lita, et lite, små, den lille) و gammel (et gammelt, gamle) و god (et godt) و ny (et nytt).",
+      "alt_ar": "-ig و -isk «محصّنة» ضد -t. وliten وgammel مثل الأفعال الشاذة: احفظها.",
+      "diagram": { "type": "table", "headers": ["en", "et", "flertall/bestemt"], "rows": [["en liten by", "et lite hus", "små hus / den lille byen"], ["en gammel mann", "et gammelt hus", "gamle hus"], ["en ny jobb", "et nytt liv", "nye jobber"], ["en god venn", "et godt råd", "gode venner"], ["en koselig kafé", "et koselig hus", "koselige kafeer"]] },
+      "examples": [{ "no": "Det er ikke *lett* for *de unge* å komme inn på boligmarkedet.", "ar": "ليس سهلاً على الشباب الدخول إلى سوق العقارات." }]
+    }
+  ],
+  "common_errors": [
+    { "wrong": "et stor hus", "right": "et stort hus", "why_ar": "مع et ← -t." },
+    { "wrong": "den nye bil", "right": "den nye bilen", "why_ar": "تعريف مزدوج: den + صفة + اسم معرفة." },
+    { "wrong": "et koseligt hus", "right": "et koselig hus", "why_ar": "-ig لا تأخذ -t." },
+    { "wrong": "Leilighetene er dyr.", "right": "Leilighetene er dyre.", "why_ar": "الفاعل جمع ← الصفة -e." }
+  ],
+  "exercises": [
+    { "type": "mcq", "q": "Vi har kjøpt et ___ hus.", "q_ar": "كبير", "options": ["stort", "stor", "store", "storet"], "answer": "stort", "explain_ar": "et ← -t: stort.", "tag": "adjective" },
+    { "type": "mcq", "q": "Den ___ leiligheten ligger sentralt.", "q_ar": "الجديدة", "options": ["nye", "ny", "nytt", "nyt"], "answer": "nye", "explain_ar": "المعرفة ← -e: den nye.", "tag": "adjective" },
+    { "type": "fill", "q": "Leilighetene i sentrum er ___ (dyr).", "q_ar": "اكتب الصفة الصحيحة", "answer": "dyre", "explain_ar": "الفاعل جمع ← dyre.", "tag": "adjective" },
+    { "type": "fill", "q": "Huset er ___ (gammel).", "q_ar": "اكتب الصفة الصحيحة", "answer": "gammelt", "explain_ar": "et hus ← gammelt.", "tag": "adjective" },
+    { "type": "mcq", "q": "Hun bor i et ___ hus på landet.", "q_ar": "صغير", "options": ["lite", "liten", "lita", "små"], "answer": "lite", "explain_ar": "liten مع et ← lite.", "tag": "adjective" },
+    { "type": "mcq", "q": "Det er et ___ område.", "q_ar": "هادئ وجميل (koselig)", "options": ["koselig", "koseligt", "koselige", "koseligte"], "answer": "koselig", "explain_ar": "-ig لا تأخذ -t.", "tag": "adjective" },
+    { "type": "fill", "q": "De ___ (ung) har det vanskelig på boligmarkedet.", "q_ar": "الشباب", "answer": "unge", "explain_ar": "de + صفة ← -e.", "tag": "adjective" },
+    { "type": "tf", "q": "«Jeg har fått et godt råd» er riktig.", "q_ar": "صح أم خطأ؟", "options": ["Riktig", "Galt"], "answer": "Riktig", "explain_ar": "et råd ← godt (god + t).", "tag": "adjective" },
+    { "type": "translate", "q": "Oversett til norsk", "q_ar": "الشقة الكبيرة غالية.", "answer": "Den store leiligheten er dyr", "explain_ar": "den store leiligheten (تعريف مزدوج) + er dyr (مفرد مؤنث/مذكر بدون نهاية).", "tag": "adjective" }
+  ]
+}

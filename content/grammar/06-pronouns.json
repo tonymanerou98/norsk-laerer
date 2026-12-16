@@ -1,0 +1,44 @@
+{
+  "id": "pronouns", "order": 6, "tag": "pronoun", "level": "A2–B1", "chapter": 2, "bookPages": [34, 47, 231],
+  "title": "Personlige pronomen og «man»", "title_ar": "الضمائر الشخصية والضمير العام man",
+  "intro_ar": "للضمير شكلان: شكل الفاعل (jeg, du, han...) وشكل المفعول به (meg, deg, ham...). والضمير «man» يعني «المرء/الناس عموماً».",
+  "sections": [
+    {
+      "title": "Subjektform og objektform", "explain_ar": "الفاعل يقوم بالفعل: «Jeg ser henne». المفعول به يقع عليه الفعل أو يأتي بعد حرف الجر: «Hun ser meg», «med deg», «til dem».",
+      "alt_ar": "إذا كان الضمير بعد حرف جر (med, til, for, av, hos) ← استخدم دائماً شكل المفعول: med ham، hos henne، til oss.",
+      "diagram": { "type": "table", "headers": ["subjekt", "objekt", "العربية"], "rows": [
+        ["jeg", "meg", "أنا / ـني"], ["du", "deg", "أنتَ / ـكَ"], ["han", "ham (han)", "هو / ـه"], ["hun", "henne", "هي / ـها"], ["den / det", "den / det", "هو/هي (لغير العاقل)"], ["vi", "oss", "نحن / ـنا"], ["dere", "dere", "أنتم / ـكم"], ["de", "dem", "هم / ـهم"]
+      ] },
+      "examples": [
+        { "no": "*De* besøkte *oss* i går, og vi spiste middag med *dem*.", "ar": "زارونا أمس، وتناولنا العشاء معهم." },
+        { "no": "Sønnen og *jeg* fikk god kontakt, og *han* spurte *meg* om jobb.", "ar": "أصبحت علاقتي جيدة مع الابن، وسألني عن عمل." }
+      ]
+    },
+    {
+      "title": "Det og den", "explain_ar": "نشير إلى الأشياء بـ den (للمذكر والمؤنث) و det (للمحايد): «Jeg kjøpte en bil. Den er rød.» «Jeg kjøpte et hus. Det er stort.»",
+      "alt_ar": "انظر إلى أداة الاسم: en/ei ← den، et ← det.",
+      "examples": [{ "no": "Har du sett filmen? – Ja, *den* var veldig bra.", "ar": "هل شاهدت الفيلم؟ – نعم، كان جيداً جداً." }]
+    },
+    {
+      "title": "Upersonlig pronomen: man", "explain_ar": "نستخدم man عندما نتكلم عن الناس بشكل عام (رجالاً ونساءً)، مثل «المرء» أو «يُـ» في العربية: «يُسمح بـ...». الضمير الانعكاسي معه seg، والملكية sin.",
+      "alt_ar": "man = أي شخص. «Man kan øvelseskjøre når man er 16 år» = يمكن (لأي شخص) التدرّب على القيادة في سن 16.",
+      "examples": [
+        { "no": "*Man* kan stemme ved valg det året *man* fyller 18 år.", "ar": "يمكن للمرء التصويت في الانتخابات في السنة التي يبلغ فيها 18 عاماً." },
+        { "no": "Når *man* er myndig, kan *man* bestemme selv.", "ar": "عندما يصبح المرء راشداً، يمكنه أن يقرر بنفسه." }
+      ]
+    }
+  ],
+  "common_errors": [
+    { "wrong": "Han snakket med jeg.", "right": "Han snakket med meg.", "why_ar": "بعد حرف الجر ← شكل المفعول meg." },
+    { "wrong": "Dem bor i Oslo.", "right": "De bor i Oslo.", "why_ar": "الفاعل ← de. dem للمفعول." }
+  ],
+  "exercises": [
+    { "type": "mcq", "q": "Kan du hjelpe ___ med leksene?", "q_ar": "ساعدني", "options": ["meg", "jeg", "min", "seg"], "answer": "meg", "explain_ar": "مفعول به ← meg.", "tag": "pronoun" },
+    { "type": "mcq", "q": "Vi traff Mohammad og kona hans og spiste middag med ___.", "q_ar": "معهم", "options": ["dem", "de", "deres", "seg"], "answer": "dem", "explain_ar": "بعد حرف الجر med ← dem.", "tag": "pronoun" },
+    { "type": "mcq", "q": "Jeg kjøpte et nytt bord. ___ var billig.", "q_ar": "اختر", "options": ["Det", "Den", "Han", "Hun"], "answer": "Det", "explain_ar": "et bord ← det.", "tag": "pronoun" },
+    { "type": "fill", "q": "Sara ringte, og jeg snakket med ___ i en time.", "q_ar": "أكمل: معها", "answer": "henne", "explain_ar": "مفعول مؤنث ← henne.", "tag": "pronoun" },
+    { "type": "mcq", "q": "I Norge kan ___ ta førerkort når ___ er 18 år.", "q_ar": "المرء (عام)", "options": ["man / man", "en / en", "han / han", "du / jeg"], "answer": "man / man", "explain_ar": "للتعميم نستخدم man.", "tag": "man" },
+    { "type": "fill", "q": "___ bor i en stor leilighet. (de)", "q_ar": "اكتب الضمير الصحيح كفاعل", "answer": "De", "explain_ar": "فاعل ← De.", "tag": "pronoun" },
+    { "type": "translate", "q": "Oversett til norsk", "q_ar": "أعطيتُها الكتاب.", "answer": "Jeg ga henne boka", "accept": ["Jeg ga henne boken", "Jeg gav henne boka", "Jeg gav henne boken"], "explain_ar": "henne مفعول به، والكتاب boka/boken.", "tag": "pronoun" }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "id": "infinitive", "order": 4, "tag": "infinitive", "level": "A2–B1", "chapter": 2, "bookPages": [29, 34],
+  "title": "Infinitiv med og uten å", "title_ar": "المصدر مع «å» وبدونها",
+  "intro_ar": "الكلمة «å» علامة المصدر (مثل «أنْ» في «أريد أنْ أعمل»). لكن بعد الأفعال المساعدة (kan, må, skal, vil, bør) لا نضع «å» أبداً.",
+  "sections": [
+    {
+      "title": "Uten å: modalverb", "explain_ar": "الأفعال المساعدة: kan (يستطيع)، må (يجب)، skal (سوف/يجب)، vil (يريد)، bør (ينبغي) — وأشكالها في الماضي kunne, måtte, skulle, ville, burde. بعدها المصدر مباشرة بدون å.",
+      "alt_ar": "فكّر في الإنجليزية: I can work (لا نقول I can to work). نفس الشيء: Jeg kan jobbe.",
+      "diagram": { "type": "table", "headers": ["modalverb", "+ infinitiv", "مثال"], "rows": [
+        ["kan", "jobbe", "Jeg *kan jobbe* i helgene."], ["må", "forbedre", "Jeg *må forbedre* norsken min."], ["skal", "søke", "Jeg *skal søke* på videregående."], ["vil", "studere", "Hun *vil studere* medisin."], ["bør", "lese", "Du *bør lese* mer."]
+      ] },
+      "examples": [{ "no": "Jeg *må ha* noen ekstra kurs og tester.", "ar": "يجب أن أحضر بعض الدورات والاختبارات الإضافية." }]
+    },
+    {
+      "title": "Med å", "explain_ar": "نستخدم å بعد معظم الأفعال الأخرى (liker å, prøver å, begynner å, slutter å, savner å, drømmer om å, har lyst til å)، وبعد حروف الجر (om å, til å, for å, uten å)، وبعد det er + صفة (Det er viktig å ...).",
+      "alt_ar": "إذا لم يكن الفعل الأول من الأفعال الخمسة المساعدة ← ضع å. وبعد أي حرف جر ← ضع å.",
+      "diagram": { "type": "table", "headers": ["type", "eksempel"], "rows": [
+        ["verb + å", "Jeg liker *å* jobbe med mennesker."], ["verb + preposisjon + å", "Jeg drømmer om *å* bli frisør."], ["det er + adjektiv + å", "Det er viktig *å* få en fot innenfor."], ["for å (لكي)", "Han jobber hardt for *å* bestå B2."]
+      ] },
+      "examples": [
+        { "no": "Jeg savner *å praktisere* yrket mitt.", "ar": "أفتقد ممارسة مهنتي." },
+        { "no": "Hun har lyst til *å jobbe* med økonomi.", "ar": "لديها رغبة في العمل في مجال الاقتصاد." }
+      ]
+    }
+  ],
+  "common_errors": [
+    { "wrong": "Jeg kan å snakke norsk.", "right": "Jeg kan snakke norsk.", "why_ar": "بعد kan لا نضع å." },
+    { "wrong": "Jeg liker lese.", "right": "Jeg liker å lese.", "why_ar": "liker ليس فعلاً مساعداً ← نحتاج å." },
+    { "wrong": "Jeg kom hit for lære norsk.", "right": "Jeg kom hit for å lære norsk.", "why_ar": "«لكي» = for å." }
+  ],
+  "exercises": [
+    { "type": "mcq", "q": "Jeg må ___ norsken min.", "q_ar": "اختر", "options": ["forbedre", "å forbedre", "forbedrer", "forbedret"], "answer": "forbedre", "explain_ar": "بعد må ← المصدر بدون å.", "tag": "infinitive" },
+    { "type": "mcq", "q": "Jeg drømmer om ___ frisør i Norge.", "q_ar": "اختر", "options": ["å jobbe som", "jobbe som", "jobber som", "jobbet som"], "answer": "å jobbe som", "explain_ar": "بعد حرف الجر om ← å + مصدر.", "tag": "infinitive" },
+    { "type": "fill", "q": "Det er viktig ___ få en fot innenfor arbeidslivet.", "q_ar": "أكمل بكلمة واحدة", "answer": "å", "explain_ar": "Det er + صفة + å + مصدر.", "tag": "infinitive" },
+    { "type": "tf", "q": "«Hun vil å studere på universitetet» er riktig.", "q_ar": "صح أم خطأ؟", "options": ["Riktig", "Galt"], "answer": "Galt", "explain_ar": "vil فعل مساعد ← بدون å: Hun vil studere.", "tag": "infinitive" },
+    { "type": "mcq", "q": "Han kom til Norge for ___ .", "q_ar": "لكي يدرس", "options": ["å studere", "studere", "studerer", "til å studere"], "answer": "å studere", "explain_ar": "لكي = for å + مصدر.", "tag": "infinitive" },
+    { "type": "fill", "q": "Du bør ___ (søke) på flere jobber.", "q_ar": "اكتب الفعل بالشكل الصحيح", "answer": "søke", "explain_ar": "bør فعل مساعد ← søke بدون å.", "tag": "infinitive" },
+    { "type": "mcq", "q": "Jeg har begynt ___ håndball.", "q_ar": "اختر", "options": ["å spille", "spille", "spiller", "spilt"], "answer": "å spille", "explain_ar": "begynne ليس فعلاً مساعداً ← å spille.", "tag": "infinitive" },
+    { "type": "translate", "q": "Oversett til norsk", "q_ar": "أريد أن أعمل كممرضة.", "answer": "Jeg vil jobbe som sykepleier", "accept": ["Jeg vil arbeide som sykepleier", "Jeg ønsker å jobbe som sykepleier"], "explain_ar": "vil + مصدر بدون å. «كـ» في المهنة = som.", "tag": "infinitive" }
+  ]
+}

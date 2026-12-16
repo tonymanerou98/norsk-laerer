@@ -1,0 +1,55 @@
+{
+  "id": "v2", "order": 10, "tag": "word_order", "level": "A2–B2", "chapter": 4, "bookPages": [51, 61, 240],
+  "title": "Ordstilling i helsetninger – V2-regelen", "title_ar": "ترتيب الكلمات: الفعل في المكان الثاني (V2)",
+  "intro_ar": "هذه أهم قاعدة في النرويجية وأكثر خطأ عند المتعلمين العرب! في الجملة الخبرية الرئيسية يجب أن يكون الفعل المصرّف دائماً في المكان الثاني. إذا بدأت الجملة بشيء غير الفاعل (ظرف زمان، مكان، derfor...) ينتقل الفاعل إلى ما بعد الفعل (inversjon).",
+  "sections": [
+    {
+      "title": "Verbet på plass nummer to", "explain_ar": "المكان الأول يمكن أن يكون: الفاعل، أو ظرفاً (I dag, I Norge, Derfor)، أو مفعولاً، أو جملة تابعة كاملة. لكن المكان الثاني محجوز دائماً للفعل المصرّف (er, har, jobber, kan...). المكان الأول قد يكون كلمة واحدة أو عدة كلمات.",
+      "alt_ar": "تخيّل الجملة كقطار: العربة الأولى يمكن أن تحمل أي شيء، لكن العربة الثانية دائماً للفعل. إذا ركب «I dag» العربة الأولى، فالفاعل «jeg» يجب أن ينتظر في العربة الثالثة: I dag | jobber | jeg.",
+      "diagram": { "type": "slots", "headers": ["plass 1", "verbal (V2)", "subjekt", "adverb (ikke…)", "infinitt verb", "objekt / resten"], "rows": [
+        ["Jeg", "jobber", "", "ikke", "", "i dag."],
+        ["I dag", "jobber", "jeg", "ikke", "", "."],
+        ["Neste sommer", "skal", "vi", "", "gifte oss", "."],
+        ["Derfor", "har", "jeg", "alltid", "lært", "norsk fort."],
+        ["Hva", "skal", "du", "", "gjøre", "i helga?"],
+        ["", "Skal", "du", "", "gjøre", "noe hyggelig?"],
+        ["Når barna får egne familier,", "trenger", "vi", "", "", "større plass."]
+      ], "caption_ar": "العمود الأخضر (verbal) دائماً في المكان الثاني. عندما لا يكون الفاعل في المكان الأول ينتقل إلى ما بعد الفعل." },
+      "examples": [
+        { "no": "*For ti år siden* *ble* vi pensjonister.", "ar": "قبل عشر سنوات أصبحنا متقاعدين." },
+        { "no": "*Når barna får egne familier*, *trenger* vi større plass.", "ar": "عندما يكوّن الأطفال عائلاتهم، سنحتاج مساحة أكبر." }
+      ]
+    },
+    {
+      "title": "Ikke og andre setningsadverb", "explain_ar": "في الجملة الرئيسية تأتي ikke (وأيضاً aldri, alltid, ofte, også, kanskje, gjerne, bare) بعد الفعل المصرّف مباشرة، أو بعد الفاعل إذا كان الفاعل بعد الفعل.",
+      "alt_ar": "رتّب هكذا: فعل ← (فاعل) ← ikke. «Jeg har ikke tid» / «I dag har jeg ikke tid».",
+      "examples": [
+        { "no": "Jeg *går ikke* så ofte ut.", "ar": "لا أخرج كثيراً." },
+        { "no": "Nå *har vi ikke* bruk for så mye plass.", "ar": "الآن لا نحتاج مساحة كبيرة." }
+      ]
+    },
+    {
+      "title": "Spørsmål", "explain_ar": "سؤال بأداة استفهام: أداة الاستفهام في المكان الأول ثم الفعل ثم الفاعل (Hva gjør du?). سؤال نعم/لا: يبدأ بالفعل مباشرة، والمكان الأول فارغ (Skal du reise?).",
+      "alt_ar": "الاستفهام يحترم قاعدة V2 أيضاً: Hvor bor du? وليس Hvor du bor?",
+      "examples": [{ "no": "*Når pleier* Petter å gjøre lekser?", "ar": "متى عادة يقوم بيتر بالواجبات؟" }]
+    }
+  ],
+  "common_errors": [
+    { "wrong": "I dag jeg jobber.", "right": "I dag jobber jeg.", "why_ar": "بعد ظرف في البداية ← الفعل ثم الفاعل (inversjon)." },
+    { "wrong": "Derfor jeg lærer norsk.", "right": "Derfor lærer jeg norsk.", "why_ar": "derfor في المكان الأول ← الفعل ثانياً." },
+    { "wrong": "Jeg ikke har tid.", "right": "Jeg har ikke tid.", "why_ar": "في الجملة الرئيسية ikke بعد الفعل." },
+    { "wrong": "Hvor du bor?", "right": "Hvor bor du?", "why_ar": "السؤال: أداة + فعل + فاعل." }
+  ],
+  "exercises": [
+    { "type": "order", "q": "Lag en riktig setning", "q_ar": "رتّب الكلمات (ابدأ بـ I morgen)", "options": ["I morgen", "jeg", "skal", "besøke", "mora mi"], "answer": "I morgen skal jeg besøke mora mi", "explain_ar": "I morgen في المكان 1 ← skal في المكان 2 ← jeg بعده.", "tag": "word_order" },
+    { "type": "mcq", "q": "Derfor ___ mye norsk på kort tid.", "q_ar": "اختر الترتيب الصحيح", "options": ["har jeg lært", "jeg har lært", "jeg lært har", "har lært jeg"], "answer": "har jeg lært", "explain_ar": "Derfor (1) har (2) jeg (3).", "tag": "word_order" },
+    { "type": "mcq", "q": "Hun ___ på fest i helga.", "q_ar": "لن تذهب", "options": ["skal ikke", "ikke skal", "skal ikke å", "ikke"], "answer": "skal ikke", "explain_ar": "ikke بعد الفعل المصرّف في الجملة الرئيسية.", "tag": "word_order" },
+    { "type": "order", "q": "Lag et spørsmål", "q_ar": "كوّن سؤالاً: أين تسكن الآن؟", "options": ["Hvor", "du", "bor", "nå"], "answer": "Hvor bor du nå", "explain_ar": "أداة الاستفهام + فعل + فاعل.", "tag": "word_order" },
+    { "type": "tf", "q": "«I Syria jeg var skredder» er riktig.", "q_ar": "صح أم خطأ؟", "options": ["Riktig", "Galt"], "answer": "Galt", "explain_ar": "الصحيح: I Syria var jeg skredder.", "tag": "word_order" },
+    { "type": "mcq", "q": "Når jeg kommer hjem, ___ middag.", "q_ar": "بعد جملة تابعة في البداية", "options": ["lager jeg", "jeg lager", "jeg lage", "lage jeg"], "answer": "lager jeg", "explain_ar": "الجملة التابعة كاملة تشغل المكان الأول ← الفعل ثم الفاعل.", "tag": "word_order" },
+    { "type": "order", "q": "Lag en riktig setning", "q_ar": "رتّب (ابدأ بـ Nå)", "options": ["Nå", "vi", "har", "tid", "ikke", "til å slappe av"], "answer": "Nå har vi ikke tid til å slappe av", "explain_ar": "Nå + har + vi + ikke + ...", "tag": "word_order" },
+    { "type": "fill", "q": "For fire år siden ___ (reise, vi) fra Syria.", "q_ar": "اكتب الفعل والفاعل بالترتيب الصحيح في الماضي", "answer": "reiste vi", "explain_ar": "ظرف الزمان أولاً ← reiste vi.", "tag": "word_order" },
+    { "type": "translate", "q": "Oversett til norsk", "q_ar": "في النرويج يعمل كثير من النساء.", "answer": "I Norge jobber mange kvinner", "accept": ["I Norge arbeider mange kvinner", "I Norge er det mange kvinner som jobber", "Mange kvinner jobber i Norge"], "explain_ar": "I Norge (1) jobber (2) mange kvinner (3).", "tag": "word_order" },
+    { "type": "translate", "q": "Oversett til norsk", "q_ar": "لذلك أدرس كل يوم.", "answer": "Derfor studerer jeg hver dag", "accept": ["Derfor leser jeg hver dag", "Derfor lærer jeg hver dag", "Derfor pugger jeg hver dag"], "explain_ar": "Derfor + فعل + فاعل.", "tag": "word_order" }
+  ]
+}

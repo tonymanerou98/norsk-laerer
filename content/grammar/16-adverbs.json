@@ -1,0 +1,43 @@
+{
+  "id": "adverbs", "order": 16, "tag": "adverbs", "level": "B1", "chapter": 8, "bookPages": [107, 238],
+  "title": "Adverb – stedsadverb, setningsadverb og adverb av adjektiv", "title_ar": "الظروف",
+  "intro_ar": "الظرف يصف الفعل أو الجملة كلها. ثلاثة أمور مهمة: (1) الظرف المشتق من صفة يأخذ ‎-t‎ (Hun snakker godt). (2) ظروف المكان لها شكلان: حركة (hjem, ut, inn) وسكون (hjemme, ute, inne). (3) مكان ظروف الجملة (ikke, aldri, alltid…).",
+  "sections": [
+    {
+      "title": "Adjektiv → adverb", "explain_ar": "مثل المحايد: pen ← pent, rask ← raskt, god ← godt. Han jobber raskt (يعمل بسرعة). الصفات المنتهية بـ ‎-ig‎ لا تتغير: Hun kjører forsiktig.",
+      "alt_ar": "اسأل: «كيف؟» — Hvordan jobber han? ← raskt. إذا كانت الكلمة تجيب عن «كيف» فهي ظرف ← -t.",
+      "examples": [
+        { "no": "Hun snakker *godt* norsk.", "ar": "تتحدث النرويجية جيداً." },
+        { "no": "Det gikk *fint* på intervjuet.", "ar": "سارت المقابلة على ما يرام." }
+      ]
+    },
+    {
+      "title": "Stedsadverb: bevegelse og ro", "explain_ar": "مع أفعال الحركة (gå, reise, komme, dra) نستخدم الشكل القصير: hjem, ut, inn, opp, ned, bort, fram. مع أفعال السكون (være, bo, sitte, jobbe) نستخدم الشكل الطويل: hjemme, ute, inne, oppe, nede, borte, framme.",
+      "alt_ar": "«إلى» = قصير، «في» = طويل. Jeg går hjem (أذهب إلى البيت) — Jeg er hjemme (أنا في البيت).",
+      "diagram": { "type": "table", "headers": ["bevegelse (إلى)", "ro (في)"], "rows": [["Jeg går *hjem*.", "Jeg er *hjemme*."], ["Barna løper *ut*.", "Barna leker *ute*."], ["Kom *inn*!", "Det er varmt *inne*."], ["Han går *opp* på loftet.", "Han er *oppe* på loftet."], ["Vi kjører *bort*.", "Vi er *borte* i ferien."], ["Når kommer vi *fram*?", "Vi er *framme* kl. 10."]] },
+      "examples": [{ "no": "Mange jobber *hjemme* én dag i uka.", "ar": "كثيرون يعملون من البيت يوماً في الأسبوع." }]
+    },
+    {
+      "title": "Setningsadverb", "explain_ar": "ikke, aldri, alltid, ofte, sjelden, også, bare, kanskje, nesten, gjerne, dessverre, heldigvis. في الجملة الرئيسية بعد الفعل (أو بعد الفاعل المقلوب)، وفي الجملة التابعة قبل الفعل.",
+      "alt_ar": "نفس قاعدة ikke تماماً — كل هذه الكلمات «إخوة ikke».",
+      "examples": [
+        { "no": "Jeg har *dessverre* ikke tid.", "ar": "للأسف ليس لدي وقت." },
+        { "no": "Han sier at han *alltid* kommer presis.", "ar": "يقول إنه دائماً يأتي في الموعد." }
+      ]
+    }
+  ],
+  "common_errors": [
+    { "wrong": "Hun synger god.", "right": "Hun synger godt.", "why_ar": "يصف الفعل ← ظرف ← -t." },
+    { "wrong": "Jeg går hjemme.", "right": "Jeg går hjem.", "why_ar": "حركة ← hjem." },
+    { "wrong": "Jeg er hjem i kveld.", "right": "Jeg er hjemme i kveld.", "why_ar": "سكون ← hjemme." }
+  ],
+  "exercises": [
+    { "type": "mcq", "q": "Etter jobben går jeg rett ___.", "q_ar": "إلى البيت", "options": ["hjem", "hjemme", "hjemmet", "hjemmen"], "answer": "hjem", "explain_ar": "حركة ← hjem.", "tag": "adverbs" },
+    { "type": "mcq", "q": "Barna leker ___ i hagen.", "q_ar": "في الخارج", "options": ["ute", "ut", "uten", "utenfor"], "answer": "ute", "explain_ar": "سكون ← ute.", "tag": "adverbs" },
+    { "type": "fill", "q": "Han arbeider veldig ___ (rask).", "q_ar": "بسرعة", "answer": "raskt", "explain_ar": "ظرف ← -t.", "tag": "adverbs" },
+    { "type": "mcq", "q": "Kom ___, det er kaldt ute!", "q_ar": "ادخل", "options": ["inn", "inne", "innen", "inni"], "answer": "inn", "explain_ar": "حركة ← inn.", "tag": "adverbs" },
+    { "type": "mcq", "q": "Hun sier at hun ___ på jobb.", "q_ar": "إنها أحياناً تتأخر — اختر الترتيب", "options": ["ofte kommer for sent", "kommer ofte for sent", "for sent ofte kommer", "kommer for sent ofte"], "answer": "ofte kommer for sent", "explain_ar": "في الجملة التابعة الظرف قبل الفعل.", "tag": "adverbs" },
+    { "type": "tf", "q": "«Det gikk bra på prøven» er riktig.", "q_ar": "صح أم خطأ؟", "options": ["Riktig", "Galt"], "answer": "Riktig", "explain_ar": "bra لا تتغير.", "tag": "adverbs" },
+    { "type": "fill", "q": "Vi er ___ (fram) om ti minutter.", "q_ar": "سنصل (نكون هناك)", "answer": "framme", "explain_ar": "være ← framme.", "tag": "adverbs" }
+  ]
+}

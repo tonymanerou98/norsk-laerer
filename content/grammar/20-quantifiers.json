@@ -1,0 +1,37 @@
+{
+  "id": "quantifiers", "order": 20, "tag": "quantifiers", "level": "A2–B1", "chapter": 12, "bookPages": [159, 236],
+  "title": "Noen/noe, mange/mye, alle/all/alt", "title_ar": "كلمات الكمية",
+  "intro_ar": "الفرق الأساسي: الأشياء المعدودة (جمع) مقابل غير المعدودة (vann, penger, tid). mange/noen/alle مع المعدود، و mye/noe/all مع غير المعدود.",
+  "sections": [
+    {
+      "title": "Tellelig og utellelig", "explain_ar": "mange bøker (كتب كثيرة) / mye vann (ماء كثير). noen venner (بعض الأصدقاء) / noe mat (بعض الطعام). få / lite (قليل). alle barna (كل الأطفال) / all maten (كل الطعام) / alt (كل شيء). noen = أيضاً «أحد» (Er det noen her?) و noe = «شيء» (Jeg vil si noe).",
+      "alt_ar": "اسأل: «هل أستطيع العدّ؟» نعم ← mange/noen/få. لا ← mye/noe/lite. انتبه: penger جمع في النرويجية لكن غير معدود ← mye penger.",
+      "diagram": { "type": "table", "headers": ["", "tellelig (معدود)", "utellelig (غير معدود)"], "rows": [
+        ["كثير", "*mange* mennesker", "*mye* tid"], ["قليل", "*få* jobber", "*lite* penger"], ["بعض", "*noen* spørsmål", "*noe* informasjon"], ["كل", "*alle* elevene", "*all* maten / *alt* arbeidet"], ["أكثر", "*flere* kvinner", "*mer* frihet"]
+      ] },
+      "examples": [
+        { "no": "*Alle* mennesker er født frie og med samme menneskeverd.", "ar": "يولد جميع الناس أحراراً ومتساوين في الكرامة." },
+        { "no": "Det har skjedd *mye* på *mange* områder.", "ar": "حدث الكثير في مجالات عديدة." }
+      ]
+    },
+    {
+      "title": "Ingen / ikke noen / ingenting", "explain_ar": "ingen = لا أحد / لا أي (Ingen kom). ingenting = لا شيء. في الجمل التي فيها فعل مساعد أو ماضٍ مركّب نستخدم ikke noen / ikke noe: Jeg har ikke sett noen.",
+      "alt_ar": "Jeg har ikke noe å si = ليس لدي شيء لأقوله.",
+      "examples": [{ "no": "Det er *ingen* som kan nekte deg å tro på det du vil.", "ar": "لا أحد يستطيع منعك من الإيمان بما تريد." }]
+    }
+  ],
+  "common_errors": [
+    { "wrong": "mange penger", "right": "mye penger", "why_ar": "penger غير معدود ← mye." },
+    { "wrong": "mye mennesker", "right": "mange mennesker", "why_ar": "معدود ← mange." },
+    { "wrong": "alle maten", "right": "all maten", "why_ar": "غير معدود مفرد ← all." }
+  ],
+  "exercises": [
+    { "type": "mcq", "q": "Det er ___ innvandrere i Oslo.", "q_ar": "كثير", "options": ["mange", "mye", "mer", "lite"], "answer": "mange", "explain_ar": "معدود ← mange.", "tag": "quantifiers" },
+    { "type": "mcq", "q": "Jeg har ikke ___ tid i dag.", "q_ar": "كثير", "options": ["mye", "mange", "noen", "flere"], "answer": "mye", "explain_ar": "tid غير معدود ← mye.", "tag": "quantifiers" },
+    { "type": "mcq", "q": "___ barna fikk is.", "q_ar": "كل", "options": ["Alle", "All", "Alt", "Hele"], "answer": "Alle", "explain_ar": "جمع ← alle.", "tag": "quantifiers" },
+    { "type": "fill", "q": "Har du ___ spørsmål? (بعض)", "q_ar": "أي أسئلة؟", "answer": "noen", "explain_ar": "spørsmål جمع ← noen.", "tag": "quantifiers" },
+    { "type": "mcq", "q": "Hun tjener ___ penger.", "q_ar": "قليل", "options": ["lite", "få", "liten", "små"], "answer": "lite", "explain_ar": "penger غير معدود ← lite.", "tag": "quantifiers" },
+    { "type": "fill", "q": "Jeg forsto ___ (كل شيء).", "q_ar": "كل شيء", "answer": "alt", "explain_ar": "كل شيء ← alt.", "tag": "quantifiers" },
+    { "type": "translate", "q": "Oversett til norsk", "q_ar": "لا أحد يعرف الجواب.", "answer": "Ingen vet svaret", "accept": ["Ingen kjenner svaret"], "explain_ar": "ingen = لا أحد.", "tag": "quantifiers" }
+  ]
+}

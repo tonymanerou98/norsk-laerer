@@ -1,0 +1,1118 @@
+{
+  "no": 10,
+  "title": "Klima og miljø",
+  "title_ar": "المناخ والبيئة",
+  "pages": [
+    131,
+    144
+  ],
+  "emoji": "🌍",
+  "theme_ar": "هدر الطعام، فرز النفايات، الحوت البلاستيكي، الفرق بين الطقس والمناخ، والتنمية المستدامة.",
+  "grammar": [
+    "prepositions"
+  ],
+  "lessons": [
+    {
+      "id": "10.1",
+      "title": "Er du miljøvennlig?",
+      "title_ar": "هل أنت صديق للبيئة؟",
+      "page": 132,
+      "pageEnd": 133,
+      "emoji": "♻️",
+      "summary_ar": "ترينه (13 سنة) تحاول إقناع والدها بألا يشتري طعاماً أكثر من اللازم، لأن كثيراً منه يُرمى بعد انتهاء صلاحيته. في النرويج يُرمى نحو 355 ألف طن من الطعام سنوياً.",
+      "goals_ar": [
+        "مفردات البيئة وهدر الطعام",
+        "حروف الجر مع الزمان والمكان",
+        "الحوار العائلي والإقناع"
+      ],
+      "text": [
+        {
+          "no": "Trine er 13 år og veldig opptatt av miljøvern.",
+          "ar": "ترينه عمرها 13 سنة ومهتمة جداً بحماية البيئة."
+        },
+        {
+          "no": "Faren hennes kommer hjem fra butikken med mange plastposer fulle av mat.",
+          "ar": "يعود والدها من المتجر بأكياس بلاستيكية كثيرة مليئة بالطعام."
+        },
+        {
+          "no": "Han forteller at det nesten ikke er mat igjen i kjøleskapet, fordi mesteparten ble kastet.",
+          "ar": "يقول إنه لم يبقَ تقريباً طعام في الثلاجة، لأن معظمه رُمي."
+        },
+        {
+          "no": "Maten hadde gått ut på dato, men Trine mener at mye mat kan spises likevel.",
+          "ar": "كانت صلاحية الطعام قد انتهت، لكن ترينه ترى أن كثيراً منه يمكن أكله مع ذلك."
+        },
+        {
+          "no": "«Se, lukt og smak først», sier hun. «Og skriv handleliste før du drar i butikken.»",
+          "ar": "«انظر وشمّ وتذوّق أولاً»، تقول. «واكتب قائمة مشتريات قبل أن تذهب إلى المتجر.»"
+        },
+        {
+          "no": "I Norge kaster vi rundt 355 000 tonn mat i året. Det er omtrent 50 kilo per person.",
+          "ar": "في النرويج نرمي نحو 355 ألف طن من الطعام سنوياً، أي حوالي 50 كيلو للشخص."
+        },
+        {
+          "no": "Plastposer brytes ned svært sakte i naturen, så det er bedre å ta med egen handlenett.",
+          "ar": "الأكياس البلاستيكية تتحلل ببطء شديد في الطبيعة، لذا من الأفضل أخذ كيس تسوق خاص بك."
+        }
+      ],
+      "vocab": [
+        {
+          "no": "miljøvennlig",
+          "ar": "صديق للبيئة",
+          "emoji": "🌱",
+          "pos": "adj.",
+          "forms": "miljøvennlig – miljøvennlige",
+          "ex": "Sykkel er miljøvennlig.",
+          "ex_ar": "الدراجة صديقة للبيئة.",
+          "img": ""
+        },
+        {
+          "no": "et miljøvern",
+          "ar": "حماية البيئة",
+          "emoji": "🌳",
+          "pos": "subst. n",
+          "forms": "et miljøvern – miljøvernet",
+          "ex": "Hun er opptatt av miljøvern.",
+          "ex_ar": "هي مهتمة بحماية البيئة.",
+          "img": ""
+        },
+        {
+          "no": "en plastpose",
+          "ar": "كيس بلاستيك",
+          "emoji": "🛍️",
+          "pos": "subst. m",
+          "forms": "en plastpose – -n – -r",
+          "ex": "Ikke kjøp plastpose.",
+          "ex_ar": "لا تشترِ كيساً بلاستيكياً.",
+          "img": "plastic bag"
+        },
+        {
+          "no": "å gå ut på dato",
+          "ar": "تنتهي صلاحيته",
+          "emoji": "📅",
+          "pos": "uttrykk",
+          "forms": "går – gikk – har gått ut på dato",
+          "ex": "Melka har gått ut på dato.",
+          "ex_ar": "انتهت صلاحية الحليب.",
+          "img": ""
+        },
+        {
+          "no": "ei søppel / søpla",
+          "ar": "القمامة",
+          "emoji": "🗑️",
+          "pos": "subst. f/n",
+          "forms": "søppel – søpla/søppelet",
+          "ex": "Maten gikk i søpla.",
+          "ex_ar": "ذهب الطعام إلى القمامة.",
+          "img": "trash bin"
+        },
+        {
+          "no": "ei handleliste",
+          "ar": "قائمة المشتريات",
+          "emoji": "📝",
+          "pos": "subst. f",
+          "forms": "ei handleliste – handlelista",
+          "ex": "Jeg skriver alltid handleliste.",
+          "ex_ar": "أكتب دائماً قائمة مشتريات.",
+          "img": "shopping list"
+        },
+        {
+          "no": "å bryte ned",
+          "ar": "يتحلل، يفكك",
+          "emoji": "🧪",
+          "pos": "verb",
+          "forms": "bryter – brøt – har brutt ned",
+          "ex": "Plast brytes ned sakte.",
+          "ex_ar": "البلاستيك يتحلل ببطء.",
+          "img": ""
+        },
+        {
+          "no": "å påvirke",
+          "ar": "يؤثر في",
+          "emoji": "🗣️",
+          "pos": "verb",
+          "forms": "påvirker – påvirket",
+          "ex": "Barn påvirker foreldrene.",
+          "ex_ar": "الأطفال يؤثرون في الوالدين.",
+          "img": ""
+        }
+      ],
+      "expressions": [
+        {
+          "no": "som vanlig",
+          "ar": "كالعادة"
+        },
+        {
+          "no": "Det har du sikkert rett i.",
+          "ar": "أنت محق على الأرجح في هذا."
+        },
+        {
+          "no": "Det er bare å …",
+          "ar": "ما عليك إلا أن …"
+        }
+      ],
+      "exercises": [
+        {
+          "type": "mcq",
+          "q": "Hvorfor er kjøleskapet nesten tomt?",
+          "q_ar": "لماذا الثلاجة شبه فارغة؟",
+          "options": [
+            "Maten gikk i søpla",
+            "Familien spiste alt",
+            "Faren glemte å handle",
+            "Kjøleskapet er ødelagt"
+          ],
+          "answer": "Maten gikk i søpla",
+          "explain_ar": "الطعام رُمي لأن صلاحيته انتهت.",
+          "tag": "reading"
+        },
+        {
+          "type": "tf",
+          "q": "Hver nordmann kaster omtrent 50 kilo mat i året.",
+          "q_ar": "كل نرويجي يرمي نحو 50 كيلو طعام سنوياً.",
+          "answer": "Riktig",
+          "explain_ar": "355 000 tonn ≈ 50 kg per person.",
+          "tag": "reading"
+        },
+        {
+          "type": "fill",
+          "q": "Faren kommer hjem ___ butikken. (من)",
+          "q_ar": "يعود الأب من المتجر.",
+          "answer": "fra",
+          "explain_ar": "fra = من (مصدر الحركة).",
+          "tag": "preposition"
+        },
+        {
+          "type": "fill",
+          "q": "Hun er opptatt ___ miljøvern.",
+          "q_ar": "هي مهتمة بحماية البيئة.",
+          "answer": "av",
+          "explain_ar": "opptatt av = مهتم بـ. حرف جر ثابت مع الصفة.",
+          "tag": "preposition"
+        },
+        {
+          "type": "mcq",
+          "q": "Hva betyr «å gå ut på dato»?",
+          "q_ar": "ما معنى å gå ut på dato؟",
+          "options": [
+            "at holdbarheten er over",
+            "å gå på date",
+            "å gå ut om kvelden",
+            "å kaste mat"
+          ],
+          "answer": "at holdbarheten er over",
+          "explain_ar": "انتهاء تاريخ الصلاحية.",
+          "tag": "vocabulary"
+        },
+        {
+          "type": "translate",
+          "q": "أكتب قائمة مشتريات قبل أن أذهب إلى المتجر.",
+          "q_ar": "ترجم.",
+          "answer": "Jeg skriver handleliste før jeg går i butikken",
+          "accept": [
+            "Jeg skriver handleliste før jeg drar i butikken",
+            "Jeg skriver en handleliste før jeg går på butikken"
+          ],
+          "explain_ar": "før + فاعل + فعل (جملة تابعة). i butikken.",
+          "tag": "subordinate_clause"
+        }
+      ],
+      "speaking": [
+        {
+          "no": "Se, lukt og smak før du kaster maten.",
+          "ar": "انظر وشمّ وتذوّق قبل أن ترمي الطعام."
+        },
+        {
+          "no": "Kanskje jeg skal skrive handleliste neste gang.",
+          "ar": "ربما سأكتب قائمة مشتريات في المرة القادمة."
+        }
+      ]
+    },
+    {
+      "id": "10.2",
+      "title": "Hva gjør du for å ta vare på miljøet?",
+      "title_ar": "ماذا تفعل لحماية البيئة؟",
+      "page": 134,
+      "pageEnd": 135,
+      "emoji": "🚲",
+      "summary_ar": "يانه تفرز كل النفايات، بيورن اشترى سيارة كهربائية ويفضل القطار على الطائرة، وإيرينه تقلل الاستهلاك وتشتري أشياء مستعملة وتبيع ما لا تحتاجه على finn.no.",
+      "goals_ar": [
+        "التعبير عن السبب والنتيجة: derfor",
+        "مفردات إعادة التدوير والاستهلاك",
+        "المقارنة بين وسائل النقل"
+      ],
+      "text": [
+        {
+          "no": "Janne sorterer alt avfall hjemme, og hun har flere kasser på kjøkkenet.",
+          "ar": "يانه تفرز كل النفايات في البيت، ولديها عدة صناديق في المطبخ."
+        },
+        {
+          "no": "Sorteringen krever litt plass, men den lønner seg, for mye kan gjenbrukes.",
+          "ar": "الفرز يحتاج إلى بعض المساحة، لكنه يستحق، لأن كثيراً من الأشياء يمكن إعادة استعمالها."
+        },
+        {
+          "no": "Bjørn er avhengig av bil til jobben. Derfor har han kjøpt elbil.",
+          "ar": "بيورن يحتاج السيارة للذهاب إلى العمل. لذلك اشترى سيارة كهربائية."
+        },
+        {
+          "no": "Når han reiser langt, tar han heller tog enn fly, selv om flyet går fortere.",
+          "ar": "عندما يسافر بعيداً يفضّل القطار على الطائرة، رغم أن الطائرة أسرع."
+        },
+        {
+          "no": "Irene vil først og fremst redusere forbruket sitt, så hun kjøper helst brukte ting.",
+          "ar": "تريد إيرينه أولاً وقبل كل شيء تقليل استهلاكها، لذا تفضل شراء أشياء مستعملة."
+        },
+        {
+          "no": "Hun synes det lønner seg å kjøpe ting av god kvalitet som holder lenge, i stedet for billige ting som raskt blir kastet.",
+          "ar": "ترى أنه من الأفضل شراء أشياء جيدة الجودة تدوم طويلاً، بدلاً من أشياء رخيصة تُرمى بسرعة."
+        },
+        {
+          "no": "Klær leverer hun til Fretex, og møbler selger hun på nettet.",
+          "ar": "الملابس تسلّمها لمتجر Fretex الخيري، والأثاث تبيعه عبر الإنترنت."
+        }
+      ],
+      "vocab": [
+        {
+          "no": "å sortere",
+          "ar": "يفرز",
+          "emoji": "🗂️",
+          "pos": "verb",
+          "forms": "sorterer – sorterte",
+          "ex": "Vi sorterer plast og papir.",
+          "ex_ar": "نفرز البلاستيك والورق.",
+          "img": "recycling bins"
+        },
+        {
+          "no": "et avfall",
+          "ar": "نفايات",
+          "emoji": "🚮",
+          "pos": "subst. n",
+          "forms": "et avfall – avfallet",
+          "ex": "Matavfall går i den grønne posen.",
+          "ex_ar": "بقايا الطعام توضع في الكيس الأخضر.",
+          "img": ""
+        },
+        {
+          "no": "en elbil",
+          "ar": "سيارة كهربائية",
+          "emoji": "🔌",
+          "pos": "subst. m",
+          "forms": "en elbil – -en – -er",
+          "ex": "Norge har mange elbiler.",
+          "ex_ar": "في النرويج سيارات كهربائية كثيرة.",
+          "img": "electric car"
+        },
+        {
+          "no": "et forbruk",
+          "ar": "استهلاك",
+          "emoji": "🛒",
+          "pos": "subst. n",
+          "forms": "et forbruk – forbruket",
+          "ex": "Vi må redusere forbruket.",
+          "ex_ar": "يجب أن نقلل الاستهلاك.",
+          "img": ""
+        },
+        {
+          "no": "brukt",
+          "ar": "مستعمل",
+          "emoji": "👕",
+          "pos": "adj.",
+          "forms": "brukt – brukte",
+          "ex": "Jeg kjøper brukte klær.",
+          "ex_ar": "أشتري ملابس مستعملة.",
+          "img": "second hand clothes"
+        },
+        {
+          "no": "å vare",
+          "ar": "يدوم",
+          "emoji": "⏳",
+          "pos": "verb",
+          "forms": "varer – varte – har vart",
+          "ex": "Gode sko varer lenge.",
+          "ex_ar": "الأحذية الجيدة تدوم طويلاً.",
+          "img": ""
+        },
+        {
+          "no": "en gjenbruk",
+          "ar": "إعادة الاستعمال",
+          "emoji": "🔁",
+          "pos": "subst. m",
+          "forms": "gjenbruk – gjenbruken",
+          "ex": "Lever møblene til gjenbruk.",
+          "ex_ar": "سلّم الأثاث لإعادة الاستعمال.",
+          "img": ""
+        },
+        {
+          "no": "å gjøre en innsats",
+          "ar": "يبذل جهداً",
+          "emoji": "🙌",
+          "pos": "uttrykk",
+          "forms": "gjør – gjorde – har gjort",
+          "ex": "Alle kan gjøre en innsats.",
+          "ex_ar": "الكل يستطيع أن يبذل جهداً.",
+          "img": ""
+        }
+      ],
+      "expressions": [
+        {
+          "no": "Det er verdt det.",
+          "ar": "إنه يستحق."
+        },
+        {
+          "no": "først og fremst",
+          "ar": "أولاً وقبل كل شيء"
+        },
+        {
+          "no": "når det er vær til det",
+          "ar": "عندما يسمح الطقس"
+        }
+      ],
+      "exercises": [
+        {
+          "type": "match",
+          "q": "Hvem gjør hva?",
+          "q_ar": "من يفعل ماذا؟",
+          "pairs": [
+            {
+              "no": "Janne",
+              "ar": "تفرز النفايات"
+            },
+            {
+              "no": "Bjørn",
+              "ar": "اشترى سيارة كهربائية"
+            },
+            {
+              "no": "Irene",
+              "ar": "تشتري أشياء مستعملة"
+            }
+          ],
+          "answer": "",
+          "explain_ar": "راجع النص.",
+          "tag": "reading"
+        },
+        {
+          "type": "fill",
+          "q": "Bjørn er avhengig av bil. ___ har han kjøpt elbil.",
+          "q_ar": "لذلك اشترى سيارة كهربائية.",
+          "answer": "Derfor",
+          "explain_ar": "derfor = لذلك، وبعده الفعل مباشرة (V2): Derfor har han.",
+          "tag": "connectors"
+        },
+        {
+          "type": "tf",
+          "q": "Bjørn tar fly når han reiser langt.",
+          "q_ar": "بيورن يأخذ الطائرة في الرحلات البعيدة.",
+          "answer": "Galt",
+          "explain_ar": "يفضّل القطار لأنه أصدق للبيئة.",
+          "tag": "reading"
+        },
+        {
+          "type": "fill",
+          "q": "Hun leverer klær ___ Fretex.",
+          "q_ar": "تسلّم الملابس إلى Fretex.",
+          "answer": "til",
+          "explain_ar": "levere til = يسلّم إلى.",
+          "tag": "preposition"
+        },
+        {
+          "type": "order",
+          "q": "Lag en setning: (jeg / Derfor / brukte ting / kjøper)",
+          "q_ar": "لذلك أشتري أشياء مستعملة.",
+          "options": [
+            "Derfor",
+            "kjøper",
+            "jeg",
+            "brukte ting"
+          ],
+          "answer": "Derfor kjøper jeg brukte ting",
+          "explain_ar": "ظرف في البداية → الفعل ثانياً ثم الفاعل.",
+          "tag": "word_order"
+        },
+        {
+          "type": "open",
+          "q": "Hva gjør du for miljøet? Bruk «derfor» minst én gang.",
+          "q_ar": "ماذا تفعل من أجل البيئة؟ استعمل derfor مرة على الأقل.",
+          "answer": "",
+          "reference": "Jeg vil ta vare på miljøet. Derfor sorterer jeg avfall og sykler til jobben. Jeg kjøper også brukte klær.",
+          "keywords": [
+            "derfor",
+            "sorterer|sykler|tog|buss|brukte|kaster",
+            "miljø"
+          ],
+          "explain_ar": "بعد derfor يأتي الفعل قبل الفاعل.",
+          "tag": "connectors"
+        }
+      ],
+      "speaking": [
+        {
+          "no": "Sorteringen tar litt plass, men den lønner seg.",
+          "ar": "يأخذ بعض المساحة، لكنه يستحق."
+        },
+        {
+          "no": "Tog er mer miljøvennlig enn fly.",
+          "ar": "القطار أصدق للبيئة من الطائرة."
+        }
+      ]
+    },
+    {
+      "id": "10.3",
+      "title": "Plasthvalen",
+      "title_ar": "الحوت البلاستيكي",
+      "page": 136,
+      "pageEnd": 139,
+      "emoji": "🐋",
+      "summary_ar": "في يناير 2017 وُجد حوت مريض قرب جزيرة سوترا بجوار بيرغن. بعد قتله وتشريحه وُجد في معدته نحو ثلاثين كيساً بلاستيكياً. صدمت القصة العالم وصار الحوت رمزاً للتلوث البلاستيكي في البحر.",
+      "goals_ar": [
+        "قراءة خبر بالماضي",
+        "المبني للمجهول البسيط: ble funnet",
+        "مفردات البحر والتلوث"
+      ],
+      "text": [
+        {
+          "no": "En dag i januar 2017 lå en hval fast på grunt vann ved Sotra, ikke langt fra Bergen.",
+          "ar": "في يوم من يناير 2017 علق حوت في مياه ضحلة قرب سوترا، غير بعيد عن بيرغن."
+        },
+        {
+          "no": "Mange forsøkte å hjelpe hvalen tilbake til havet, men den svømte inn mot land igjen og igjen.",
+          "ar": "حاول كثيرون مساعدة الحوت على العودة إلى البحر، لكنه سبح نحو الشاطئ مرة بعد مرة."
+        },
+        {
+          "no": "Forskerne skjønte at dyret var sykt, og valgte å avlive det.",
+          "ar": "أدرك العلماء أن الحيوان مريض، فقرروا إنهاء حياته (قتله رحمةً)."
+        },
+        {
+          "no": "Den var seks meter lang og veide rundt to tonn.",
+          "ar": "كان طوله ستة أمتار ووزنه نحو طنّين."
+        },
+        {
+          "no": "I magen fant de rundt tretti plastposer, sjokoladepapir og annen plast.",
+          "ar": "في معدته وجدوا نحو ثلاثين كيساً بلاستيكياً وأغلفة شوكولاتة وبلاستيكاً آخر."
+        },
+        {
+          "no": "Hvalen trodde sannsynligvis at plasten var mat. Plasten hindret den i å ta opp næring.",
+          "ar": "ظن الحوت على الأرجح أن البلاستيك طعام. ومنعه البلاستيك من امتصاص الغذاء."
+        },
+        {
+          "no": "Historien gikk verden rundt og fikk mange til å tenke over hvor mye plast som havner i havet.",
+          "ar": "انتشرت القصة حول العالم وجعلت كثيرين يفكرون في كمية البلاستيك التي تنتهي في البحر."
+        }
+      ],
+      "vocab": [
+        {
+          "no": "en hval",
+          "ar": "حوت",
+          "emoji": "🐋",
+          "pos": "subst. m",
+          "forms": "en hval – -en – -er",
+          "ex": "Hvalen svømte nær land.",
+          "ex_ar": "سبح الحوت قرب اليابسة.",
+          "img": "whale"
+        },
+        {
+          "no": "grunt",
+          "ar": "ضحل",
+          "emoji": "🏖️",
+          "pos": "adj.",
+          "forms": "grunn – grunt – grunne",
+          "ex": "Vannet er grunt her.",
+          "ex_ar": "الماء ضحل هنا.",
+          "img": ""
+        },
+        {
+          "no": "en biolog",
+          "ar": "عالم أحياء",
+          "emoji": "🔬",
+          "pos": "subst. m",
+          "forms": "en biolog – -en – -er",
+          "ex": "Biologen undersøkte dyret.",
+          "ex_ar": "فحص عالم الأحياء الحيوان.",
+          "img": "biologist"
+        },
+        {
+          "no": "å avlive",
+          "ar": "يُنهي حياة (حيوان)",
+          "emoji": "⚰️",
+          "pos": "verb",
+          "forms": "avliver – avlivet",
+          "ex": "Hvalen måtte avlives.",
+          "ex_ar": "كان لا بد من إنهاء حياة الحوت.",
+          "img": ""
+        },
+        {
+          "no": "å obdusere",
+          "ar": "يشرّح (جثة)",
+          "emoji": "🩻",
+          "pos": "verb",
+          "forms": "obduserer – obduserte",
+          "ex": "De obduserte hvalen.",
+          "ex_ar": "شرّحوا الحوت.",
+          "img": ""
+        },
+        {
+          "no": "en magesekk",
+          "ar": "معدة",
+          "emoji": "🫃",
+          "pos": "subst. m",
+          "forms": "en magesekk – -en",
+          "ex": "Det var plast i magesekken.",
+          "ex_ar": "كان في المعدة بلاستيك.",
+          "img": ""
+        },
+        {
+          "no": "å hindre",
+          "ar": "يمنع، يعيق",
+          "emoji": "⛔",
+          "pos": "verb",
+          "forms": "hindrer – hindret",
+          "ex": "Plasten hindret hvalen i å spise.",
+          "ex_ar": "منع البلاستيك الحوت من الأكل.",
+          "img": ""
+        },
+        {
+          "no": "å havne",
+          "ar": "ينتهي به المطاف",
+          "emoji": "🌊",
+          "pos": "verb",
+          "forms": "havner – havnet",
+          "ex": "Mye plast havner i havet.",
+          "ex_ar": "كثير من البلاستيك ينتهي في البحر.",
+          "img": "plastic ocean"
+        }
+      ],
+      "expressions": [
+        {
+          "no": "gang på gang",
+          "ar": "مرة بعد مرة"
+        },
+        {
+          "no": "å gå verden rundt",
+          "ar": "ينتشر حول العالم"
+        },
+        {
+          "no": "å tenke over",
+          "ar": "يتأمل، يفكر ملياً في"
+        }
+      ],
+      "exercises": [
+        {
+          "type": "mcq",
+          "q": "Hvor ble hvalen funnet?",
+          "q_ar": "أين وُجد الحوت؟",
+          "options": [
+            "ved Sotra, nær Bergen",
+            "i Oslofjorden",
+            "i Nord-Norge",
+            "i Sverige"
+          ],
+          "answer": "ved Sotra, nær Bergen",
+          "explain_ar": "utenfor kysten av Sotra.",
+          "tag": "reading"
+        },
+        {
+          "type": "mcq",
+          "q": "Hva fant biologene i magen?",
+          "q_ar": "ماذا وجد العلماء في المعدة؟",
+          "options": [
+            "ca. 30 plastposer",
+            "fisk",
+            "ingenting",
+            "en flaske"
+          ],
+          "answer": "ca. 30 plastposer",
+          "explain_ar": "tretti plastposer.",
+          "tag": "reading"
+        },
+        {
+          "type": "tf",
+          "q": "Hvalen svømte ut i havet og kom aldri tilbake.",
+          "q_ar": "سبح الحوت إلى البحر ولم يعد.",
+          "answer": "Galt",
+          "explain_ar": "den kom tilbake gang på gang.",
+          "tag": "reading"
+        },
+        {
+          "type": "fill",
+          "q": "Det ble ___ en hval i 2017. (å finne – passiv)",
+          "q_ar": "وُجد حوت عام 2017.",
+          "answer": "funnet",
+          "explain_ar": "المبني للمجهول: ble + اسم المفعول (funnet).",
+          "tag": "passive"
+        },
+        {
+          "type": "fill",
+          "q": "Hvalen var på grunt vann utenfor kysten. Den svømte ___ havet. (إلى داخل)",
+          "q_ar": "سبح إلى البحر.",
+          "answer": "ut i",
+          "accept": [
+            "ut på"
+          ],
+          "explain_ar": "ut i havet = خارجاً إلى البحر.",
+          "tag": "preposition"
+        },
+        {
+          "type": "translate",
+          "q": "ينتهي كثير من البلاستيك في البحر.",
+          "q_ar": "ترجم.",
+          "answer": "Mye plast havner i havet",
+          "explain_ar": "havne = ينتهي المطاف به.",
+          "tag": "vocabulary"
+        }
+      ],
+      "speaking": [
+        {
+          "no": "I magen fant de tretti plastposer.",
+          "ar": "وجدوا في المعدة ثلاثين كيساً بلاستيكياً."
+        },
+        {
+          "no": "Historien fikk mange til å tenke over plasten i havet.",
+          "ar": "جعلت القصة كثيرين يفكرون في البلاستيك في البحر."
+        }
+      ]
+    },
+    {
+      "id": "10.4",
+      "title": "Hva er klimaendringer?",
+      "title_ar": "ما التغيرات المناخية؟",
+      "page": 140,
+      "pageEnd": 141,
+      "emoji": "🌡️",
+      "summary_ar": "الطقس يتغير من يوم ليوم، أما المناخ فهو متوسط الطقس عبر سنوات طويلة. التغيرات المناخية حدثت سابقاً لكنها اليوم أسرع، ويرى كثيرون أنها من صنع الإنسان بسبب الغازات المنبعثة.",
+      "goals_ar": [
+        "التمييز بين vær و klima",
+        "مفردات علمية بسيطة",
+        "الروابط: derimot, derfor"
+      ],
+      "text": [
+        {
+          "no": "Med klimaendringer mener vi at vær og temperatur endrer seg over en lang periode.",
+          "ar": "نقصد بتغيّر المناخ أن الطقس ودرجات الحرارة تتغيّر على مدى فترة طويلة."
+        },
+        {
+          "no": "Været er ikke det samme hver dag: av og til er det sol, av og til regn.",
+          "ar": "الطقس ليس نفسه كل يوم: أحياناً مشمس وأحياناً ممطر."
+        },
+        {
+          "no": "Klima er derimot gjennomsnittet av været over flere tiår.",
+          "ar": "أما المناخ فهو متوسط الطقس على مدى عقود."
+        },
+        {
+          "no": "Derfor kan vi ikke måle klimaendringer ved å sammenligne to enkeltår.",
+          "ar": "لذلك لا يمكننا قياس تغيّر المناخ بمقارنة سنتين منفردتين."
+        },
+        {
+          "no": "Det har vært klimaendringer før, men nå skjer forandringene raskere.",
+          "ar": "حدثت تغيرات مناخية من قبل، لكن التغيرات الآن تحدث أسرع."
+        },
+        {
+          "no": "Mange mener at endringene er menneskeskapte, fordi vi slipper ut mye CO2.",
+          "ar": "يرى كثيرون أن التغيرات من صنع الإنسان لأننا نطلق كثيراً من ثاني أكسيد الكربون."
+        },
+        {
+          "no": "Klimaendringer kan føre til tørke, flom og mer ekstremvær.",
+          "ar": "قد تؤدي التغيرات المناخية إلى الجفاف والفيضانات ومزيد من الطقس المتطرف."
+        }
+      ],
+      "vocab": [
+        {
+          "no": "et klima",
+          "ar": "مناخ",
+          "emoji": "🌎",
+          "pos": "subst. n",
+          "forms": "et klima – klimaet",
+          "ex": "Klimaet i Norge er kaldt.",
+          "ex_ar": "مناخ النرويج بارد.",
+          "img": ""
+        },
+        {
+          "no": "et gjennomsnitt",
+          "ar": "متوسط",
+          "emoji": "➗",
+          "pos": "subst. n",
+          "forms": "et gjennomsnitt – -et",
+          "ex": "I gjennomsnitt regner det mye.",
+          "ex_ar": "في المتوسط تمطر كثيراً.",
+          "img": ""
+        },
+        {
+          "no": "menneskeskapt",
+          "ar": "من صنع الإنسان",
+          "emoji": "🏭",
+          "pos": "adj.",
+          "forms": "menneskeskapt – menneskeskapte",
+          "ex": "Utslippene er menneskeskapte.",
+          "ex_ar": "الانبعاثات من صنع الإنسان.",
+          "img": "factory smoke"
+        },
+        {
+          "no": "å slippe ut",
+          "ar": "يُطلق، يَبعث (غازات)",
+          "emoji": "💨",
+          "pos": "verb",
+          "forms": "slipper – slapp – har sluppet ut",
+          "ex": "Fly slipper ut mye CO2.",
+          "ex_ar": "الطائرات تطلق كثيراً من ثاني أكسيد الكربون.",
+          "img": ""
+        },
+        {
+          "no": "et utslipp",
+          "ar": "انبعاث",
+          "emoji": "☁️",
+          "pos": "subst. n",
+          "forms": "et utslipp – -et – utslipp",
+          "ex": "Vi må kutte utslippene.",
+          "ex_ar": "يجب خفض الانبعاثات.",
+          "img": ""
+        },
+        {
+          "no": "ei tørke",
+          "ar": "جفاف",
+          "emoji": "🏜️",
+          "pos": "subst. f",
+          "forms": "ei tørke – tørka",
+          "ex": "Tørka ødela avlingene.",
+          "ex_ar": "دمّر الجفاف المحاصيل.",
+          "img": "drought"
+        },
+        {
+          "no": "en flom",
+          "ar": "فيضان",
+          "emoji": "🌊",
+          "pos": "subst. m",
+          "forms": "en flom – -men – -mer",
+          "ex": "Flommen tok husene.",
+          "ex_ar": "جرف الفيضان البيوت.",
+          "img": "flood"
+        },
+        {
+          "no": "et ekstremvær",
+          "ar": "طقس متطرف",
+          "emoji": "🌪️",
+          "pos": "subst. n",
+          "forms": "et ekstremvær – -et",
+          "ex": "Det blir mer ekstremvær.",
+          "ex_ar": "سيزداد الطقس المتطرف.",
+          "img": "storm"
+        }
+      ],
+      "expressions": [
+        {
+          "no": "fra dag til dag",
+          "ar": "من يوم إلى يوم"
+        },
+        {
+          "no": "å stå overfor en utfordring",
+          "ar": "يواجه تحدياً"
+        },
+        {
+          "no": "Selv en reise på tusen mil begynner med ett lite skritt.",
+          "ar": "رحلة الألف ميل تبدأ بخطوة واحدة."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "mcq",
+          "q": "Hva er forskjellen på vær og klima?",
+          "q_ar": "ما الفرق بين الطقس والمناخ؟",
+          "options": [
+            "Klima er et gjennomsnitt av været over mange år",
+            "Vær varer i mange år",
+            "Det er ingen forskjell",
+            "Klima forandrer seg hver dag"
+          ],
+          "answer": "Klima er et gjennomsnitt av været over mange år",
+          "explain_ar": "الطقس يومي، المناخ متوسط طويل الأمد.",
+          "tag": "reading"
+        },
+        {
+          "type": "fill",
+          "q": "Været forandrer seg ___ dag til dag.",
+          "q_ar": "يتغير الطقس من يوم ليوم.",
+          "answer": "fra",
+          "explain_ar": "fra … til = من … إلى.",
+          "tag": "preposition"
+        },
+        {
+          "type": "tf",
+          "q": "Klimaendringene skjer langsommere nå enn før.",
+          "q_ar": "التغيرات المناخية أبطأ الآن.",
+          "answer": "Galt",
+          "explain_ar": "forandringene skjer raskere nå.",
+          "tag": "reading"
+        },
+        {
+          "type": "match",
+          "q": "Koble ordene.",
+          "q_ar": "صِل الكلمات.",
+          "pairs": [
+            {
+              "no": "tørke",
+              "ar": "جفاف"
+            },
+            {
+              "no": "flom",
+              "ar": "فيضان"
+            },
+            {
+              "no": "utslipp",
+              "ar": "انبعاث"
+            },
+            {
+              "no": "gjennomsnitt",
+              "ar": "متوسط"
+            }
+          ],
+          "answer": "",
+          "explain_ar": "مفردات المناخ.",
+          "tag": "vocabulary"
+        },
+        {
+          "type": "fill",
+          "q": "Klimaendringer kan føre ___ flom.",
+          "q_ar": "قد تؤدي إلى فيضانات.",
+          "answer": "til",
+          "explain_ar": "føre til = يؤدي إلى.",
+          "tag": "preposition"
+        },
+        {
+          "type": "open",
+          "q": "Forklar med egne ord forskjellen på vær og klima (2–3 setninger).",
+          "q_ar": "اشرح بكلماتك الفرق بين الطقس والمناخ.",
+          "answer": "",
+          "reference": "Været er hvordan det er ute i dag, for eksempel sol eller regn. Klima er gjennomsnittet av været over mange år. Derfor kan vi ikke se klimaendringer fra ett år til et annet.",
+          "keywords": [
+            "dag|i dag",
+            "gjennomsnitt|mange år|lang tid",
+            "sol|regn|temperatur"
+          ],
+          "explain_ar": "استعمل derimot أو men للمقارنة.",
+          "tag": "connectors"
+        }
+      ],
+      "speaking": [
+        {
+          "no": "Klimaet, derimot, er et gjennomsnitt av været over mange år.",
+          "ar": "أما المناخ فهو متوسط الطقس عبر سنوات كثيرة."
+        },
+        {
+          "no": "Klimaendringer kan føre til tørke og flom.",
+          "ar": "قد تؤدي التغيرات المناخية إلى الجفاف والفيضانات."
+        }
+      ]
+    },
+    {
+      "id": "10.5",
+      "title": "Bærekraftig utvikling",
+      "title_ar": "التنمية المستدامة",
+      "page": 142,
+      "pageEnd": 144,
+      "emoji": "🌿",
+      "summary_ar": "التنمية المستدامة تعني ألا نُفسد حياة الأجيال القادمة. غرو هارلم برونتلاند: طبيبة، وزيرة البيئة بعد إنشاء الوزارة عام 1972 بسنتين، رئيسة وزراء ثلاث مرات، وقادت لجنة الأمم المتحدة للبيئة والتنمية.",
+      "goals_ar": [
+        "فهم مفهوم مجرد",
+        "قراءة سيرة قصيرة",
+        "التعبير عن الواجب: ha plikt til, bør"
+      ],
+      "text": [
+        {
+          "no": "Bærekraftig utvikling handler om å leve slik at også framtidige generasjoner kan få et godt liv.",
+          "ar": "التنمية المستدامة تعني أن نعيش بطريقة تسمح للأجيال القادمة أيضاً بحياة جيدة."
+        },
+        {
+          "no": "Hvis fisk, dyr eller natur forsvinner, vil barna våre ikke kunne leve slik vi gjør i dag.",
+          "ar": "إذا اختفت الأسماك أو الحيوانات أو الطبيعة، فلن يتمكن أطفالنا من العيش كما نعيش اليوم."
+        },
+        {
+          "no": "Vi er alle avhengige av jorda, så alle tjener på å ta vare på den.",
+          "ar": "كلنا نعتمد على الأرض، لذلك يستفيد الجميع من حمايتها."
+        },
+        {
+          "no": "Miljøverndepartementet ble opprettet i 1972, og i 1974 ble Gro Harlem Brundtland miljøvernminister.",
+          "ar": "أُنشئت وزارة حماية البيئة عام 1972، وفي عام 1974 أصبحت غرو هارلم برونتلاند وزيرة البيئة."
+        },
+        {
+          "no": "Hun er lege og ble senere statsminister tre ganger.",
+          "ar": "هي طبيبة، وأصبحت لاحقاً رئيسة للوزراء ثلاث مرات."
+        },
+        {
+          "no": "Som leder av FNs kommisjon for miljø og utvikling var hun den første som brukte uttrykket «bærekraftig utvikling».",
+          "ar": "بصفتها رئيسة لجنة الأمم المتحدة للبيئة والتنمية كانت أول من استعمل تعبير «التنمية المستدامة»."
+        },
+        {
+          "no": "FN mener at vår generasjon kan bli den første som avskaffer fattigdom, og den siste som har mulighet til å stoppe klimaendringene.",
+          "ar": "ترى الأمم المتحدة أن جيلنا قد يكون أول جيل يقضي على الفقر، وآخر جيل لديه فرصة لإيقاف تغيّر المناخ."
+        }
+      ],
+      "vocab": [
+        {
+          "no": "bærekraftig",
+          "ar": "مستدام",
+          "emoji": "♾️",
+          "pos": "adj.",
+          "forms": "bærekraftig – bærekraftige",
+          "ex": "Vi trenger bærekraftig fiske.",
+          "ex_ar": "نحتاج صيداً مستداماً.",
+          "img": ""
+        },
+        {
+          "no": "en utvikling",
+          "ar": "تطور، تنمية",
+          "emoji": "📈",
+          "pos": "subst. m",
+          "forms": "en utvikling – -en",
+          "ex": "Utviklingen går fort.",
+          "ex_ar": "التطور سريع.",
+          "img": ""
+        },
+        {
+          "no": "en generasjon",
+          "ar": "جيل",
+          "emoji": "👨‍👩‍👧",
+          "pos": "subst. m",
+          "forms": "en generasjon – -en – -er",
+          "ex": "Den neste generasjonen.",
+          "ex_ar": "الجيل القادم.",
+          "img": ""
+        },
+        {
+          "no": "å opprette",
+          "ar": "يُنشئ، يؤسس",
+          "emoji": "🏛️",
+          "pos": "verb",
+          "forms": "oppretter – opprettet",
+          "ex": "De opprettet et nytt departement.",
+          "ex_ar": "أنشؤوا وزارة جديدة.",
+          "img": ""
+        },
+        {
+          "no": "en statsminister",
+          "ar": "رئيس الوزراء",
+          "emoji": "🇳🇴",
+          "pos": "subst. m",
+          "forms": "en statsminister – -en – -e",
+          "ex": "Hun var statsminister tre ganger.",
+          "ex_ar": "كانت رئيسة وزراء ثلاث مرات.",
+          "img": "Gro Harlem Brundtland"
+        },
+        {
+          "no": "å utrydde",
+          "ar": "يقضي على، يستأصل",
+          "emoji": "❌",
+          "pos": "verb",
+          "forms": "utrydder – utryddet",
+          "ex": "Vi kan utrydde fattigdom.",
+          "ex_ar": "يمكننا القضاء على الفقر.",
+          "img": ""
+        },
+        {
+          "no": "en fattigdom",
+          "ar": "فقر",
+          "emoji": "🥣",
+          "pos": "subst. m",
+          "forms": "fattigdom – fattigdommen",
+          "ex": "Fattigdom er et stort problem.",
+          "ex_ar": "الفقر مشكلة كبيرة.",
+          "img": ""
+        },
+        {
+          "no": "avhengig av",
+          "ar": "معتمد على",
+          "emoji": "🔗",
+          "pos": "adj. + prep.",
+          "forms": "avhengig – avhengige",
+          "ex": "Vi er avhengige av naturen.",
+          "ex_ar": "نحن نعتمد على الطبيعة.",
+          "img": ""
+        }
+      ],
+      "expressions": [
+        {
+          "no": "i alles interesse",
+          "ar": "في مصلحة الجميع"
+        },
+        {
+          "no": "å ha plikt til",
+          "ar": "من واجبه أن"
+        },
+        {
+          "no": "to år senere",
+          "ar": "بعد سنتين"
+        }
+      ],
+      "exercises": [
+        {
+          "type": "mcq",
+          "q": "Hva betyr bærekraftig utvikling?",
+          "q_ar": "ماذا تعني التنمية المستدامة؟",
+          "options": [
+            "Vi ødelegger ikke for de neste generasjonene",
+            "Vi bygger flere veier",
+            "Vi bruker mer olje",
+            "Vi kjøper mer"
+          ],
+          "answer": "Vi ødelegger ikke for de neste generasjonene",
+          "explain_ar": "التعريف في الجملة الأولى.",
+          "tag": "reading"
+        },
+        {
+          "type": "mcq",
+          "q": "Når ble Gro Harlem Brundtland miljøvernminister?",
+          "q_ar": "متى أصبحت برونتلاند وزيرة للبيئة؟",
+          "options": [
+            "1974",
+            "1972",
+            "1981",
+            "1990"
+          ],
+          "answer": "1974",
+          "explain_ar": "الوزارة أنشئت 1972 + to år senere = 1974.",
+          "tag": "reading"
+        },
+        {
+          "type": "tf",
+          "q": "Gro Harlem Brundtland er utdannet lege.",
+          "q_ar": "برونتلاند طبيبة بالتعليم.",
+          "answer": "Riktig",
+          "explain_ar": "Hun er utdannet lege.",
+          "tag": "reading"
+        },
+        {
+          "type": "fill",
+          "q": "Vi er avhengige ___ naturen.",
+          "q_ar": "نحن نعتمد على الطبيعة.",
+          "answer": "av",
+          "explain_ar": "avhengig av = معتمد على.",
+          "tag": "preposition"
+        },
+        {
+          "type": "fill",
+          "q": "Hun var statsminister ___ tre perioder.",
+          "q_ar": "كانت رئيسة وزراء ثلاث فترات.",
+          "answer": "i",
+          "explain_ar": "i + مدة: i tre perioder, i to år.",
+          "tag": "preposition"
+        },
+        {
+          "type": "translate",
+          "q": "نحن أول جيل يستطيع القضاء على الفقر.",
+          "q_ar": "ترجم.",
+          "answer": "Vi er den første generasjonen som kan utrydde fattigdom",
+          "accept": [
+            "Vi er den første generasjonen som kan utrydde fattigdommen"
+          ],
+          "explain_ar": "den første + اسم معرّف. som = الذي.",
+          "tag": "subordinate_clause"
+        }
+      ],
+      "speaking": [
+        {
+          "no": "Bærekraftig utvikling betyr at vi tenker på generasjonene etter oss.",
+          "ar": "التنمية المستدامة تعني أن نفكر في الأجيال بعدنا."
+        },
+        {
+          "no": "Det er i alles interesse å ta vare på jorda.",
+          "ar": "من مصلحة الجميع الحفاظ على الأرض."
+        }
+      ]
+    }
+  ]
+}

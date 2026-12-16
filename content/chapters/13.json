@@ -1,0 +1,166 @@
+{"no":13,"title":"Medier","title_ar":"وسائل الإعلام","pages":[173,186],"emoji":"📰","theme_ar":"متابعة الأخبار، دور الإعلام والتفكير النقدي في المصادر، وسائل التواصل الاجتماعي والأطفال، حرية التعبير وحدودها.","grammar":["connectors"],
+"lessons":[
+{"id":"13.1","title":"Hvordan holder du deg oppdatert?","title_ar":"كيف تبقى مطّلعاً؟","page":174,"pageEnd":175,"emoji":"📺","summary_ar":"أشخاص يحكون كيف يتابعون الأخبار: البعض يشاهد نشرة Dagsrevyen كل مساء بحكم العادة، وآخرون يقرؤون على الهاتف. NRK ممولة بالرسوم/الضرائب، وأكبر الصحف Aftenposten و VG.","goals_ar":["مفردات الإعلام","الحديث عن العادات اليومية","الروابط: dessuten, likevel"],
+"text":[
+{"no":"Per ser på Dagsrevyen hver kveld klokka sju. Det har han gjort i førti år.","ar":"يشاهد بير نشرة Dagsrevyen كل مساء في السابعة. يفعل ذلك منذ أربعين سنة."},
+{"no":"«Gammel vane er vond å vende», sier han og ler.","ar":"«العادة القديمة يصعب تغييرها»، يقول ضاحكاً."},
+{"no":"Lina leser nyheter på mobilen på bussen. Dessuten hører hun på podkaster.","ar":"تقرأ لينا الأخبار على الهاتف في الحافلة. علاوة على ذلك تستمع إلى البودكاست."},
+{"no":"Hun betaler ikke for avisen, men får likevel med seg det viktigste.","ar":"لا تدفع ثمن الصحيفة، لكنها مع ذلك تتابع أهم الأخبار."},
+{"no":"NRK er en statlig kanal som ikke har reklame. Den finansieres over statsbudsjettet.","ar":"NRK قناة حكومية بلا إعلانات، وتُموّل من ميزانية الدولة."},
+{"no":"De største avisene i Norge er Aftenposten og VG.","ar":"أكبر الصحف في النرويج هي Aftenposten و VG."},
+{"no":"Mange lokalaviser skriver om det som skjer i nærmiljøet.","ar":"صحف محلية كثيرة تكتب عما يحدث في المنطقة."}],
+"vocab":[
+{"no":"å holde seg oppdatert","ar":"يبقى مطلعاً","emoji":"🔄","pos":"uttrykk","forms":"holder – holdt seg oppdatert","ex":"Jeg holder meg oppdatert på nettet.","ex_ar":"أبقى مطلعاً عبر الإنترنت.","img":""},
+{"no":"en nyhet","ar":"خبر","emoji":"🗞️","pos":"subst. m","forms":"en nyhet – -en – -er","ex":"Har du sett nyhetene?","ex_ar":"هل شاهدت الأخبار؟","img":"newspaper"},
+{"no":"en kanal","ar":"قناة","emoji":"📺","pos":"subst. m","forms":"en kanal – -en – -er","ex":"Bytt kanal!","ex_ar":"غيّر القناة!","img":""},
+{"no":"en reklame","ar":"إعلان","emoji":"📢","pos":"subst. m","forms":"en reklame – -n – -r","ex":"NRK har ikke reklame.","ex_ar":"NRK بلا إعلانات.","img":""},
+{"no":"ei lokalavis","ar":"صحيفة محلية","emoji":"🏘️","pos":"subst. f","forms":"ei lokalavis – -a – -er","ex":"Jeg leser lokalavisa.","ex_ar":"أقرأ الصحيفة المحلية.","img":""},
+{"no":"en podkast","ar":"بودكاست","emoji":"🎧","pos":"subst. m","forms":"en podkast – -en – -er","ex":"Jeg hører på en podkast.","ex_ar":"أستمع إلى بودكاست.","img":"podcast"},
+{"no":"en vane","ar":"عادة","emoji":"🔁","pos":"subst. m","forms":"en vane – -n – -r","ex":"Det er en gammel vane.","ex_ar":"إنها عادة قديمة.","img":""},
+{"no":"å få med seg","ar":"يتابع، يلتقط (معلومة)","emoji":"👂","pos":"uttrykk","forms":"får – fikk med seg","ex":"Fikk du med deg nyhetene?","ex_ar":"هل تابعت الأخبار؟","img":""}],
+"expressions":[
+{"no":"Gammel vane er vond å vende.","ar":"العادة القديمة يصعب تغييرها."},
+{"no":"det viktigste","ar":"الأهم"},
+{"no":"i nærmiljøet","ar":"في المحيط القريب"}],
+"exercises":[
+{"type":"fill","q":"Hun leser nyheter. ___ hører hun på podkaster. (علاوة على ذلك)","q_ar":"علاوة على ذلك...","answer":"Dessuten","explain_ar":"dessuten = بالإضافة إلى ذلك، ثم V2.","tag":"connectors"},
+{"type":"fill","q":"Hun betaler ikke, men får ___ med seg nyhetene. (مع ذلك)","q_ar":"ومع ذلك تتابع الأخبار.","answer":"likevel","explain_ar":"likevel = مع ذلك (تناقض).","tag":"connectors"},
+{"type":"mcq","q":"Hvordan finansieres NRK?","q_ar":"كيف تُموَّل NRK؟","options":["over statsbudsjettet","med reklame","av abonnenter","av en privat bedrift"],"answer":"over statsbudsjettet","explain_ar":"NRK بلا إعلانات.","tag":"reading"},
+{"type":"tf","q":"Per har sett Dagsrevyen i fire år.","q_ar":"يشاهد بير النشرة منذ أربع سنوات.","answer":"Galt","explain_ar":"førti år = أربعون سنة.","tag":"reading"},
+{"type":"mcq","q":"«Gammel vane er vond å vende» betyr …","q_ar":"معنى المثل؟","options":["Det er vanskelig å endre gamle vaner","Gamle vaner er dårlige","Man bør vende seg om","Vaner er farlige"],"answer":"Det er vanskelig å endre gamle vaner","explain_ar":"vende = يغيّر/يقلب.","tag":"expressions"},
+{"type":"open","q":"Hvordan holder du deg oppdatert? Bruk «dessuten».","q_ar":"كيف تبقى مطلعاً؟ استعمل dessuten.","answer":"","reference":"Jeg leser nyheter på mobilen hver morgen. Dessuten ser jeg på Dagsrevyen når jeg har tid. Jeg hører også på NRK-radio i bilen.","keywords":["dessuten","nyheter|avis|tv|radio|mobil|nett","leser|ser|hører"],"explain_ar":"Dessuten + فعل + فاعل.","tag":"connectors"}],
+"speaking":[
+{"no":"Gammel vane er vond å vende.","ar":"العادة القديمة يصعب تغييرها."},
+{"no":"Jeg holder meg oppdatert på mobilen.","ar":"أبقى مطلعاً عبر الهاتف."}]},
+
+{"id":"13.2","title":"Mediene og kildekritikk","title_ar":"الإعلام والنقد المصدري","page":176,"pageEnd":177,"emoji":"🔍","summary_ar":"الإعلام «السلطة الرابعة» يراقب أصحاب السلطة. في عصر الإنترنت ينتشر كثير من الأخبار الكاذبة، لذلك نحتاج النقد المصدري: المصداقية، الموضوعية، الدقة، والملاءمة.","goals_ar":["معايير تقييم المصادر","التعبير عن الشك والتحقق","slik / på den måten"],
+"text":[
+{"no":"I et demokrati er fri flyt av informasjon viktig.","ar":"في الديمقراطية يكون التدفق الحر للمعلومات مهماً."},
+{"no":"Mediene skal informere, sette dagsorden og kontrollere dem som har makt.","ar":"على الإعلام أن يُعلم ويحدد أجندة النقاش ويراقب أصحاب السلطة."},
+{"no":"På nettet kan alle publisere, og det sprer seg mange falske nyheter.","ar":"على الإنترنت يستطيع الجميع النشر، وتنتشر أخبار كاذبة كثيرة."},
+{"no":"Derfor må vi være kildekritiske og spørre: Hvem står bak informasjonen?","ar":"لذلك يجب أن ننتقد المصادر ونسأل: من وراء هذه المعلومة؟"},
+{"no":"Er kilden troverdig? Er den objektiv, eller vil den selge noe?","ar":"هل المصدر موثوق؟ هل هو موضوعي، أم يريد بيع شيء؟"},
+{"no":"Er informasjonen nøyaktig og oppdatert, og passer den til det du trenger?","ar":"هل المعلومة دقيقة وحديثة، وهل تناسب ما تحتاجه؟"},
+{"no":"Sjekk saken i flere kilder. Slik unngår du å spre falske nyheter.","ar":"تحقق من الموضوع في عدة مصادر. بهذه الطريقة تتجنب نشر الأخبار الكاذبة."}],
+"vocab":[
+{"no":"ei kilde","ar":"مصدر","emoji":"🧾","pos":"subst. f/m","forms":"ei kilde – kilda – kilder","ex":"Hvilken kilde bruker du?","ex_ar":"أي مصدر تستعمل؟","img":""},
+{"no":"kildekritikk","ar":"النقد المصدري (تقييم المصادر)","emoji":"🔍","pos":"subst. m","forms":"kildekritikk – -en","ex":"Kildekritikk er viktig på skolen.","ex_ar":"نقد المصادر مهم في المدرسة.","img":""},
+{"no":"troverdig","ar":"موثوق","emoji":"✅","pos":"adj.","forms":"troverdig – troverdige","ex":"Er kilden troverdig?","ex_ar":"هل المصدر موثوق؟","img":""},
+{"no":"objektiv","ar":"موضوعي","emoji":"⚖️","pos":"adj.","forms":"objektiv – objektivt – objektive","ex":"Journalisten må være objektiv.","ex_ar":"يجب أن يكون الصحفي موضوعياً.","img":""},
+{"no":"nøyaktig","ar":"دقيق","emoji":"🎯","pos":"adj.","forms":"nøyaktig – nøyaktige","ex":"Gi meg nøyaktige tall.","ex_ar":"أعطني أرقاماً دقيقة.","img":""},
+{"no":"falske nyheter","ar":"أخبار كاذبة","emoji":"🤥","pos":"uttrykk","forms":"falsk – falskt – falske","ex":"Ikke del falske nyheter.","ex_ar":"لا تشارك أخباراً كاذبة.","img":"fake news"},
+{"no":"å publisere","ar":"ينشر","emoji":"🖨️","pos":"verb","forms":"publiserer – publiserte","ex":"Avisen publiserte saken.","ex_ar":"نشرت الصحيفة القصة.","img":""},
+{"no":"ei makt","ar":"سلطة، قوة","emoji":"👑","pos":"subst. f","forms":"makt – makta","ex":"De som har makt, må kontrolleres.","ex_ar":"يجب مراقبة أصحاب السلطة.","img":""}],
+"expressions":[
+{"no":"å sette dagsorden","ar":"يحدد أجندة النقاش العام"},
+{"no":"Hvem står bak?","ar":"من وراء ذلك؟"},
+{"no":"slik / på den måten","ar":"هكذا / بهذه الطريقة"}],
+"exercises":[
+{"type":"match","q":"Koble kriteriet med betydningen.","q_ar":"صِل المعيار بمعناه.","pairs":[{"no":"troverdig","ar":"يمكن الوثوق به"},{"no":"objektiv","ar":"محايد، غير منحاز"},{"no":"nøyaktig","ar":"دقيق"},{"no":"egnet","ar":"مناسب للغرض"}],"answer":"","explain_ar":"أربعة معايير للنقد المصدري.","tag":"vocabulary"},
+{"type":"fill","q":"Sjekk flere kilder. ___ unngår du falske nyheter. (هكذا)","q_ar":"هكذا تتجنب الأخبار الكاذبة.","answer":"Slik","accept":["På den måten"],"explain_ar":"slik = بهذه الطريقة، ثم الفعل مباشرة.","tag":"connectors"},
+{"type":"tf","q":"Alle kan publisere på nettet.","q_ar":"الجميع يستطيع النشر على الإنترنت.","answer":"Riktig","explain_ar":"لذلك نحتاج النقد المصدري.","tag":"reading"},
+{"type":"mcq","q":"Hva er IKKE en oppgave for mediene?","q_ar":"ما ليس من مهام الإعلام؟","options":["å vedta lover","å informere","å kontrollere makta","å sette dagsorden"],"answer":"å vedta lover","explain_ar":"البرلمان يقر القوانين.","tag":"reading"},
+{"type":"translate","q":"من وراء هذه المعلومة؟","q_ar":"ترجم.","answer":"Hvem står bak denne informasjonen","accept":["Hvem står bak informasjonen"],"explain_ar":"stå bak = يقف وراء.","tag":"expressions"},
+{"type":"open","q":"Hvordan sjekker du om en nyhet er sann? Skriv 3 setninger.","q_ar":"كيف تتحقق من صحة خبر؟","answer":"","reference":"Først sjekker jeg hvem som står bak nyheten. Så leser jeg om saken i flere aviser. På den måten ser jeg om informasjonen er troverdig.","keywords":["kilde|kilder|står bak","sjekker|leser","troverdig|sann|riktig"],"explain_ar":"رتّب الخطوات بـ først, så, til slutt.","tag":"connectors"}],
+"speaking":[
+{"no":"Er kilden troverdig?","ar":"هل المصدر موثوق؟"},
+{"no":"Slik unngår du å spre falske nyheter.","ar":"هكذا تتجنب نشر الأخبار الكاذبة."}]},
+
+{"id":"13.3","title":"Sosiale medier","title_ar":"وسائل التواصل الاجتماعي","page":178,"pageEnd":179,"emoji":"📱","summary_ar":"مايا تستعمل سناب شات وإنستغرام ولديها 2000 متابع، وأوسكار يفضل لقاء الناس وجهاً لوجه. إيجابيات وسلبيات وسائل التواصل.","goals_ar":["المقارنة بين رأيين","الإيجابيات والسلبيات","مفردات التواصل الرقمي"],
+"text":[
+{"no":"Maja er 17 år og bruker Snapchat og Instagram hver dag. Hun har over 2000 følgere.","ar":"مايا عمرها 17 سنة وتستعمل سناب شات وإنستغرام يومياً. لديها أكثر من 2000 متابع."},
+{"no":"Hun synes det er gøy å dele bilder og holde kontakten med venner.","ar":"تجد متعة في مشاركة الصور والبقاء على تواصل مع الأصدقاء."},
+{"no":"Likevel innrømmer hun at hun bruker for mye tid på mobilen.","ar":"ومع ذلك تعترف بأنها تقضي وقتاً طويلاً على الهاتف."},
+{"no":"Oskar har sluttet med sosiale medier. Han foretrekker å møte folk ansikt til ansikt.","ar":"توقف أوسكار عن وسائل التواصل. يفضل لقاء الناس وجهاً لوجه."},
+{"no":"Han mener at mange viser et perfekt liv på nettet, og at det gir unge dårlig selvbilde.","ar":"يرى أن كثيرين يعرضون حياة مثالية على الإنترنت، وهذا يعطي الشباب صورة ذاتية سيئة."},
+{"no":"På den andre siden kan sosiale medier gi folk en stemme og spre viktig informasjon.","ar":"من ناحية أخرى يمكن لوسائل التواصل أن تعطي الناس صوتاً وتنشر معلومات مهمة."},
+{"no":"Det viktigste er å bruke dem med omtanke.","ar":"الأهم هو استعمالها بحكمة."}],
+"vocab":[
+{"no":"en følger","ar":"متابع","emoji":"👥","pos":"subst. m","forms":"en følger – -en – -e","ex":"Hun har mange følgere.","ex_ar":"لديها متابعون كثيرون.","img":""},
+{"no":"å dele","ar":"يشارك","emoji":"🔗","pos":"verb","forms":"deler – delte","ex":"Han delte et bilde.","ex_ar":"شارك صورة.","img":""},
+{"no":"å innrømme","ar":"يعترف","emoji":"🙋","pos":"verb","forms":"innrømmer – innrømte","ex":"Jeg innrømmer at jeg tok feil.","ex_ar":"أعترف أنني أخطأت.","img":""},
+{"no":"å foretrekke","ar":"يفضّل","emoji":"👍","pos":"verb","forms":"foretrekker – foretrakk – har foretrukket","ex":"Jeg foretrekker te.","ex_ar":"أفضّل الشاي.","img":""},
+{"no":"ansikt til ansikt","ar":"وجهاً لوجه","emoji":"🧑‍🤝‍🧑","pos":"uttrykk","forms":"","ex":"Vi snakket ansikt til ansikt.","ex_ar":"تحدثنا وجهاً لوجه.","img":""},
+{"no":"en skjermtid","ar":"وقت الشاشة","emoji":"⏲️","pos":"subst. m","forms":"skjermtid – skjermtida","ex":"Barna har for mye skjermtid.","ex_ar":"الأطفال يقضون وقتاً طويلاً أمام الشاشة.","img":"smartphone"},
+{"no":"med omtanke","ar":"بحكمة، بتروٍّ","emoji":"🧘","pos":"uttrykk","forms":"","ex":"Bruk nettet med omtanke.","ex_ar":"استعمل الإنترنت بحكمة.","img":""}],
+"expressions":[
+{"no":"på den ene siden … på den andre siden","ar":"من ناحية … ومن ناحية أخرى"},
+{"no":"å holde kontakten","ar":"يبقى على تواصل"},
+{"no":"å gi noen en stemme","ar":"يعطي شخصاً صوتاً"}],
+"exercises":[
+{"type":"mcq","q":"Hvorfor har Oskar sluttet med sosiale medier?","q_ar":"لماذا توقف أوسكار؟","options":["Han foretrekker å møte folk ansikt til ansikt","Han har ikke mobil","Foreldrene forbød det","Det var for dyrt"],"answer":"Han foretrekker å møte folk ansikt til ansikt","explain_ar":"يفضل اللقاء المباشر.","tag":"reading"},
+{"type":"tf","q":"Maja mener hun bruker for lite tid på mobilen.","q_ar":"ترى مايا أنها تقضي وقتاً قليلاً على الهاتف.","answer":"Galt","explain_ar":"تعترف أنها تقضي وقتاً كثيراً.","tag":"reading"},
+{"type":"fill","q":"Det er gøy. ___ bruker jeg for mye tid på det. (ومع ذلك)","q_ar":"ومع ذلك أقضي وقتاً كثيراً.","answer":"Likevel","explain_ar":"Likevel + فعل + فاعل.","tag":"connectors"},
+{"type":"fill","q":"På den ene siden er det gøy, på den ___ siden er det tidkrevende.","q_ar":"من ناحية … ومن ناحية أخرى.","answer":"andre","explain_ar":"på den andre siden.","tag":"connectors"},
+{"type":"order","q":"Lag en setning: (foretrekker / Jeg / ansikt til ansikt / å møte folk)","q_ar":"أفضل لقاء الناس وجهاً لوجه.","options":["Jeg","foretrekker","å møte folk","ansikt til ansikt"],"answer":"Jeg foretrekker å møte folk ansikt til ansikt","explain_ar":"foretrekke å + مصدر.","tag":"infinitive"},
+{"type":"open","q":"Skriv om fordeler og ulemper med sosiale medier (4 setninger).","q_ar":"اكتب عن إيجابيات وسلبيات وسائل التواصل.","answer":"","reference":"På den ene siden kan vi holde kontakten med familien i hjemlandet. Vi får også nyheter raskt. På den andre siden bruker mange for mye tid på mobilen. Dessuten kan det gi dårlig selvbilde.","keywords":["på den ene siden|fordel","på den andre siden|ulempe","kontakt|tid|selvbilde|nyheter"],"explain_ar":"بنية حجاج: فائدة + فائدة ثم سلبية + سلبية.","tag":"connectors"}],
+"speaking":[
+{"no":"På den ene siden er det gøy, på den andre siden tar det mye tid.","ar":"من ناحية هو ممتع، ومن ناحية أخرى يأخذ وقتاً كثيراً."},
+{"no":"Jeg foretrekker å møte folk ansikt til ansikt.","ar":"أفضل لقاء الناس وجهاً لوجه."}]},
+
+{"id":"13.4","title":"Barn og sosiale medier","title_ar":"الأطفال ووسائل التواصل","page":180,"pageEnd":182,"emoji":"🧒","summary_ar":"مجموعة أولياء أمور الصف الخامس في مدرسة سولسليتا تناقش هل يُسمح لأطفال عمرهم 10 سنوات باستعمال سناب شات، رغم أن الحد الأدنى للعمر 13. وقواعد منظمة إنقاذ الطفولة للأمان على الإنترنت، ومقال رأي «لا ينبغي للأطفال استعمال وسائل التواصل».","goals_ar":["لغة الرسائل الرسمية بين الأهل","النصح والتحذير: bør, må ikke","فهم مقال رأي"],
+"text":[
+{"no":"Foreldrene i klasse 5b ved Solsletta skole diskuterer Snapchat i en foreldregruppe.","ar":"أولياء أمور الصف 5ب في مدرسة سولسليتا يناقشون سناب شات في مجموعة الأهل."},
+{"no":"Flere av barna har allerede fått Snapchat, selv om aldersgrensen er 13 år.","ar":"عدد من الأطفال لديهم سناب شات بالفعل، رغم أن الحد الأدنى للعمر 13 سنة."},
+{"no":"Noen foreldre mener at det er umulig å nekte når «alle andre» har det.","ar":"يرى بعض الأهل أنه من المستحيل الرفض عندما يكون لدى «كل الآخرين»."},
+{"no":"Andre foreslår at alle foreldrene blir enige om felles regler.","ar":"ويقترح آخرون أن يتفق كل الأهل على قواعد مشتركة."},
+{"no":"Redd Barna gir råd om nettvett: Ikke del personlig informasjon, og tenk før du legger ut bilder.","ar":"تقدم منظمة إنقاذ الطفولة نصائح للأمان على الإنترنت: لا تشارك معلومات شخصية، وفكّر قبل نشر الصور."},
+{"no":"Snakk med en voksen du stoler på hvis noe ubehagelig skjer på nettet.","ar":"تحدث مع شخص بالغ تثق به إذا حدث شيء مزعج على الإنترنت."},
+{"no":"I et leserinnlegg skriver en mor at barn ikke bør bruke sosiale medier før de er gamle nok.","ar":"في مقال رأي تكتب أم أن الأطفال لا ينبغي أن يستعملوا وسائل التواصل قبل أن يكبروا بما يكفي."}],
+"vocab":[
+{"no":"ei aldersgrense","ar":"الحد الأدنى للسن","emoji":"🔞","pos":"subst. f","forms":"aldersgrense – aldersgrensa","ex":"Aldersgrensen er 13 år.","ex_ar":"الحد العمري 13 سنة.","img":""},
+{"no":"å nekte","ar":"يرفض، يمنع","emoji":"🙅","pos":"verb","forms":"nekter – nektet","ex":"Jeg nekter barna å ha mobil.","ex_ar":"أمنع الأطفال من امتلاك هاتف.","img":""},
+{"no":"å foreslå","ar":"يقترح","emoji":"💬","pos":"verb","forms":"foreslår – foreslo – har foreslått","ex":"Hun foreslo et møte.","ex_ar":"اقترحت اجتماعاً.","img":""},
+{"no":"felles","ar":"مشترك","emoji":"🔗","pos":"adj.","forms":"felles (uendret)","ex":"Vi trenger felles regler.","ex_ar":"نحتاج قواعد مشتركة.","img":""},
+{"no":"et nettvett","ar":"آداب وأمان الإنترنت","emoji":"🛡️","pos":"subst. n","forms":"nettvett – nettvettet","ex":"Barna lærer nettvett på skolen.","ex_ar":"يتعلم الأطفال أمان الإنترنت في المدرسة.","img":""},
+{"no":"å legge ut","ar":"ينشر (على الإنترنت)","emoji":"📤","pos":"verb","forms":"legger – la – har lagt ut","ex":"Hun la ut et bilde.","ex_ar":"نشرت صورة.","img":""},
+{"no":"ubehagelig","ar":"مزعج، غير مريح","emoji":"😣","pos":"adj.","forms":"ubehagelig – ubehagelige","ex":"Det var en ubehagelig melding.","ex_ar":"كانت رسالة مزعجة.","img":""},
+{"no":"et leserinnlegg","ar":"مقال رأي (من القراء)","emoji":"✍️","pos":"subst. n","forms":"et leserinnlegg – -et","ex":"Hun skrev et leserinnlegg.","ex_ar":"كتبت مقال رأي.","img":""}],
+"expressions":[
+{"no":"å bli enige om","ar":"يتفقون على"},
+{"no":"gammel nok","ar":"كبير بما يكفي"},
+{"no":"alle andre har det","ar":"كل الآخرين لديهم ذلك"}],
+"exercises":[
+{"type":"mcq","q":"Hva er aldersgrensen for Snapchat?","q_ar":"ما الحد العمري لسناب شات؟","options":["13 år","10 år","16 år","18 år"],"answer":"13 år","explain_ar":"رغم أن الأطفال عمرهم 10.","tag":"reading"},
+{"type":"fill","q":"Flere har Snapchat, ___ aldersgrensen er 13. (رغم أن)","q_ar":"رغم أن الحد العمري 13.","answer":"selv om","explain_ar":"selv om = رغم أن (رابط تابع).","tag":"conjunctions"},
+{"type":"tf","q":"Redd Barna anbefaler å dele personlig informasjon.","q_ar":"تنصح المنظمة بمشاركة المعلومات الشخصية.","answer":"Galt","explain_ar":"العكس: لا تشارك.","tag":"reading"},
+{"type":"fill","q":"Barn ___ ikke bruke sosiale medier før de er 13. (ينبغي)","q_ar":"لا ينبغي للأطفال...","answer":"bør","explain_ar":"bør = ينبغي (نصيحة).","tag":"infinitive"},
+{"type":"order","q":"Lag en setning: (før / Tenk / bilder / du legger ut)","q_ar":"فكّر قبل أن تنشر الصور.","options":["Tenk","før","du legger ut","bilder"],"answer":"Tenk før du legger ut bilder","explain_ar":"صيغة الأمر + før + جملة تابعة.","tag":"imperative"},
+{"type":"open","q":"Skriv en kort melding til foreldregruppa om felles regler for mobilbruk.","q_ar":"اكتب رسالة قصيرة لمجموعة الأهل عن قواعد مشتركة.","answer":"","reference":"Hei alle sammen! Jeg foreslår at vi blir enige om felles regler for mobilbruk. Barna bør ikke ha Snapchat før de er 13 år. Kan vi ta det opp på neste foreldremøte? Hilsen Amal","keywords":["hei","foreslår|forslag|bør","regler|mobil|Snapchat","hilsen"],"explain_ar":"رسالة: تحية + اقتراح + سبب + سؤال + توقيع.","tag":"vocabulary"}],
+"speaking":[
+{"no":"Jeg foreslår at vi blir enige om felles regler.","ar":"أقترح أن نتفق على قواعد مشتركة."},
+{"no":"Tenk før du legger ut bilder på nettet.","ar":"فكّر قبل أن تنشر صوراً على الإنترنت."}]},
+
+{"id":"13.5","title":"Ytringsfrihet og grenser","title_ar":"حرية التعبير وحدودها","page":183,"pageEnd":186,"emoji":"🗯️","summary_ar":"حرية التعبير ليست بلا حدود: التهديدات وخطاب الكراهية ممنوعان. الكاتبة أمل عدن تلقت تهديدات كثيرة بسبب آرائها حتى اضطرت إلى إطفاء هاتفها، لكنها استمرت في الكتابة.","goals_ar":["مناقشة موضوع معقّد","التمييز بين النقد والتهديد","روابط B2: derimot, likevel, dessuten"],
+"text":[
+{"no":"Ytringsfriheten er sterk i Norge, men den har grenser.","ar":"حرية التعبير قوية في النرويج، لكن لها حدوداً."},
+{"no":"Det er forbudt å true andre, og hatytringer mot grupper er straffbare.","ar":"تهديد الآخرين ممنوع، وخطاب الكراهية ضد الجماعات يعاقب عليه القانون."},
+{"no":"Kritikk av ideer og religioner er derimot lov.","ar":"أما نقد الأفكار والأديان فمسموح."},
+{"no":"Forfatteren Amal Aden har skrevet om integrering og kvinners rettigheter.","ar":"الكاتبة أمل عدن كتبت عن الاندماج وحقوق النساء."},
+{"no":"Hun har fått mange trusler, og en periode måtte hun skru av telefonen.","ar":"تلقت تهديدات كثيرة، واضطرت لفترة إلى إطفاء هاتفها."},
+{"no":"Likevel har hun fortsatt å skrive og delta i debatten.","ar":"ومع ذلك واصلت الكتابة والمشاركة في النقاش."},
+{"no":"Hvis folk slutter å si sin mening på grunn av trusler, blir demokratiet svakere.","ar":"إذا توقف الناس عن قول رأيهم بسبب التهديدات، يضعف الديمقراطية."}],
+"vocab":[
+{"no":"ei grense","ar":"حد","emoji":"🚧","pos":"subst. f","forms":"ei grense – grensa – grenser","ex":"Det finnes grenser.","ex_ar":"هناك حدود.","img":""},
+{"no":"å true","ar":"يهدد","emoji":"⚠️","pos":"verb","forms":"truer – truet","ex":"Han truet naboen.","ex_ar":"هدد جاره.","img":""},
+{"no":"en trussel","ar":"تهديد","emoji":"📩","pos":"subst. m","forms":"en trussel – trusselen – trusler","ex":"Hun fikk trusler.","ex_ar":"تلقت تهديدات.","img":""},
+{"no":"en hatytring","ar":"خطاب كراهية","emoji":"💢","pos":"subst. m","forms":"en hatytring – -en – -er","ex":"Hatytringer er straffbare.","ex_ar":"خطاب الكراهية يعاقب عليه.","img":""},
+{"no":"straffbar","ar":"يعاقب عليه القانون","emoji":"⚖️","pos":"adj.","forms":"straffbar – straffbart – straffbare","ex":"Det er straffbart.","ex_ar":"هذا يعاقب عليه القانون.","img":""},
+{"no":"ei kritikk","ar":"نقد","emoji":"🗒️","pos":"subst. f/m","forms":"kritikk – kritikken","ex":"Kritikk er lov.","ex_ar":"النقد مسموح.","img":""},
+{"no":"en debatt","ar":"نقاش، مناظرة","emoji":"🎙️","pos":"subst. m","forms":"en debatt – -en – -er","ex":"Hun deltar i debatten.","ex_ar":"تشارك في النقاش.","img":""},
+{"no":"en integrering","ar":"اندماج","emoji":"🧩","pos":"subst. m","forms":"integrering – -en","ex":"Språk er viktig for integrering.","ex_ar":"اللغة مهمة للاندماج.","img":""}],
+"expressions":[
+{"no":"å skru av telefonen","ar":"يطفئ الهاتف"},
+{"no":"å si sin mening","ar":"يقول رأيه"},
+{"no":"på grunn av","ar":"بسبب"}],
+"exercises":[
+{"type":"mcq","q":"Hva er IKKE lov i Norge?","q_ar":"ما الممنوع في النرويج؟","options":["å true andre","å kritisere en religion","å skrive et leserinnlegg","å kritisere regjeringen"],"answer":"å true andre","explain_ar":"التهديد ممنوع، النقد مسموح.","tag":"reading"},
+{"type":"fill","q":"Trusler er forbudt. Kritikk er ___ lov. (أما … فـ)","q_ar":"أما النقد فمسموح.","answer":"derimot","explain_ar":"derimot = بالمقابل / أما.","tag":"connectors"},
+{"type":"tf","q":"Amal Aden sluttet å skrive etter truslene.","q_ar":"توقفت أمل عدن عن الكتابة.","answer":"Galt","explain_ar":"Likevel har hun fortsatt.","tag":"reading"},
+{"type":"fill","q":"Hun fikk trusler. ___ fortsatte hun å skrive. (ومع ذلك)","q_ar":"ومع ذلك واصلت.","answer":"Likevel","explain_ar":"likevel للتناقض.","tag":"connectors"},
+{"type":"translate","q":"خطاب الكراهية يعاقب عليه القانون.","q_ar":"ترجم.","answer":"Hatytringer er straffbare","accept":["Hatytringer er straffbart"],"explain_ar":"الصفة بالجمع: straffbare.","tag":"adjective"},
+{"type":"open","q":"Bør ytringsfriheten ha grenser? Skriv 4–5 setninger med «derimot» eller «likevel».","q_ar":"هل يجب أن تكون لحرية التعبير حدود؟","answer":"","reference":"Jeg mener at ytringsfriheten er svært viktig i et demokrati. Alle bør kunne kritisere politikere og religioner. Trusler og hatytringer er derimot noe annet. De skader mennesker og kan få folk til å tie. Derfor bør det være noen grenser.","keywords":["mener|synes","derimot|likevel","trusler|hat|grenser","demokrati|ytringsfrihet"],"explain_ar":"نص رأي B2: رأي + حجة + حجة مضادة + خلاصة.","tag":"connectors"}],
+"speaking":[
+{"no":"Kritikk er lov, trusler er derimot forbudt.","ar":"النقد مسموح، أما التهديدات فممنوعة."},
+{"no":"Likevel har hun fortsatt å skrive.","ar":"ومع ذلك واصلت الكتابة."}]}
+]}

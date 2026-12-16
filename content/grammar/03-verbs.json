@@ -1,0 +1,53 @@
+{
+  "id": "verbs", "order": 3, "tag": "verb_tense", "level": "A2–B1", "chapter": 2, "bookPages": [34, 224],
+  "title": "Verb – presens, preteritum og perfektum", "title_ar": "تصريف الأفعال: المضارع والماضي والتام",
+  "intro_ar": "الفعل النرويجي لا يتغيّر مع الفاعل (jeg/du/han/vi كلهم: jobber). المهم هو الزمن. هناك أربع مجموعات للأفعال المنتظمة، وأفعال شاذة يجب حفظها.",
+  "sections": [
+    {
+      "title": "Fire verbgrupper", "explain_ar": "نعرف المجموعة من شكل الفعل في الماضي. المضارع دائماً: المصدر + r. الماضي التام: har + اسم المفعول.",
+      "alt_ar": "حيلة: إذا كان قبل e في المصدر حرفان ساكنان (jobbe) ← غالباً المجموعة 1 (-et). إذا كان حرف واحد (lese, kjøre) ← غالباً المجموعة 2 (-te). الأفعال القصيرة جداً (bo, ha) ← المجموعة 4 (-dde).",
+      "diagram": { "type": "table", "headers": ["gruppe", "infinitiv", "presens", "preteritum", "perfektum"], "rows": [
+        ["1 (-et)", "å jobbe", "jobber", "jobbet", "har jobbet"],
+        ["2 (-te)", "å lese", "leser", "leste", "har lest"],
+        ["3 (-de)", "å prøve", "prøver", "prøvde", "har prøvd"],
+        ["4 (-dde)", "å bo", "bor", "bodde", "har bodd"],
+        ["sterk", "å gå", "går", "gikk", "har gått"],
+        ["sterk", "å få", "får", "fikk", "har fått"],
+        ["sterk", "å være", "er", "var", "har vært"],
+        ["sterk", "å gjøre", "gjør", "gjorde", "har gjort"]
+      ] },
+      "examples": [{ "no": "Jeg *jobbet* som skredder i Syria. Nå *jobber* jeg i en butikk.", "ar": "عملت خياطاً في سوريا. الآن أعمل في متجر." }]
+    },
+    {
+      "title": "Preteritum eller presens perfektum?", "explain_ar": "الماضي البسيط (preteritum) لحدث انتهى في زمن ماضٍ محدد أو مفهوم: «i fjor, da jeg bodde i Syria, for to år siden».\nالماضي التام (har + فعل) لحدث بدأ في الماضي ومستمر حتى الآن، أو لحدث نتيجته مهمة الآن، أو عندما لا يهم متى حدث.",
+      "alt_ar": "اسأل: هل أستطيع أن أضع «متى؟» بالضبط والحدث انتهى؟ ← preteritum. هل الحدث ما زال مستمراً أو له نتيجة الآن؟ ← har + فعل. لاحظ: «Jeg har bodd i Norge i to år» = ما زلت أسكن هنا.",
+      "diagram": { "type": "timeline", "points": [
+        { "pos": 15, "label": "Jeg studerte medisin.", "sub": "preteritum: انتهى هناك" },
+        { "pos": 45, "label": "Jeg har bodd her i to år.", "sub": "perfektum: من الماضي حتى الآن", "range": [45, 85] },
+        { "pos": 85, "label": "NÅ", "sub": "الآن" }
+      ] },
+      "examples": [
+        { "no": "I hjemlandet mitt *studerte* jeg medisin.", "ar": "في بلدي درستُ الطب. (انتهى)" },
+        { "no": "Jeg *har lært* mye norsk på arbeidsplassen.", "ar": "تعلمت الكثير من النرويجية في مكان العمل. (وما زلت أتعلم)" },
+        { "no": "Jeg *har spist*, så jeg er ikke sulten.", "ar": "لقد أكلتُ، لذلك لست جائعاً. (النتيجة الآن)" },
+        { "no": "Vi *flyttet* til Norge *for fire år siden*.", "ar": "انتقلنا إلى النرويج قبل أربع سنوات." }
+      ]
+    }
+  ],
+  "common_errors": [
+    { "wrong": "Jeg har kommet til Norge i 2019.", "right": "Jeg kom til Norge i 2019.", "why_ar": "مع زمن محدد منتهٍ (i 2019) نستخدم preteritum." },
+    { "wrong": "Jeg bor i Norge siden 2019.", "right": "Jeg har bodd i Norge siden 2019.", "why_ar": "حدث مستمر منذ الماضي ← har bodd." },
+    { "wrong": "Jeg er jobber.", "right": "Jeg jobber.", "why_ar": "لا نستخدم er مع الفعل في المضارع." }
+  ],
+  "exercises": [
+    { "type": "mcq", "q": "I fjor ___ jeg på en kafé.", "q_ar": "اختر الزمن الصحيح", "options": ["jobbet", "har jobbet", "jobber", "jobbe"], "answer": "jobbet", "explain_ar": "i fjor = زمن ماضٍ محدد ومنتهٍ ← preteritum.", "tag": "verb_tense" },
+    { "type": "mcq", "q": "Jeg ___ i Norge i fem år nå.", "q_ar": "ما زلت أسكن هنا", "options": ["har bodd", "bodde", "bor", "bode"], "answer": "har bodd", "explain_ar": "مستمر حتى الآن ← presens perfektum.", "tag": "verb_tense" },
+    { "type": "fill", "q": "å gå – går – ___ – har gått", "q_ar": "اكتب الماضي", "answer": "gikk", "explain_ar": "فعل شاذ: gå – gikk – har gått.", "tag": "verb_form" },
+    { "type": "fill", "q": "å lese – leser – leste – har ___", "q_ar": "اكتب اسم المفعول", "answer": "lest", "explain_ar": "المجموعة 2: lese – leste – har lest.", "tag": "verb_form" },
+    { "type": "mcq", "q": "For to år siden ___ jeg ingeniørutdanningen.", "q_ar": "قبل سنتين بدأتُ", "options": ["begynte", "har begynt", "begynner", "begynt"], "answer": "begynte", "explain_ar": "for to år siden = زمن ماضٍ محدد ← preteritum.", "tag": "verb_tense" },
+    { "type": "mcq", "q": "Barna mine ___ norsk fort, og nå snakker de flytende.", "q_ar": "النتيجة مهمة الآن", "options": ["har lært", "lærte", "lærer", "lære"], "answer": "har lært", "explain_ar": "النتيجة مرتبطة بالحاضر (nå snakker de) ← har lært.", "tag": "verb_tense" },
+    { "type": "fill", "q": "å få – får – ___ – har fått", "q_ar": "اكتب الماضي", "answer": "fikk", "explain_ar": "få – fikk – har fått (شاذ).", "tag": "verb_form" },
+    { "type": "order", "q": "Lag en setning", "q_ar": "رتّب الكلمات", "options": ["Jeg", "har", "aldri", "vært", "i", "Tromsø"], "answer": "Jeg har aldri vært i Tromsø", "explain_ar": "الظرف aldri يأتي بعد الفعل المصرّف har وقبل vært.", "tag": "verb_tense" },
+    { "type": "translate", "q": "Oversett til norsk", "q_ar": "سكنتُ في مدينة صغيرة عندما كنت طفلاً.", "answer": "Jeg bodde i en liten by da jeg var barn", "accept": ["Da jeg var barn, bodde jeg i en liten by", "Jeg bodde i en liten by da jeg var liten", "Da jeg var liten, bodde jeg i en liten by"], "explain_ar": "حدث منتهٍ في الماضي ← bodde. «عندما» في الماضي = da.", "tag": "verb_tense" }
+  ]
+}

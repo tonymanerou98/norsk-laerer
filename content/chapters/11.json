@@ -1,0 +1,1103 @@
+{
+  "no": 11,
+  "title": "Velferd",
+  "title_ar": "الرفاه الاجتماعي",
+  "pages": [
+    145,
+    156
+  ],
+  "emoji": "🤝",
+  "theme_ar": "الضرائب ودولة الرفاه، الثقة، المساعدات والتأمينات (folketrygden)، التحديات مثل العمل الأسود، وآراء مختلفة عن NAV.",
+  "grammar": [
+    "passive"
+  ],
+  "lessons": [
+    {
+      "id": "11.1",
+      "title": "Mer eller mindre skatt?",
+      "title_ar": "ضرائب أكثر أم أقل؟",
+      "page": 146,
+      "pageEnd": 147,
+      "emoji": "💰",
+      "summary_ar": "كارل غاضب من الضرائب والرسوم العالية، وأودون يرى أنها تذهب للمجتمع. أودون كان في إجازة أبوة عشرة أشهر براتب كامل بفضل الضرائب. كارل يقترح استعمال المزيد من صندوق النفط.",
+      "goals_ar": [
+        "مفردات الضرائب والاقتصاد",
+        "التعبير عن الاتفاق والاختلاف",
+        "الحجج المؤيدة والمعارضة"
+      ],
+      "text": [
+        {
+          "no": "Karl og Audun diskuterer skatt, og de er helt uenige med hverandre.",
+          "ar": "يناقش كارل وأودون الضرائب، وهما مختلفان تماماً."
+        },
+        {
+          "no": "Karl blir irritert når han tenker på hvor mye skatt han betaler, og på de skyhøye avgiftene på bil.",
+          "ar": "ينزعج كارل عندما يفكر في مقدار الضرائب التي يدفعها، والرسوم الباهظة على السيارات."
+        },
+        {
+          "no": "Audun minner ham om at pengene går til fellesskapet, og at alle kan trenge hjelp en dag.",
+          "ar": "يذكّره أودون بأن الأموال تذهب للمجتمع، وأن الجميع قد يحتاج المساعدة يوماً ما."
+        },
+        {
+          "no": "Takket være skattepengene var Audun hjemme med dattera i ti måneder med full lønn.",
+          "ar": "بفضل أموال الضرائب بقي أودون في البيت مع ابنته عشرة أشهر براتب كامل."
+        },
+        {
+          "no": "Karl mener at staten heller kan bruke mer av Oljefondet, så slipper vi å betale så mye skatt.",
+          "ar": "يرى كارل أن الدولة يمكنها بدلاً من ذلك استعمال المزيد من صندوق النفط، فلا نضطر لدفع ضرائب كثيرة."
+        },
+        {
+          "no": "Staten bruker bare avkastningen av fondet, maksimalt rundt tre prosent i året.",
+          "ar": "الدولة تستعمل فقط عائد الصندوق، بحد أقصى نحو ثلاثة بالمئة سنوياً."
+        },
+        {
+          "no": "Audun påpeker at oljen ikke varer evig, og at også de som kommer etter oss, fortjener et godt liv.",
+          "ar": "يشير آودون إلى أن النفط لن يدوم إلى الأبد، وأن من يأتون بعدنا يستحقون أيضاً حياة جيدة."
+        }
+      ],
+      "vocab": [
+        {
+          "no": "en skatt",
+          "ar": "ضريبة (على الدخل)",
+          "emoji": "🧾",
+          "pos": "subst. m",
+          "forms": "en skatt – -en – -er",
+          "ex": "Jeg betaler 30 % skatt.",
+          "ex_ar": "أدفع 30% ضريبة.",
+          "img": ""
+        },
+        {
+          "no": "ei avgift",
+          "ar": "رسم، ضريبة على سلعة",
+          "emoji": "⛽",
+          "pos": "subst. f",
+          "forms": "ei avgift – avgifta – avgifter",
+          "ex": "Det er høye avgifter på bensin.",
+          "ex_ar": "الرسوم على البنزين عالية.",
+          "img": "gas station"
+        },
+        {
+          "no": "et fellesskap",
+          "ar": "المجتمع، الجماعة",
+          "emoji": "🫂",
+          "pos": "subst. n",
+          "forms": "et fellesskap – -et",
+          "ex": "Skatten går til fellesskapet.",
+          "ex_ar": "الضريبة تذهب للمجتمع.",
+          "img": ""
+        },
+        {
+          "no": "skyhøy",
+          "ar": "عالٍ جداً (باهظ)",
+          "emoji": "🚀",
+          "pos": "adj.",
+          "forms": "skyhøy – skyhøyt – skyhøye",
+          "ex": "Prisene er skyhøye.",
+          "ex_ar": "الأسعار باهظة.",
+          "img": ""
+        },
+        {
+          "no": "Oljefondet",
+          "ar": "صندوق النفط (صندوق الثروة السيادي)",
+          "emoji": "🛢️",
+          "pos": "egennavn",
+          "forms": "Statens pensjonsfond utland",
+          "ex": "Oljefondet er verdens største fond.",
+          "ex_ar": "صندوق النفط أكبر صندوق في العالم.",
+          "img": "oil platform"
+        },
+        {
+          "no": "en avkastning",
+          "ar": "عائد (أرباح الاستثمار)",
+          "emoji": "📊",
+          "pos": "subst. m",
+          "forms": "en avkastning – -en",
+          "ex": "Vi bruker bare avkastningen.",
+          "ex_ar": "نستعمل العائد فقط.",
+          "img": ""
+        },
+        {
+          "no": "en foreldrepermisjon",
+          "ar": "إجازة الوالدين",
+          "emoji": "👶",
+          "pos": "subst. m",
+          "forms": "en foreldrepermisjon – -en",
+          "ex": "Han tok ti måneder foreldrepermisjon.",
+          "ex_ar": "أخذ عشرة أشهر إجازة أبوة.",
+          "img": "father baby"
+        },
+        {
+          "no": "arbeidsledig",
+          "ar": "عاطل عن العمل",
+          "emoji": "📭",
+          "pos": "adj.",
+          "forms": "arbeidsledig – arbeidsledige",
+          "ex": "Han ble arbeidsledig i fjor.",
+          "ex_ar": "صار عاطلاً العام الماضي.",
+          "img": ""
+        }
+      ],
+      "expressions": [
+        {
+          "no": "takket være",
+          "ar": "بفضل"
+        },
+        {
+          "no": "å bli utsatt for en ulykke",
+          "ar": "يتعرض لحادث"
+        },
+        {
+          "no": "Jeg betaler skatten min med glede!",
+          "ar": "أدفع ضريبتي بسرور!"
+        }
+      ],
+      "exercises": [
+        {
+          "type": "mcq",
+          "q": "Hvem er positiv til å betale skatt?",
+          "q_ar": "من يؤيد دفع الضرائب؟",
+          "options": [
+            "Audun",
+            "Karl",
+            "begge",
+            "ingen"
+          ],
+          "answer": "Audun",
+          "explain_ar": "أودون يدفع ضريبته بسرور.",
+          "tag": "reading"
+        },
+        {
+          "type": "tf",
+          "q": "Audun var hjemme med dattera i ti måneder.",
+          "q_ar": "بقي أودون مع ابنته عشرة أشهر.",
+          "answer": "Riktig",
+          "explain_ar": "ti måneder med full lønn.",
+          "tag": "reading"
+        },
+        {
+          "type": "mcq",
+          "q": "Hvor mye av Oljefondet bruker staten hvert år?",
+          "q_ar": "كم تستعمل الدولة من صندوق النفط سنوياً؟",
+          "options": [
+            "bare avkastningen, maks ca. 3 %",
+            "alt",
+            "halvparten",
+            "ingenting"
+          ],
+          "answer": "bare avkastningen, maks ca. 3 %",
+          "explain_ar": "قاعدة الإنفاق: العائد فقط.",
+          "tag": "reading"
+        },
+        {
+          "type": "fill",
+          "q": "___ være skattepengene får vi hjelp når vi trenger det.",
+          "q_ar": "بفضل أموال الضرائب...",
+          "answer": "Takket",
+          "explain_ar": "takket være = بفضل.",
+          "tag": "expressions"
+        },
+        {
+          "type": "fill",
+          "q": "Karl og Audun er uenige ___ hverandre.",
+          "q_ar": "كارل وأودون مختلفان مع بعضهما.",
+          "answer": "med",
+          "explain_ar": "enig/uenig med noen = متفق/مختلف مع شخص.",
+          "tag": "preposition"
+        },
+        {
+          "type": "open",
+          "q": "Hvem er du mest enig med, Karl eller Audun? Begrunn svaret.",
+          "q_ar": "مع من تتفق أكثر؟ علّل.",
+          "answer": "",
+          "reference": "Jeg er mest enig med Audun, fordi skatten går til fellesskapet. Takket være skatten har vi gratis skole og sykehus. Men jeg forstår at Karl synes avgiftene på bil er høye.",
+          "keywords": [
+            "enig med",
+            "fordi|for",
+            "skatt|fellesskap|sykehus|skole"
+          ],
+          "explain_ar": "استعمل Jeg er enig med … fordi … وأعطِ مثالاً.",
+          "tag": "conjunctions"
+        }
+      ],
+      "speaking": [
+        {
+          "no": "Jeg er mest enig med Audun, fordi skatten går til fellesskapet.",
+          "ar": "أتفق أكثر مع أودون لأن الضريبة تذهب للمجتمع."
+        },
+        {
+          "no": "Takket være skattepengene kan vi få hjelp når vi trenger det.",
+          "ar": "بفضل أموال الضرائب نحصل على المساعدة عند الحاجة."
+        }
+      ]
+    },
+    {
+      "id": "11.2",
+      "title": "Norge er en velferdsstat",
+      "title_ar": "النرويج دولة رفاه",
+      "page": 148,
+      "pageEnd": 149,
+      "emoji": "🏛️",
+      "summary_ar": "في دولة الرفاه يتقاسم الجميع التكاليف عبر الضرائب، وكثير من الخدمات مجانية أو بمساهمة شخصية صغيرة (egenandel). الثقة بين الدولة والمواطنين أساسية. الأحزاب متفقة على دولة الرفاه ومختلفة على تمويلها.",
+      "goals_ar": [
+        "المبني للمجهول بـ -s: dekkes, finansieres",
+        "مفردات دولة الرفاه",
+        "فهم نص معلوماتي"
+      ],
+      "text": [
+        {
+          "no": "I en velferdsstat spleiser innbyggerne på tjenester som alle kan bruke.",
+          "ar": "في دولة الرفاه يتشارك المواطنون في دفع خدمات يستطيع الجميع استعمالها."
+        },
+        {
+          "no": "Skole, helsetjenester og omsorg finansieres for det meste av skattepengene.",
+          "ar": "المدارس والخدمات الصحية والرعاية تُموَّل في معظمها من أموال الضرائب."
+        },
+        {
+          "no": "Noen ganger må man betale en egenandel, for eksempel hos legen.",
+          "ar": "أحياناً يجب دفع مساهمة شخصية، مثلاً عند الطبيب."
+        },
+        {
+          "no": "Resten av utgiftene dekkes av staten eller kommunen.",
+          "ar": "بقية التكاليف تغطيها الدولة أو البلدية."
+        },
+        {
+          "no": "Tillit er viktig: staten må kunne stole på at folk gir riktig informasjon og betaler skatt.",
+          "ar": "الثقة مهمة: يجب أن تثق الدولة بأن الناس يعطون معلومات صحيحة ويدفعون الضرائب."
+        },
+        {
+          "no": "Innbyggerne må kunne stole på at ordningene fungerer når de trenger dem.",
+          "ar": "ويجب أن يثق المواطنون بأن الأنظمة تعمل عندما يحتاجونها."
+        },
+        {
+          "no": "Partiene er enige om velferdsstaten, men uenige om hvordan den skal finansieres.",
+          "ar": "الأحزاب متفقة على دولة الرفاه، لكنها مختلفة على طريقة تمويلها."
+        }
+      ],
+      "vocab": [
+        {
+          "no": "en velferdsstat",
+          "ar": "دولة الرفاه",
+          "emoji": "🏛️",
+          "pos": "subst. m",
+          "forms": "en velferdsstat – -en – -er",
+          "ex": "Norge er en velferdsstat.",
+          "ex_ar": "النرويج دولة رفاه.",
+          "img": ""
+        },
+        {
+          "no": "å spleise",
+          "ar": "يتشاركون في الدفع",
+          "emoji": "🤝",
+          "pos": "verb",
+          "forms": "spleiser – spleiset",
+          "ex": "Vi spleiser på en gave.",
+          "ex_ar": "نتشارك في شراء هدية.",
+          "img": ""
+        },
+        {
+          "no": "en egenandel",
+          "ar": "مساهمة شخصية (جزء يدفعه المريض)",
+          "emoji": "💳",
+          "pos": "subst. m",
+          "forms": "en egenandel – -en – -er",
+          "ex": "Egenandelen hos legen er lav.",
+          "ex_ar": "المساهمة الشخصية عند الطبيب منخفضة.",
+          "img": ""
+        },
+        {
+          "no": "å dekke",
+          "ar": "يغطي (التكاليف)",
+          "emoji": "🧮",
+          "pos": "verb",
+          "forms": "dekker – dekket",
+          "ex": "Staten dekker utgiftene.",
+          "ex_ar": "الدولة تغطي التكاليف.",
+          "img": ""
+        },
+        {
+          "no": "å finansiere",
+          "ar": "يموّل",
+          "emoji": "🏦",
+          "pos": "verb",
+          "forms": "finansierer – finansierte",
+          "ex": "Hvordan skal det finansieres?",
+          "ex_ar": "كيف سيُموَّل؟",
+          "img": ""
+        },
+        {
+          "no": "en tillit",
+          "ar": "ثقة",
+          "emoji": "🤞",
+          "pos": "subst. m",
+          "forms": "tillit – tilliten",
+          "ex": "Tillit er viktig i Norge.",
+          "ex_ar": "الثقة مهمة في النرويج.",
+          "img": ""
+        },
+        {
+          "no": "å misbruke",
+          "ar": "يسيء الاستعمال",
+          "emoji": "⚠️",
+          "pos": "verb",
+          "forms": "misbruker – misbrukte",
+          "ex": "Ingen må misbruke systemet.",
+          "ex_ar": "لا ينبغي لأحد إساءة استعمال النظام.",
+          "img": ""
+        },
+        {
+          "no": "en ordning",
+          "ar": "نظام، ترتيب",
+          "emoji": "📋",
+          "pos": "subst. m",
+          "forms": "en ordning – -en – -er",
+          "ex": "Det finnes mange ordninger.",
+          "ex_ar": "توجد أنظمة كثيرة.",
+          "img": ""
+        }
+      ],
+      "expressions": [
+        {
+          "no": "for det meste",
+          "ar": "في الغالب"
+        },
+        {
+          "no": "å stole på",
+          "ar": "يثق بـ"
+        },
+        {
+          "no": "å være enig om",
+          "ar": "يتفق على"
+        }
+      ],
+      "exercises": [
+        {
+          "type": "fill",
+          "q": "Utgiftene ___ av staten. (dekke – s-passiv)",
+          "q_ar": "تُغطّى التكاليف من الدولة.",
+          "answer": "dekkes",
+          "explain_ar": "المبني للمجهول بـ -s: المصدر + s → dekkes.",
+          "tag": "passive"
+        },
+        {
+          "type": "fill",
+          "q": "Skolen ___ av skattepengene. (finansiere – s-passiv)",
+          "q_ar": "تُموَّل المدرسة من الضرائب.",
+          "answer": "finansieres",
+          "explain_ar": "finansiere + s.",
+          "tag": "passive"
+        },
+        {
+          "type": "mcq",
+          "q": "Hva er en egenandel?",
+          "q_ar": "ما هي egenandel؟",
+          "options": [
+            "en del av utgiften man betaler selv",
+            "en type skatt",
+            "en gratis tjeneste",
+            "en lønn"
+          ],
+          "answer": "en del av utgiften man betaler selv",
+          "explain_ar": "المساهمة الشخصية من التكلفة.",
+          "tag": "vocabulary"
+        },
+        {
+          "type": "tf",
+          "q": "Alle partiene er enige om hvor høy skatten skal være.",
+          "q_ar": "كل الأحزاب متفقة على مستوى الضرائب.",
+          "answer": "Galt",
+          "explain_ar": "متفقون على دولة الرفاه، مختلفون على التمويل.",
+          "tag": "reading"
+        },
+        {
+          "type": "translate",
+          "q": "يجب أن نثق ببعضنا.",
+          "q_ar": "ترجم.",
+          "answer": "Vi må stole på hverandre",
+          "explain_ar": "stole på = يثق بـ. hverandre = بعضنا بعضاً.",
+          "tag": "preposition"
+        },
+        {
+          "type": "order",
+          "q": "Gjør om til passiv: (av kommunen / Barnehagen / drives)",
+          "q_ar": "رتّب: تُدار الروضة من البلدية.",
+          "options": [
+            "Barnehagen",
+            "drives",
+            "av kommunen"
+          ],
+          "answer": "Barnehagen drives av kommunen",
+          "explain_ar": "المفعول يصبح فاعلاً + فعل -s + av + الفاعل الأصلي.",
+          "tag": "passive"
+        }
+      ],
+      "speaking": [
+        {
+          "no": "Tillit er viktig i en velferdsstat.",
+          "ar": "الثقة مهمة في دولة الرفاه."
+        },
+        {
+          "no": "Utgiftene dekkes av staten.",
+          "ar": "تغطي الدولة التكاليف."
+        }
+      ]
+    },
+    {
+      "id": "11.3",
+      "title": "Velferdsgoder",
+      "title_ar": "مزايا الرفاه",
+      "page": 150,
+      "pageEnd": 151,
+      "emoji": "🎁",
+      "summary_ar": "التأمين الوطني (folketrygden) يشمل: مخصصات المرض، الوالدين، الأطفال حتى 18 سنة، التقاعد، والبطالة. كثير من هذه الأنظمة ظهر في الثلاثينيات والأربعينيات قبل اكتشاف النفط.",
+      "goals_ar": [
+        "أنواع المخصصات بالنرويجية",
+        "المبني للمجهول بـ bli: ble introdusert",
+        "الأرقام والتواريخ"
+      ],
+      "text": [
+        {
+          "no": "Folketrygden er en forsikring som alle som bor eller jobber i Norge, er med i.",
+          "ar": "التأمين الوطني تأمين يشمل كل من يعيش أو يعمل في النرويج."
+        },
+        {
+          "no": "Noen goder får vi hele livet, for eksempel barnetrygd til vi fyller 18 og alderspensjon når vi blir gamle.",
+          "ar": "بعض المزايا نحصل عليها طوال الحياة، مثل مخصصات الأطفال حتى سن 18 والمعاش التقاعدي عند الكبر."
+        },
+        {
+          "no": "Pensjonen blir høyere jo flere år du har jobbet og jo mer du har tjent. Derfor lønner det seg å komme tidlig i jobb.",
+          "ar": "يزداد المعاش كلما عملت سنوات أكثر وكسبت أكثر. لذلك من المفيد أن تبدأ العمل مبكراً."
+        },
+        {
+          "no": "Hvis vi blir syke eller mister jobben, kan vi få sykepenger eller dagpenger.",
+          "ar": "إذا مرضنا أو فقدنا العمل يمكننا الحصول على مخصصات المرض أو مخصصات البطالة."
+        },
+        {
+          "no": "Denne hjelpen skal være midlertidig, til livet blir lettere igjen.",
+          "ar": "هذه المساعدة مؤقتة إلى أن تصبح الحياة أسهل من جديد."
+        },
+        {
+          "no": "Mange tror at velferdsstaten finnes bare på grunn av oljen.",
+          "ar": "يظن كثيرون أن دولة الرفاه موجودة فقط بسبب النفط."
+        },
+        {
+          "no": "Likevel kom mange av trygdeordningene på plass i 1930- og 1940-åra, flere tiår før man fant olje.",
+          "ar": "ومع ذلك وُضعت كثير من أنظمة الضمان الاجتماعي في الثلاثينيات والأربعينيات، قبل اكتشاف النفط بعقود."
+        }
+      ],
+      "vocab": [
+        {
+          "no": "folketrygden",
+          "ar": "التأمين الوطني",
+          "emoji": "🛡️",
+          "pos": "subst. m",
+          "forms": "folketrygd – folketrygden",
+          "ex": "Alle er med i folketrygden.",
+          "ex_ar": "الجميع مشمولون بالتأمين الوطني.",
+          "img": ""
+        },
+        {
+          "no": "barnetrygd",
+          "ar": "مخصصات الأطفال",
+          "emoji": "🧒",
+          "pos": "subst. m",
+          "forms": "barnetrygd – barnetrygden",
+          "ex": "Vi får barnetrygd hver måned.",
+          "ex_ar": "نحصل على مخصصات الأطفال كل شهر.",
+          "img": ""
+        },
+        {
+          "no": "en alderspensjon",
+          "ar": "معاش الشيخوخة",
+          "emoji": "👴",
+          "pos": "subst. m",
+          "forms": "alderspensjon – -en",
+          "ex": "Han går av med alderspensjon.",
+          "ex_ar": "يتقاعد بمعاش الشيخوخة.",
+          "img": "elderly couple"
+        },
+        {
+          "no": "sykepenger",
+          "ar": "مخصصات المرض",
+          "emoji": "🤒",
+          "pos": "subst. pl.",
+          "forms": "sykepenger – sykepengene",
+          "ex": "Jeg fikk sykepenger i tre måneder.",
+          "ex_ar": "حصلت على مخصصات مرض ثلاثة أشهر.",
+          "img": ""
+        },
+        {
+          "no": "dagpenger",
+          "ar": "مخصصات البطالة",
+          "emoji": "📉",
+          "pos": "subst. pl.",
+          "forms": "dagpenger – dagpengene",
+          "ex": "Hun søkte om dagpenger.",
+          "ex_ar": "تقدمت بطلب مخصصات البطالة.",
+          "img": ""
+        },
+        {
+          "no": "midlertidig",
+          "ar": "مؤقت",
+          "emoji": "⏱️",
+          "pos": "adj.",
+          "forms": "midlertidig – midlertidige",
+          "ex": "Det er en midlertidig jobb.",
+          "ex_ar": "إنها وظيفة مؤقتة.",
+          "img": ""
+        },
+        {
+          "no": "å innføre",
+          "ar": "يُدخل (نظاماً)، يطبّق",
+          "emoji": "📜",
+          "pos": "verb",
+          "forms": "innfører – innførte – har innført",
+          "ex": "Loven ble innført i 1967.",
+          "ex_ar": "طُبق القانون في 1967.",
+          "img": ""
+        },
+        {
+          "no": "et velferdsgode",
+          "ar": "ميزة رفاه",
+          "emoji": "🎁",
+          "pos": "subst. n",
+          "forms": "et velferdsgode – -t – -r",
+          "ex": "Gratis skole er et velferdsgode.",
+          "ex_ar": "المدرسة المجانية ميزة رفاه.",
+          "img": ""
+        }
+      ],
+      "expressions": [
+        {
+          "no": "på grunn av",
+          "ar": "بسبب"
+        },
+        {
+          "no": "lenge før",
+          "ar": "قبل زمن طويل"
+        },
+        {
+          "no": "å ha mye å si for",
+          "ar": "له تأثير كبير على"
+        }
+      ],
+      "exercises": [
+        {
+          "type": "match",
+          "q": "Koble ytelsen med situasjonen.",
+          "q_ar": "صِل المخصص بالحالة.",
+          "pairs": [
+            {
+              "no": "sykepenger",
+              "ar": "عندما تمرض"
+            },
+            {
+              "no": "dagpenger",
+              "ar": "عندما تفقد العمل"
+            },
+            {
+              "no": "barnetrygd",
+              "ar": "لديك أطفال"
+            },
+            {
+              "no": "alderspensjon",
+              "ar": "عندما تكبر في السن"
+            }
+          ],
+          "answer": "",
+          "explain_ar": "أنواع المخصصات.",
+          "tag": "vocabulary"
+        },
+        {
+          "type": "tf",
+          "q": "Mange trygdeordninger kom før oljen ble funnet.",
+          "q_ar": "كثير من الأنظمة جاء قبل اكتشاف النفط.",
+          "answer": "Riktig",
+          "explain_ar": "1930- og 1940-åra.",
+          "tag": "reading"
+        },
+        {
+          "type": "fill",
+          "q": "Ordningen ble ___ i 1940-åra. (innføre – perf. part.)",
+          "q_ar": "أُدخل النظام في الأربعينيات.",
+          "answer": "innført",
+          "explain_ar": "bli-passiv: ble + اسم المفعول (innført).",
+          "tag": "passive"
+        },
+        {
+          "type": "fill",
+          "q": "Oljen ble ___ i 1969. (finne)",
+          "q_ar": "اكتُشف النفط عام 1969.",
+          "answer": "funnet",
+          "explain_ar": "finne – fant – har funnet → ble funnet.",
+          "tag": "passive"
+        },
+        {
+          "type": "mcq",
+          "q": "Hvorfor er det viktig å komme raskt i arbeid?",
+          "q_ar": "لماذا من المهم العمل بسرعة؟",
+          "options": [
+            "Da får man høyere pensjon",
+            "Da slipper man skatt",
+            "Da får man barnetrygd",
+            "Da blir man aldri syk"
+          ],
+          "answer": "Da får man høyere pensjon",
+          "explain_ar": "المعاش يعتمد على سنوات العمل والدخل.",
+          "tag": "reading"
+        },
+        {
+          "type": "translate",
+          "q": "حصلت على مخصصات بطالة لأنني فقدت عملي.",
+          "q_ar": "ترجم.",
+          "answer": "Jeg fikk dagpenger fordi jeg mistet jobben",
+          "accept": [
+            "Jeg fikk dagpenger fordi jeg mistet jobben min"
+          ],
+          "explain_ar": "fordi + فاعل + فعل.",
+          "tag": "conjunctions"
+        }
+      ],
+      "speaking": [
+        {
+          "no": "Mange trygdeordninger ble innført lenge før oljen ble funnet.",
+          "ar": "أُدخلت أنظمة تأمين كثيرة قبل اكتشاف النفط بزمن طويل."
+        },
+        {
+          "no": "Hvis jeg mister jobben, kan jeg få dagpenger.",
+          "ar": "إذا فقدت عملي، يمكنني الحصول على مخصصات البطالة."
+        }
+      ]
+    },
+    {
+      "id": "11.4",
+      "title": "Utfordringer for velferdsstaten",
+      "title_ar": "تحديات دولة الرفاه",
+      "page": 152,
+      "pageEnd": 153,
+      "emoji": "⚖️",
+      "summary_ar": "عدد كبير خارج سوق العمل، والعمل الجزئي، وشيخوخة السكان، والعمل الأسود. لذلك ظهرت متطلبات جديدة: من يحصل على دعم يجب أن يبحث بنشاط عن عمل.",
+      "goals_ar": [
+        "السبب والنتيجة",
+        "مفردات العمل الأسود والاقتطاعات",
+        "مناقشة مشكلة اجتماعية"
+      ],
+      "text": [
+        {
+          "no": "Velferdsstaten er avhengig av at mange er i jobb og betaler skatt.",
+          "ar": "دولة الرفاه تعتمد على أن يعمل كثيرون ويدفعوا الضرائب."
+        },
+        {
+          "no": "Når mange står utenfor arbeidslivet eller jobber deltid, blir det mindre skatteinntekter.",
+          "ar": "عندما يكون كثيرون خارج سوق العمل أو يعملون بدوام جزئي، تقل عائدات الضرائب."
+        },
+        {
+          "no": "Stønader kan gjøre folk passive, og derfor har reglene blitt strengere de siste årene.",
+          "ar": "قد تجعل المساعدات الناسَ سلبيين، ولذلك أصبحت القواعد أكثر صرامة في السنوات الأخيرة."
+        },
+        {
+          "no": "Mottakerne må vise at de selv jobber for å komme i arbeid.",
+          "ar": "يجب على المستفيدين أن يُثبتوا أنهم يسعون بأنفسهم للحصول على عمل."
+        },
+        {
+          "no": "Å jobbe svart vil si å tjene penger uten å betale skatt av dem.",
+          "ar": "العمل «الأسود» يعني أن تكسب المال دون أن تدفع عليه ضريبة."
+        },
+        {
+          "no": "Den som jobber svart, mister feriepenger, sykepenger og pensjon.",
+          "ar": "من يعمل في السر يخسر بدل الإجازة ومخصصات المرض والمعاش."
+        },
+        {
+          "no": "Det er ulovlig både å jobbe svart og å betale noen for svart arbeid.",
+          "ar": "العمل الأسود ودفع أجر لشخص مقابل عمل أسود كلاهما غير قانوني."
+        }
+      ],
+      "vocab": [
+        {
+          "no": "en utfordring",
+          "ar": "تحدٍّ",
+          "emoji": "🧗",
+          "pos": "subst. m",
+          "forms": "en utfordring – -en – -er",
+          "ex": "Det er en stor utfordring.",
+          "ex_ar": "إنه تحدٍّ كبير.",
+          "img": ""
+        },
+        {
+          "no": "deltid",
+          "ar": "دوام جزئي",
+          "emoji": "🕐",
+          "pos": "subst. m",
+          "forms": "deltid – deltidsjobb",
+          "ex": "Hun jobber deltid.",
+          "ex_ar": "تعمل بدوام جزئي.",
+          "img": ""
+        },
+        {
+          "no": "en inntekt",
+          "ar": "دخل، عائد",
+          "emoji": "💵",
+          "pos": "subst. m",
+          "forms": "en inntekt – -en – -er",
+          "ex": "Staten mister inntekter.",
+          "ex_ar": "الدولة تخسر عائدات.",
+          "img": ""
+        },
+        {
+          "no": "et krav",
+          "ar": "مطلب، شرط",
+          "emoji": "📌",
+          "pos": "subst. n",
+          "forms": "et krav – kravet – krav",
+          "ex": "Det stilles krav til deg.",
+          "ex_ar": "تُفرض عليك متطلبات.",
+          "img": ""
+        },
+        {
+          "no": "å skaffe seg",
+          "ar": "يحصل على (لنفسه)",
+          "emoji": "🎯",
+          "pos": "verb refl.",
+          "forms": "skaffer – skaffet seg",
+          "ex": "Han skaffet seg jobb.",
+          "ex_ar": "حصل على عمل.",
+          "img": ""
+        },
+        {
+          "no": "svart arbeid",
+          "ar": "العمل الأسود (غير المصرّح به)",
+          "emoji": "🕶️",
+          "pos": "uttrykk",
+          "forms": "å jobbe svart",
+          "ex": "Svart arbeid er ulovlig.",
+          "ex_ar": "العمل الأسود غير قانوني.",
+          "img": ""
+        },
+        {
+          "no": "å tilrettelegge",
+          "ar": "يكيّف، يهيّئ",
+          "emoji": "🛠️",
+          "pos": "verb",
+          "forms": "tilrettelegger – tilrettela",
+          "ex": "Sjefen tilrettela arbeidet.",
+          "ex_ar": "هيأ المدير العمل.",
+          "img": ""
+        },
+        {
+          "no": "å bidra",
+          "ar": "يساهم",
+          "emoji": "➕",
+          "pos": "verb",
+          "forms": "bidrar – bidro – har bidratt",
+          "ex": "Alle kan bidra.",
+          "ex_ar": "الكل يستطيع المساهمة.",
+          "img": ""
+        }
+      ],
+      "expressions": [
+        {
+          "no": "å stå utenfor arbeidslivet",
+          "ar": "يكون خارج سوق العمل"
+        },
+        {
+          "no": "raskest mulig",
+          "ar": "بأسرع ما يمكن"
+        },
+        {
+          "no": "å bidra til fellesskapet",
+          "ar": "يساهم في المجتمع"
+        }
+      ],
+      "exercises": [
+        {
+          "type": "mcq",
+          "q": "Hva er svart arbeid?",
+          "q_ar": "ما العمل الأسود؟",
+          "options": [
+            "arbeid uten å betale skatt",
+            "arbeid om natta",
+            "arbeid i kullgruve",
+            "frivillig arbeid"
+          ],
+          "answer": "arbeid uten å betale skatt",
+          "explain_ar": "svart = بدون إعلان للضرائب.",
+          "tag": "vocabulary"
+        },
+        {
+          "type": "tf",
+          "q": "Det er lov å betale noen for svart arbeid.",
+          "q_ar": "يجوز الدفع لشخص مقابل عمل أسود.",
+          "answer": "Galt",
+          "explain_ar": "الاثنان غير قانونيين.",
+          "tag": "reading"
+        },
+        {
+          "type": "fill",
+          "q": "Det ___ krav til dem som får støtte. (stille – s-passiv)",
+          "q_ar": "تُفرض متطلبات على من يحصل على دعم.",
+          "answer": "stilles",
+          "explain_ar": "stille krav = يفرض شروطاً. بالمجهول: stilles.",
+          "tag": "passive"
+        },
+        {
+          "type": "mcq",
+          "q": "Hva skjer når få er i arbeid?",
+          "q_ar": "ماذا يحدث عندما يعمل قليلون؟",
+          "options": [
+            "Staten får mindre skatteinntekter",
+            "Staten blir rikere",
+            "Skatten blir lavere",
+            "Ingenting"
+          ],
+          "answer": "Staten får mindre skatteinntekter",
+          "explain_ar": "علاقة سبب ونتيجة.",
+          "tag": "reading"
+        },
+        {
+          "type": "order",
+          "q": "Lag en setning: (har / Derfor / nye krav / det / kommet)",
+          "q_ar": "لذلك ظهرت متطلبات جديدة.",
+          "options": [
+            "Derfor",
+            "har",
+            "det",
+            "kommet",
+            "nye krav"
+          ],
+          "answer": "Derfor har det kommet nye krav",
+          "explain_ar": "Derfor + فعل + det (جملة det).",
+          "tag": "det_sentence"
+        },
+        {
+          "type": "open",
+          "q": "Hvorfor er svart arbeid negativt? Skriv 2–3 setninger.",
+          "q_ar": "لماذا العمل الأسود سلبي؟",
+          "answer": "",
+          "reference": "Svart arbeid er negativt fordi staten mister skatteinntekter. Da blir det mindre penger til skole og sykehus. Den som jobber svart, får heller ikke sykepenger eller pensjon.",
+          "keywords": [
+            "skatt",
+            "fordi|derfor",
+            "pensjon|sykepenger|feriepenger|velferd"
+          ],
+          "explain_ar": "اذكر الضرر على الدولة وعلى العامل نفسه.",
+          "tag": "connectors"
+        }
+      ],
+      "speaking": [
+        {
+          "no": "Når du jobber, bidrar du til fellesskapet.",
+          "ar": "عندما تعمل، تساهم في المجتمع."
+        },
+        {
+          "no": "Det er ulovlig å jobbe svart.",
+          "ar": "العمل الأسود غير قانوني."
+        }
+      ]
+    },
+    {
+      "id": "11.5",
+      "title": "Meninger om velferdsstaten",
+      "title_ar": "آراء عن دولة الرفاه",
+      "page": 154,
+      "pageEnd": 156,
+      "emoji": "💬",
+      "summary_ar": "تومي يشتكي من تكاليف السيارة ورسوم الطرق السيئة، وكيرستي تحكي عن جار انتظر عملية طويلاً، وآراء عن «الاستفادة من NAV» والاحتيال. والقواعد: المبني للمجهول بالـ s وبالـ bli.",
+      "goals_ar": [
+        "التعبير عن الرأي والنقد",
+        "قاعدة المبني للمجهول كاملة",
+        "مفردات النقد الاجتماعي"
+      ],
+      "text": [
+        {
+          "no": "Tommy synes bilen koster en formue: avgifter, bensin og bompenger.",
+          "ar": "يرى تومي أن السيارة تكلف ثروة: رسوم وبنزين ورسوم طرق."
+        },
+        {
+          "no": "Likevel er mange veier i dårlig stand, og det irriterer ham.",
+          "ar": "ومع ذلك كثير من الطرق في حالة سيئة، وهذا يزعجه."
+        },
+        {
+          "no": "Kjersti forteller at naboen måtte vente lenge på en operasjon.",
+          "ar": "تحكي كيرستي أن جارها اضطر للانتظار طويلاً لإجراء عملية."
+        },
+        {
+          "no": "Men da han endelig ble operert, ble det gjort etter alle kunstens regler, og det kostet ham nesten ingenting.",
+          "ar": "لكن عندما أُجريت له العملية أخيراً، تمت على أكمل وجه ولم تكلفه شيئاً تقريباً."
+        },
+        {
+          "no": "Noen mener at for mange «naver» og utnytter systemet.",
+          "ar": "يرى البعض أن كثيرين «يعيشون على NAV» ويستغلون النظام."
+        },
+        {
+          "no": "Andre sier at det er viktig å slå hardt ned på svindel, men at de fleste trenger hjelpen de får.",
+          "ar": "ويقول آخرون إنه من المهم التصدي بحزم للاحتيال، لكن معظم الناس يحتاجون المساعدة التي يحصلون عليها."
+        },
+        {
+          "no": "Gulvene vaskes hver dag. Gulvene ble vasket i går. – Slik ser passiv ut.",
+          "ar": "تُغسل الأرضيات كل يوم. غُسلت الأرضيات أمس. – هكذا يبدو المبني للمجهول."
+        }
+      ],
+      "vocab": [
+        {
+          "no": "bompenger",
+          "ar": "رسوم الطرق",
+          "emoji": "🚧",
+          "pos": "subst. pl.",
+          "forms": "bompenger – bompengene",
+          "ex": "Vi betaler bompenger hver dag.",
+          "ex_ar": "ندفع رسوم الطرق يومياً.",
+          "img": "toll road"
+        },
+        {
+          "no": "en formue",
+          "ar": "ثروة",
+          "emoji": "💎",
+          "pos": "subst. m",
+          "forms": "en formue – -n",
+          "ex": "Det koster en formue.",
+          "ex_ar": "يكلف ثروة.",
+          "img": ""
+        },
+        {
+          "no": "en operasjon",
+          "ar": "عملية جراحية",
+          "emoji": "🏥",
+          "pos": "subst. m",
+          "forms": "en operasjon – -en – -er",
+          "ex": "Han ventet på operasjon.",
+          "ex_ar": "كان ينتظر عملية.",
+          "img": "surgery"
+        },
+        {
+          "no": "å nave",
+          "ar": "يعيش على مخصصات NAV (عامية)",
+          "emoji": "🛋️",
+          "pos": "verb (slang)",
+          "forms": "naver – navet",
+          "ex": "Han naver i stedet for å jobbe.",
+          "ex_ar": "يعيش على NAV بدل أن يعمل.",
+          "img": ""
+        },
+        {
+          "no": "å utnytte",
+          "ar": "يستغل",
+          "emoji": "🪝",
+          "pos": "verb",
+          "forms": "utnytter – utnyttet",
+          "ex": "De utnytter systemet.",
+          "ex_ar": "يستغلون النظام.",
+          "img": ""
+        },
+        {
+          "no": "en svindel",
+          "ar": "احتيال",
+          "emoji": "🦊",
+          "pos": "subst. m",
+          "forms": "svindel – svindelen",
+          "ex": "Trygdesvindel er straffbart.",
+          "ex_ar": "الاحتيال على التأمين يعاقب عليه القانون.",
+          "img": ""
+        },
+        {
+          "no": "vellykket",
+          "ar": "ناجح",
+          "emoji": "✅",
+          "pos": "adj.",
+          "forms": "vellykket – vellykkede",
+          "ex": "Operasjonen var vellykket.",
+          "ex_ar": "كانت العملية ناجحة.",
+          "img": ""
+        }
+      ],
+      "expressions": [
+        {
+          "no": "etter alle kunstens regler",
+          "ar": "على أكمل وجه، حسب الأصول"
+        },
+        {
+          "no": "å slå hardt ned på",
+          "ar": "يتصدى بحزم لـ"
+        },
+        {
+          "no": "Det viste seg at …",
+          "ar": "اتضح أن …"
+        }
+      ],
+      "exercises": [
+        {
+          "type": "fill",
+          "q": "Huset må ___. (male – s-passiv etter modalverb)",
+          "q_ar": "يجب أن يُطلى البيت.",
+          "answer": "males",
+          "explain_ar": "بعد الأفعال المساعدة: må + المصدر + s.",
+          "tag": "passive"
+        },
+        {
+          "type": "fill",
+          "q": "Gulvene ble ___ i går. (vaske)",
+          "q_ar": "غُسلت الأرضيات أمس.",
+          "answer": "vasket",
+          "explain_ar": "الماضي يحتاج bli-passiv: ble + vasket.",
+          "tag": "passive"
+        },
+        {
+          "type": "mcq",
+          "q": "Hvilken setning er passiv?",
+          "q_ar": "أي جملة مبنية للمجهول؟",
+          "options": [
+            "Brevet sendes i dag.",
+            "Jeg sender brevet i dag.",
+            "Hun sendte brevet.",
+            "Vi skal sende brevet."
+          ],
+          "answer": "Brevet sendes i dag.",
+          "explain_ar": "sendes = يُرسَل.",
+          "tag": "passive"
+        },
+        {
+          "type": "tf",
+          "q": "Naboen til Kjersti betalte mye for operasjonen.",
+          "q_ar": "دفع جار كيرستي كثيراً مقابل العملية.",
+          "answer": "Galt",
+          "explain_ar": "كلفته شيئاً قليلاً جداً.",
+          "tag": "reading"
+        },
+        {
+          "type": "translate",
+          "q": "أُجريت العملية أمس.",
+          "q_ar": "ترجم بالمجهول.",
+          "answer": "Operasjonen ble gjort i går",
+          "accept": [
+            "Operasjonen ble utført i går",
+            "Han ble operert i går"
+          ],
+          "explain_ar": "الماضي: ble + اسم المفعول.",
+          "tag": "passive"
+        },
+        {
+          "type": "open",
+          "q": "Skriv en positiv og en negativ mening om velferdsstaten.",
+          "q_ar": "اكتب رأياً إيجابياً وآخر سلبياً عن دولة الرفاه.",
+          "answer": "",
+          "reference": "Det positive er at alle får hjelp når de blir syke. Det negative er at noen utnytter systemet og at skatten er høy.",
+          "keywords": [
+            "positiv|bra|fordel",
+            "negativ|ulempe|dårlig",
+            "hjelp|skatt|syk|system"
+          ],
+          "explain_ar": "Det positive er at … / Det negative er at …",
+          "tag": "subordinate_clause"
+        }
+      ],
+      "speaking": [
+        {
+          "no": "Det koster en formue å ha bil i Norge.",
+          "ar": "امتلاك سيارة في النرويج يكلف ثروة."
+        },
+        {
+          "no": "Operasjonen ble gjort etter alle kunstens regler.",
+          "ar": "أُجريت العملية على أكمل وجه."
+        }
+      ]
+    }
+  ]
+}

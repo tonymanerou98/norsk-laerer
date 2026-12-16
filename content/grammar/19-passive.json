@@ -1,0 +1,35 @@
+{
+  "id": "passive", "order": 19, "tag": "passive", "level": "B1–B2", "chapter": 11, "bookPages": [147, 237],
+  "title": "Passiv – s-passiv og bli-passiv", "title_ar": "المبني للمجهول",
+  "intro_ar": "نستخدم المبني للمجهول عندما يكون الفعل أو النتيجة أهم من الفاعل، وهو شائع جداً في النصوص الرسمية والصحفية (وفي الامتحان B2!). شكلان: s-passiv (betales) و bli-passiv (blir betalt).",
+  "sections": [
+    {
+      "title": "s-passiv", "explain_ar": "مصدر + s: betale ← betales. يُستخدم كثيراً مع الأفعال المساعدة (må betales, kan søkes) وفي الحاضر للقواعد العامة والتكرار (Skatt betales hver måned).",
+      "alt_ar": "إذا رأيت فعلاً ينتهي بـ ‎-es‎ في نص رسمي، فهو غالباً مجهول: «Søknaden sendes til Nav» = يُرسَل الطلب إلى ناف.",
+      "examples": [
+        { "no": "Velferdsgodene *finansieres* gjennom skatt.", "ar": "تُموَّل خدمات الرفاه عن طريق الضرائب." },
+        { "no": "Søknaden *må sendes* innen 1. mars.", "ar": "يجب أن يُرسَل الطلب قبل 1 مارس." }
+      ]
+    },
+    {
+      "title": "bli-passiv", "explain_ar": "bli (blir/ble/har blitt) + اسم المفعول: blir betalt, ble bygd, har blitt endret. شائع في الماضي ولحدث معيّن.",
+      "alt_ar": "ble + اسم المفعول = «تمّ…» في الماضي: Huset ble bygd i 1950 = بُني البيت عام 1950.",
+      "diagram": { "type": "table", "headers": ["aktiv", "s-passiv", "bli-passiv"], "rows": [
+        ["Staten betaler pensjonen.", "Pensjonen *betales* av staten.", "Pensjonen *blir betalt* av staten."], ["De bygde skolen i 1960.", "—", "Skolen *ble bygd* i 1960."], ["Man må gjøre noe.", "Noe *må gjøres*.", "Noe *må bli gjort*."]
+      ], "caption_ar": "الفاعل الحقيقي (إن ذُكر) يأتي بعد av." },
+      "examples": [{ "no": "Folketrygden *ble innført* i 1967.", "ar": "تم إدخال نظام التأمين الوطني عام 1967." }]
+    }
+  ],
+  "common_errors": [
+    { "wrong": "Skatten blir betales.", "right": "Skatten blir betalt. / Skatten betales.", "why_ar": "لا تجمع الشكلين معاً." },
+    { "wrong": "Huset ble bygget av 1950.", "right": "Huset ble bygget i 1950.", "why_ar": "av للفاعل فقط، والسنة مع i." }
+  ],
+  "exercises": [
+    { "type": "mcq", "q": "Skolen ___ i 1985.", "q_ar": "بُنيت المدرسة", "options": ["ble bygd", "bygges", "ble bygge", "byggde"], "answer": "ble bygd", "accept": ["ble bygget"], "explain_ar": "حدث في الماضي ← ble + اسم مفعول.", "tag": "passive" },
+    { "type": "fill", "q": "Søknaden må ___ (sende) innen fredag.", "q_ar": "يجب أن يُرسَل", "answer": "sendes", "explain_ar": "مع må ← s-passiv: sendes.", "tag": "passive" },
+    { "type": "mcq", "q": "Pensjonen betales ___ staten.", "q_ar": "من قِبل", "options": ["av", "fra", "med", "til"], "answer": "av", "explain_ar": "الفاعل في المجهول بعد av.", "tag": "passive" },
+    { "type": "fill", "q": "Aktiv: «Nav utbetaler sykepenger.» Passiv: Sykepenger ___ av Nav.", "q_ar": "حوّل إلى المجهول (حاضر، s-passiv)", "answer": "utbetales", "accept": ["blir utbetalt"], "explain_ar": "utbetale ← utbetales.", "tag": "passive" },
+    { "type": "tf", "q": "«Det snakkes mange språk i Oslo» er en passiv setning.", "q_ar": "صح أم خطأ؟", "options": ["Riktig", "Galt"], "answer": "Riktig", "explain_ar": "snakkes = تُتحدَّث (مجهول).", "tag": "passive" },
+    { "type": "translate", "q": "Oversett til norsk", "q_ar": "تم تأسيس الشركة عام 2010.", "answer": "Firmaet ble startet i 2010", "accept": ["Bedriften ble grunnlagt i 2010", "Firmaet ble grunnlagt i 2010", "Selskapet ble grunnlagt i 2010", "Bedriften ble startet i 2010", "Selskapet ble startet i 2010", "Firmaet ble etablert i 2010", "Bedriften ble etablert i 2010"], "explain_ar": "ble + اسم المفعول + i + السنة.", "tag": "passive" }
+  ]
+}

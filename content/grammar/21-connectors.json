@@ -1,0 +1,37 @@
+{
+  "id": "connectors", "order": 21, "tag": "connectors", "level": "B1–B2", "chapter": 13, "bookPages": [175, 239],
+  "title": "Tekstbinding – å skrive en sammenhengende tekst", "title_ar": "ربط النص: أدوات الربط للكتابة",
+  "intro_ar": "في امتحان الكتابة B1/B2 يحصل الطالب على درجة عالية إذا كان نصه مترابطاً. نستخدم ثلاثة أنواع من الروابط: أدوات الربط (og, men, så)، أدوات التبعية (fordi, selv om, hvis)، والظروف الرابطة (derfor, likevel, dessuten, for eksempel). انتبه: الظروف الرابطة في بداية الجملة تسبّب القلب!",
+  "sections": [
+    {
+      "title": "Funksjon og eksempler", "explain_ar": "اختر الرابط حسب العلاقة بين الأفكار.",
+      "alt_ar": "اكتب قائمة صغيرة وضعها بجانبك عند الكتابة: For det første… For det andre… Dessuten… På den ene siden… På den andre siden… Derfor… Likevel… Til slutt… Alt i alt…",
+      "diagram": { "type": "table", "headers": ["funksjon", "konjunksjon / subjunksjon (uten inversjon)", "adverb (inversjon!)"], "rows": [
+        ["إضافة", "og, i tillegg til at", "dessuten, i tillegg, også, videre"], ["تناقض", "men, selv om, mens", "likevel, derimot, på den andre siden, imidlertid"], ["سبب", "fordi, for, siden, ettersom", "—"], ["نتيجة", "så, slik at", "derfor, dermed, følgelig, på den måten"], ["مثال", "som for eksempel", "for eksempel, blant annet"], ["ترتيب", "før, etter at, når", "først, deretter, så, til slutt, for det første"], ["خلاصة", "—", "alt i alt, kort sagt, til slutt, avslutningsvis"]
+      ], "caption_ar": "الظرف في العمود الأخير إذا جاء في بداية الجملة ← فعل ثم فاعل: Derfor mener jeg…" },
+      "examples": [
+        { "no": "Sosiale medier gir oss mye informasjon. *Likevel* er det viktig å være kildekritisk.", "ar": "تعطينا وسائل التواصل الكثير من المعلومات. ومع ذلك من المهم أن نكون ناقدين للمصادر." },
+        { "no": "*For det første* sparer man tid. *For det andre* er det billigere. *Derfor* mener jeg at …", "ar": "أولاً يوفّر المرء الوقت. ثانياً هو أرخص. لذلك أرى أن…" }
+      ]
+    },
+    {
+      "title": "Struktur i en argumenterende tekst", "explain_ar": "مقدمة (عرض الموضوع + رأيك) ← فقرة لكل حجة (حجة + مثال + توضيح) ← حجة مضادة (riktignok… men…) ← خاتمة (Alt i alt mener jeg at…).",
+      "alt_ar": "فكّر في النص كهامبرغر: خبز (مقدمة) – لحم (حجج) – خضار (حجة مضادة) – خبز (خاتمة).",
+      "examples": [{ "no": "*Riktignok* kan sosiale medier være nyttige, *men* barn under 13 år bør ikke bruke dem.", "ar": "صحيح أن وسائل التواصل قد تكون مفيدة، لكن الأطفال تحت 13 سنة لا ينبغي أن يستخدموها." }]
+    }
+  ],
+  "common_errors": [
+    { "wrong": "Derfor jeg mener at …", "right": "Derfor mener jeg at …", "why_ar": "derfor ظرف ← قلب." },
+    { "wrong": "Selv om det er dyrt, men jeg kjøper det.", "right": "Selv om det er dyrt, kjøper jeg det.", "why_ar": "لا تجمع selv om و men معاً." },
+    { "wrong": "Og så og så … (gjentakelse)", "right": "Først … Deretter … Til slutt …", "why_ar": "نوّع الروابط لتحصل على درجة أعلى." }
+  ],
+  "exercises": [
+    { "type": "mcq", "q": "Det er dyrt å bo i Oslo. ___ vil mange bo der.", "q_ar": "ومع ذلك", "options": ["Likevel", "Derfor", "Fordi", "Dessuten"], "answer": "Likevel", "explain_ar": "تناقض ← likevel.", "tag": "connectors" },
+    { "type": "mcq", "q": "Trening er bra for helsa. ___ er det sosialt.", "q_ar": "إضافة لذلك", "options": ["Dessuten", "Likevel", "Selv om", "Derimot"], "answer": "Dessuten", "explain_ar": "إضافة ← dessuten.", "tag": "connectors" },
+    { "type": "mcq", "q": "Bussen var forsinket. Derfor ___ for sent.", "q_ar": "اختر الترتيب", "options": ["kom jeg", "jeg kom", "jeg kommet", "kommer jeg ikke"], "answer": "kom jeg", "explain_ar": "derfor ← قلب.", "tag": "connectors" },
+    { "type": "mcq", "q": "___ mener jeg at fordelene er større enn ulempene.", "q_ar": "خلاصة القول", "options": ["Alt i alt", "For eksempel", "Først", "Selv om"], "answer": "Alt i alt", "explain_ar": "خاتمة ← alt i alt.", "tag": "connectors" },
+    { "type": "fill", "q": "Mange bruker sosiale medier, for ___ Facebook og Instagram.", "q_ar": "على سبيل المثال", "answer": "eksempel", "explain_ar": "for eksempel.", "tag": "connectors" },
+    { "type": "tf", "q": "«Selv om jeg var syk, men jeg gikk på jobb» er riktig.", "q_ar": "صح أم خطأ؟", "options": ["Riktig", "Galt"], "answer": "Galt", "explain_ar": "الصحيح: Selv om jeg var syk, gikk jeg på jobb.", "tag": "connectors" },
+    { "type": "open", "q": "Skriv tre setninger om fordeler og ulemper ved å jobbe hjemmefra. Bruk «på den ene siden», «på den andre siden» og «alt i alt».", "q_ar": "اكتب ثلاث جمل عن مزايا وعيوب العمل من البيت باستخدام الروابط المذكورة.", "answer": "", "reference": "På den ene siden sparer man tid fordi man ikke må reise til jobben. På den andre siden kan man føle seg ensom. Alt i alt mener jeg at det er fint å jobbe hjemme én eller to dager i uka.", "keywords": ["på den ene siden", "på den andre siden", "alt i alt"], "explain_ar": "تأكد من القلب بعد الروابط: På den ene siden sparer man…", "tag": "connectors" }
+  ]
+}

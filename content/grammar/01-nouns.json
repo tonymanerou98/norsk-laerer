@@ -1,0 +1,66 @@
+{
+  "id": "nouns", "order": 1, "tag": "nouns", "level": "A2–B1", "chapter": 1, "bookPages": [24, 228],
+  "title": "Substantiv – bøyning", "title_ar": "الأسماء: الجنس والتصريف",
+  "intro_ar": "كل اسم نرويجي له جنس (مذكر en، مؤنث ei، محايد et) وأربعة أشكال: نكرة مفرد، معرفة مفرد، نكرة جمع، معرفة جمع. أداة التعريف في النرويجية تُلصق في آخر الكلمة (مثل «ال» لكن في النهاية!).",
+  "sections": [
+    {
+      "title": "Fire former", "explain_ar": "في العربية نقول «بيت» ثم «البيت». في النرويجية نقول «et hus» (بيت) ثم «huset» (البيت): الأداة -et جاءت في آخر الكلمة. الجمع النكرة يأخذ عادة ‎-er‎ والجمع المعرفة ‎-ene‎.",
+      "alt_ar": "تذكّر القاعدة كمعادلة: نكرة = أداة قبل الاسم (en/ei/et). معرفة = نفس الأداة تقريباً بعد الاسم (-en / -a / -et). الجمع: -er ثم -ene. مثال: en bil ← bilen ← biler ← bilene.",
+      "diagram": { "type": "table", "headers": ["", "ubestemt entall", "bestemt entall", "ubestemt flertall", "bestemt flertall"], "rows": [
+        ["hankjønn (en)", "en venn", "vennen", "venner", "vennene"],
+        ["hunkjønn (ei)", "ei jente", "jenta / jenten", "jenter", "jentene"],
+        ["intetkjønn (et)", "et land", "landet", "land", "landene"],
+        ["intetkjønn (et, flere stavelser)", "et hjerte", "hjertet", "hjerter", "hjertene"]
+      ], "caption_ar": "الأعمدة الأربعة لكل اسم. لاحظ: الأسماء المحايدة القصيرة (et land) لا تأخذ نهاية في الجمع النكرة." },
+      "examples": [
+        { "no": "Jeg har *en venn* i Bergen. *Vennen* min heter Ali.", "ar": "لدي صديق في بيرغن. صديقي اسمه علي." },
+        { "no": "Norge har innvandrere fra mange *land*.", "ar": "في النرويج مهاجرون من بلدان كثيرة." },
+        { "no": "*Jentene* spiller håndball.", "ar": "الفتيات يلعبن كرة اليد." }
+      ]
+    },
+    {
+      "title": "Substantiv på -er (personer)", "explain_ar": "الأسماء المذكرة المنتهية بـ ‎-er‎ والتي تدل غالباً على أشخاص أو مهن (lærer, innvandrer, arbeider) تأخذ في الجمع ‎-e‎ فقط، وفي الجمع المعرفة ‎-ne‎، وتفقد حرف e عند الإضافة.",
+      "alt_ar": "لا تقل «lærerer». الكلمة تنتهي أصلاً بـ er، فنضيف e فقط: lærere، ثم ne: lærerne.",
+      "diagram": { "type": "table", "headers": ["ubestemt entall", "bestemt entall", "ubestemt flertall", "bestemt flertall"], "rows": [
+        ["en lærer", "læreren", "lærere", "lærerne"],
+        ["en innvandrer", "innvandreren", "innvandrere", "innvandrerne"],
+        ["en asylsøker", "asylsøkeren", "asylsøkere", "asylsøkerne"],
+        ["en arbeidsgiver", "arbeidsgiveren", "arbeidsgivere", "arbeidsgiverne"]
+      ] },
+      "examples": [{ "no": "Mange *innvandrere* lærer norsk på kveldskurs.", "ar": "كثير من المهاجرين يتعلمون النرويجية في دورات مسائية." }]
+    },
+    {
+      "title": "Uregelmessige substantiv", "explain_ar": "بعض الأسماء الشائعة جداً لها جمع غير قياسي، ويجب حفظها: en mann – menn، ei bok – bøker، et barn – barn، en bror – brødre، ei datter – døtre، en far – fedre، ei mor – mødre، en fot – føtter، ei hånd – hender، et øye – øyne.",
+      "alt_ar": "هذه الكلمات مثل الجمع المكسّر في العربية (رجل ← رجال): لا قاعدة، احفظها في بطاقات.",
+      "diagram": { "type": "table", "headers": ["entall", "bestemt", "flertall", "bestemt flertall"], "rows": [
+        ["en mann", "mannen", "menn", "mennene"], ["ei bok", "boka", "bøker", "bøkene"], ["et barn", "barnet", "barn", "barna"],
+        ["en bror", "broren", "brødre", "brødrene"], ["ei hånd", "hånda", "hender", "hendene"], ["et øye", "øyet", "øyne", "øynene"]
+      ] },
+      "examples": [{ "no": "*Barna* går i barnehagen, og *mennene* er på jobb.", "ar": "الأطفال في الروضة، والرجال في العمل." }]
+    },
+    {
+      "title": "Substantiv laget av verb", "explain_ar": "يمكن صنع اسم من الفعل بإضافة ‎-ing‎ (اسم مذكر) أو ‎-else‎: å forandre ← en forandring (تغيير)، å integrere ← en integrering، å oppdra ← en oppdragelse (تربية). هذا مفيد جداً في الكتابة بمستوى B1–B2.",
+      "alt_ar": "‎-ing‎ في النرويجية تشبه صيغة المصدر في العربية: غيّر ← تغيير، دمج ← اندماج.",
+      "examples": [
+        { "no": "Innvandring har ført til store *forandringer* i Norge.", "ar": "أدت الهجرة إلى تغييرات كبيرة في النرويج." },
+        { "no": "*Utdanning* er viktig for *integrering*.", "ar": "التعليم مهم للاندماج." }
+      ]
+    }
+  ],
+  "common_errors": [
+    { "wrong": "to lærerer", "right": "to lærere", "why_ar": "الأسماء المنتهية بـ -er تأخذ -e فقط في الجمع." },
+    { "wrong": "mange barner", "right": "mange barn", "why_ar": "barn اسم محايد قصير: الجمع بدون نهاية." },
+    { "wrong": "en hus", "right": "et hus", "why_ar": "hus اسم محايد (et). احفظ الجنس مع كل كلمة جديدة." }
+  ],
+  "exercises": [
+    { "type": "mcq", "q": "Jeg har to ___ i klassen min.", "q_ar": "اختر الجمع الصحيح لـ en lærer", "options": ["lærere", "lærerer", "lærerne", "læreren"], "answer": "lærere", "explain_ar": "en lærer → lærere (جمع نكرة). بعد الأعداد نستخدم النكرة.", "tag": "nouns" },
+    { "type": "fill", "q": "et land – landet – land – ___", "q_ar": "اكتب الجمع المعرفة", "answer": "landene", "explain_ar": "الجمع المعرفة = -ene: landene.", "tag": "nouns" },
+    { "type": "fill", "q": "ei jente – ___ – jenter – jentene", "q_ar": "اكتب المفرد المعرفة", "answer": "jenta", "accept": ["jenten"], "explain_ar": "الأسماء المؤنثة تأخذ -a في المعرفة (jenta)، ويمكن أيضاً -en (jenten).", "tag": "nouns" },
+    { "type": "mcq", "q": "Hvor er ___? De skulle komme klokka fem.", "q_ar": "اختر: الرجال (معرفة جمع)", "options": ["mennene", "mannene", "menner", "mannen"], "answer": "mennene", "explain_ar": "mann جمعه غير قياسي: menn → mennene.", "tag": "nouns" },
+    { "type": "mcq", "q": "Norge er et land med mange ___.", "q_ar": "اختر الجمع الصحيح لـ en innvandrer", "options": ["innvandrere", "innvandrerer", "innvandrerne", "innvandreren"], "answer": "innvandrere", "explain_ar": "اسم ينتهي بـ -er: نضيف -e فقط.", "tag": "nouns" },
+    { "type": "fill", "q": "å forandre → en ___", "q_ar": "اصنع اسماً من الفعل", "answer": "forandring", "explain_ar": "فعل + ing = اسم: forandring (تغيير).", "tag": "nouns" },
+    { "type": "mcq", "q": "Hun leste tre ___ i sommer.", "q_ar": "ei bok في الجمع", "options": ["bøker", "boker", "bøkene", "boka"], "answer": "bøker", "explain_ar": "ei bok → bøker (جمع غير قياسي مع تغيير o إلى ø).", "tag": "nouns" },
+    { "type": "match", "q": "Koble ordet med riktig artikkel", "q_ar": "صِل كل كلمة بأداة الجنس الصحيحة", "pairs": [{ "no": "hus", "ar": "et" }, { "no": "bil", "ar": "en" }, { "no": "jente", "ar": "ei" }, { "no": "barn", "ar": "et" }], "answer": "", "explain_ar": "et hus, en bil, ei jente, et barn.", "tag": "gender" },
+    { "type": "translate", "q": "Oversett til norsk", "q_ar": "الأطفال يحبون المدرسة.", "answer": "Barna liker skolen", "accept": ["Barna er glad i skolen", "Barna elsker skolen"], "explain_ar": "barn → barna (معرفة جمع غير قياسي)، skole → skolen.", "tag": "nouns" }
+  ]
+}

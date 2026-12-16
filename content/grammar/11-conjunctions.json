@@ -1,0 +1,33 @@
+{
+  "id": "conjunctions", "order": 11, "tag": "conjunctions", "level": "A2–B1", "chapter": 4, "bookPages": [61, 239],
+  "title": "Konjunksjoner – og, men, eller, for, så", "title_ar": "أدوات الربط: og / men / eller / for / så",
+  "intro_ar": "الأدوات الخمس og, men, eller, for, så تربط بين جملتين رئيسيتين. بعدها يبقى ترتيب الجملة عادياً (الفاعل ثم الفعل) — لا يحدث قلب!",
+  "sections": [
+    {
+      "title": "Betydning", "explain_ar": "og = و (إضافة). men = لكن (تناقض). eller = أو (اختيار). for = لأنّ (سبب، بمعنى fordi لكن تربط جملتين رئيسيتين). så = لذلك/فـ (نتيجة).",
+      "alt_ar": "for و så عكس بعضهما: «Vi har barna annenhver uke, for vi er skilt» (السبب بعد for) — «Vi er skilt, så vi har barna annenhver uke» (النتيجة بعد så).",
+      "diagram": { "type": "table", "headers": ["konjunksjon", "betydning", "eksempel"], "rows": [
+        ["og", "و", "Jeg er gift, *og* jeg har to barn."], ["men", "لكن", "Bestemor er 86 år, *men* hun er veldig sprek."], ["eller", "أو", "Vil du være hjemme, *eller* skal vi reise?"], ["for", "لأنّ", "Vi har barna annenhver uke, *for* vi er skilt."], ["så", "لذلك", "Vi er skilt, *så* vi har barna annenhver uke."]
+      ] },
+      "examples": [{ "no": "Mamma sa nei, *men* til slutt kjøpte hun sjokolade.", "ar": "قالت أمي لا، لكنها في النهاية اشترت الشوكولاتة." }]
+    },
+    {
+      "title": "Ordstilling etter konjunksjon", "explain_ar": "الأداة نفسها لا تُحسب في ترتيب V2. بعدها: الفاعل + الفعل كالمعتاد. قارن: «..., så vi har barna» (så أداة ربط) مقابل «Derfor har vi barna» (derfor ظرف ← قلب).",
+      "alt_ar": "og/men/eller/for/så = «الغراء» بين جملتين، ليست جزءاً من أيّ منهما.",
+      "examples": [{ "no": "Jeg var sliten, *så jeg* la meg tidlig.", "ar": "كنت متعباً، فنمت مبكراً." }]
+    }
+  ],
+  "common_errors": [
+    { "wrong": "Jeg er syk, så er jeg hjemme.", "right": "Jeg er syk, så jeg er hjemme.", "why_ar": "بعد så (أداة ربط) لا يوجد قلب." },
+    { "wrong": "Jeg liker Norge, for det er trygt? (som spørsmål)", "right": "Jeg liker Norge fordi det er trygt.", "why_ar": "fordi أكثر شيوعاً في الكلام لبداية سبب؛ for تأتي بعد فاصلة بين جملتين." }
+  ],
+  "exercises": [
+    { "type": "mcq", "q": "Huset er stort, ___ det er gammelt.", "q_ar": "تناقض", "options": ["men", "og", "så", "for"], "answer": "men", "explain_ar": "تناقض ← men.", "tag": "conjunctions" },
+    { "type": "mcq", "q": "Det regnet, ___ vi ble hjemme.", "q_ar": "نتيجة", "options": ["så", "for", "eller", "men"], "answer": "så", "explain_ar": "نتيجة ← så.", "tag": "conjunctions" },
+    { "type": "mcq", "q": "Vi ble hjemme, ___ det regnet.", "q_ar": "سبب", "options": ["for", "så", "eller", "og"], "answer": "for", "explain_ar": "سبب ← for.", "tag": "conjunctions" },
+    { "type": "mcq", "q": "Jeg er sliten, så ___ tidlig i kveld.", "q_ar": "الترتيب بعد så", "options": ["jeg legger meg", "legger jeg meg", "legger meg jeg", "jeg meg legger"], "answer": "jeg legger meg", "explain_ar": "بعد أداة الربط ← فاعل ثم فعل.", "tag": "conjunctions" },
+    { "type": "fill", "q": "Vil du ha kaffe ___ te?", "q_ar": "أو", "answer": "eller", "explain_ar": "اختيار ← eller.", "tag": "conjunctions" },
+    { "type": "tf", "q": "«Jeg har fast jobb, så kan jeg få lån» er riktig.", "q_ar": "صح أم خطأ؟", "options": ["Riktig", "Galt"], "answer": "Galt", "explain_ar": "بعد så: «så jeg kan få lån». (أو: Derfor kan jeg få lån)", "tag": "conjunctions" },
+    { "type": "translate", "q": "Oversett til norsk", "q_ar": "أنا متزوج ولدي ثلاثة أطفال.", "answer": "Jeg er gift og har tre barn", "accept": ["Jeg er gift, og jeg har tre barn", "Jeg er gift og jeg har tre barn"], "explain_ar": "og تربط جملتين.", "tag": "conjunctions" }
+  ]
+}

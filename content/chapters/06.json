@@ -1,0 +1,1154 @@
+{
+  "no": 6,
+  "title": "Kunnskap, skole og utdanning",
+  "title_ar": "المعرفة والمدرسة والتعليم",
+  "pages": [
+    79,
+    91
+  ],
+  "emoji": "🎓",
+  "theme_ar": "المدرسة قديماً وحديثاً، مبدأ المدرسة للجميع، الرحلات المدرسية، الواجبات والدرجات، والتعلم مدى الحياة ومعادلة الشهادات (NOKUT).",
+  "grammar": [
+    "comparison"
+  ],
+  "lessons": [
+    {
+      "id": "6.1",
+      "title": "Skole før og nå",
+      "title_ar": "المدرسة قديماً والآن",
+      "page": 80,
+      "pageEnd": 81,
+      "emoji": "🏫",
+      "summary_ar": "أندرياس يزور جدة أمه (oldemor) التي تحكي عن المدرسة في شبابها: الحفظ عن ظهر قلب، العقاب، «زاوية العار»، سبع سنوات دراسة فقط، والفصل بين البنين والبنات.",
+      "goals_ar": [
+        "المقارنة بين الماضي والحاضر",
+        "درجات الصفة: strengere, flinkest",
+        "الماضي البسيط"
+      ],
+      "text": [
+        {
+          "no": "Andreas besøker oldemoren sin og forteller at mattelæreren er veldig streng.",
+          "ar": "أندرياس يزور جدة أمه ويخبرها أن معلم الرياضيات صارم جداً."
+        },
+        {
+          "no": "Oldemor sier at lærerne var mye strengere før. Elevene måtte stå ved pulten når de svarte.",
+          "ar": "تقول الجدة إن المعلمين كانوا أكثر صرامة بكثير من قبل. كان على التلاميذ الوقوف عند المكتب عندما يجيبون."
+        },
+        {
+          "no": "Det var viktigere å pugge enn å forstå, og noen elever måtte stå i skammekroken.",
+          "ar": "كان الحفظ أهم من الفهم، وكان على بعض التلاميذ الوقوف في «زاوية العار»."
+        },
+        {
+          "no": "Da foreldrene hennes var elever, hendte det at læreren slo barna.",
+          "ar": "عندما كان والداها تلاميذ، كان يحدث أن يضرب المعلم الأطفال."
+        },
+        {
+          "no": "Oldemor gikk bare sju år på skole. Mange begynte å jobbe på gården etterpå.",
+          "ar": "الجدة درست سبع سنوات فقط. كثيرون بدأوا العمل في المزرعة بعدها."
+        },
+        {
+          "no": "Gutter og jenter gikk i forskjellige klasser. Guttene hadde sløyd, og jentene hadde håndarbeid.",
+          "ar": "كان البنين والبنات في صفوف مختلفة. البنون يدرسون النجارة والبنات الأشغال اليدوية."
+        },
+        {
+          "no": "Andreas smiler: I klassen hans er det jentene som får de beste karakterene i matte!",
+          "ar": "يبتسم أندرياس: في صفه البنات هن من يحصلن على أفضل العلامات في الرياضيات!"
+        }
+      ],
+      "vocab": [
+        {
+          "no": "streng",
+          "ar": "صارم",
+          "emoji": "😠",
+          "pos": "adj.",
+          "forms": "streng – strengt – strenge (strengere – strengest)",
+          "ex": "Læreren var veldig streng.",
+          "ex_ar": "كان المعلم صارماً جداً.",
+          "img": ""
+        },
+        {
+          "no": "å pugge",
+          "ar": "يحفظ عن ظهر قلب",
+          "emoji": "🧠",
+          "pos": "verb",
+          "forms": "pugger – pugget – har pugget",
+          "ex": "Jeg pugget gloser hele kvelden.",
+          "ex_ar": "حفظت المفردات طوال المساء.",
+          "img": ""
+        },
+        {
+          "no": "ei straff",
+          "ar": "عقاب",
+          "emoji": "⚠️",
+          "pos": "subst. f/m",
+          "forms": "ei straff – straffa/straffen – straffer",
+          "ex": "Fysisk straff er forbudt.",
+          "ex_ar": "العقاب البدني ممنوع.",
+          "img": ""
+        },
+        {
+          "no": "en pult",
+          "ar": "طاولة مدرسية",
+          "emoji": "🪑",
+          "pos": "subst. m",
+          "forms": "en pult – pulten – pulter",
+          "ex": "Elevene satt ved pultene sine.",
+          "ex_ar": "جلس التلاميذ إلى طاولاتهم.",
+          "img": "school desk"
+        },
+        {
+          "no": "et arr",
+          "ar": "ندبة",
+          "emoji": "🩹",
+          "pos": "subst. n",
+          "forms": "et arr – arret – arr",
+          "ex": "Han har et arr på armen.",
+          "ex_ar": "لديه ندبة على ذراعه.",
+          "img": ""
+        },
+        {
+          "no": "en gård",
+          "ar": "مزرعة",
+          "emoji": "🚜",
+          "pos": "subst. m",
+          "forms": "en gård – gården – gårder",
+          "ex": "Hun vokste opp på en gård.",
+          "ex_ar": "نشأت في مزرعة.",
+          "img": "Norwegian farm"
+        },
+        {
+          "no": "et fag",
+          "ar": "مادة دراسية",
+          "emoji": "📚",
+          "pos": "subst. n",
+          "forms": "et fag – faget – fag",
+          "ex": "Matte er favorittfaget mitt.",
+          "ex_ar": "الرياضيات مادتي المفضلة.",
+          "img": ""
+        },
+        {
+          "no": "flink",
+          "ar": "شاطر، ماهر",
+          "emoji": "🌟",
+          "pos": "adj.",
+          "forms": "flink – flinkt – flinke (flinkere – flinkest)",
+          "ex": "Hun er flinkest i klassen.",
+          "ex_ar": "هي الأشطر في الصف.",
+          "img": ""
+        },
+        {
+          "no": "annerledes",
+          "ar": "مختلف",
+          "emoji": "🔀",
+          "pos": "adj.",
+          "forms": "uendret",
+          "ex": "Det var annerledes før.",
+          "ex_ar": "كان الأمر مختلفاً من قبل.",
+          "img": ""
+        }
+      ],
+      "expressions": [
+        {
+          "no": "å kunne noe utenat",
+          "ar": "يحفظ شيئاً عن ظهر قلب"
+        },
+        {
+          "no": "å hoppe over",
+          "ar": "يتخطّى، يقفز فوق"
+        },
+        {
+          "no": "Helt i orden.",
+          "ar": "لا مشكلة إطلاقاً."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "mcq",
+          "q": "Hvor mange år gikk oldemor på skolen?",
+          "q_ar": "كم سنة درست الجدة؟",
+          "options": [
+            "Sju",
+            "Ti",
+            "Tretten",
+            "Fem"
+          ],
+          "answer": "Sju",
+          "explain_ar": "«Jeg gikk bare sju år på skole».",
+          "tag": "reading"
+        },
+        {
+          "type": "tf",
+          "q": "Gutter og jenter hadde alltid de samme fagene før.",
+          "q_ar": "صح أم خطأ؟",
+          "options": [
+            "Riktig",
+            "Galt"
+          ],
+          "answer": "Galt",
+          "explain_ar": "sløyd للبنين و håndarbeid للبنات.",
+          "tag": "reading"
+        },
+        {
+          "type": "fill",
+          "q": "Lærerne var ___ (streng) før enn nå.",
+          "q_ar": "أكثر صرامة",
+          "answer": "strengere",
+          "explain_ar": "streng ← strengere.",
+          "tag": "comparison"
+        },
+        {
+          "type": "mcq",
+          "q": "I min klasse er det jentene som er ___ i matte.",
+          "q_ar": "الأشطر",
+          "options": [
+            "flinkest",
+            "flinkere",
+            "mest flink",
+            "flinkeste"
+          ],
+          "answer": "flinkest",
+          "explain_ar": "superlativ بعد er بدون تعريف ← flinkest.",
+          "tag": "comparison"
+        },
+        {
+          "type": "mcq",
+          "q": "Det var ___ å pugge enn å forstå.",
+          "q_ar": "أهم",
+          "options": [
+            "viktigere",
+            "mer viktig",
+            "viktigst",
+            "viktig"
+          ],
+          "answer": "viktigere",
+          "explain_ar": "viktig ← viktigere.",
+          "tag": "comparison"
+        },
+        {
+          "type": "open",
+          "q": "Sammenlign skolen i hjemlandet ditt med skolen i Norge. Bruk komparativ.",
+          "q_ar": "قارن المدرسة في بلدك بالمدرسة في النرويج مستخدماً صيغة المقارنة.",
+          "answer": "",
+          "reference": "I hjemlandet mitt er lærerne strengere enn i Norge. Klassene er større, og elevene har flere lekser. I Norge er det viktigere å samarbeide.",
+          "keywords": [
+            "enn",
+            "strengere|større|flere|mer|viktigere|mindre|bedre"
+          ],
+          "explain_ar": "استخدم -ere + enn.",
+          "tag": "comparison"
+        }
+      ],
+      "speaking": [
+        {
+          "no": "Hvordan var skolen din da du var barn?",
+          "ar": "كيف كانت مدرستك عندما كنت طفلاً؟"
+        },
+        {
+          "no": "Hva synes du om fysisk straff?",
+          "ar": "ما رأيك في العقاب البدني؟"
+        }
+      ]
+    },
+    {
+      "id": "6.2",
+      "title": "Skole for alle",
+      "title_ar": "مدرسة للجميع",
+      "page": 82,
+      "pageEnd": 83,
+      "emoji": "🧑‍🏫",
+      "summary_ar": "مبدأ «المدرسة الموحّدة» (enhetsskolen): لكل الأطفال نفس الحقوق والفرص بغض النظر عن المكان والاقتصاد والخلفية. التعليم المكيّف لكل تلميذ، والمدرسة العامة مجانية، و96% يدرسون في مدارس عامة.",
+      "goals_ar": [
+        "مفردات النظام المدرسي النرويجي",
+        "درجات الصفة",
+        "فهم نص معلوماتي"
+      ],
+      "text": [
+        {
+          "no": "Enhetsskolen, også kalt fellesskolen, er et sentralt begrep i norsk skolepolitikk.",
+          "ar": "«المدرسة الموحّدة» أو «المدرسة المشتركة» مفهوم أساسي في السياسة التعليمية النرويجية."
+        },
+        {
+          "no": "Tanken er at alle barn skal få de samme sjansene, uansett bosted, familiens økonomi eller bakgrunn.",
+          "ar": "الفكرة أن يحصل كل الأطفال على الفرص نفسها، بغضّ النظر عن مكان السكن أو وضع العائلة المادي أو الخلفية."
+        },
+        {
+          "no": "Elevene skal også lære om menneskerettigheter, likestilling, ytringsfrihet og solidaritet.",
+          "ar": "يتعلم التلاميذ أيضاً عن حقوق الإنسان والمساواة وحرية التعبير والتضامن."
+        },
+        {
+          "no": "Alle elever har rett til tilpasset opplæring. Undervisningen skal passe for hver enkelt elev.",
+          "ar": "لكل تلميذ الحق في تعليم مكيّف. يجب أن يناسب التدريس كل تلميذ على حدة."
+        },
+        {
+          "no": "Grunnskolen er obligatorisk og gratis, og 96 prosent av elevene går på offentlig skole.",
+          "ar": "التعليم الأساسي إلزامي ومجاني، و96% من التلاميذ يدرسون في مدارس عامة."
+        },
+        {
+          "no": "Den som har gått ut av grunnskolen, har krav på en plass på videregående.",
+          "ar": "من أنهى المدرسة الأساسية له الحق في مقعد في المدرسة الثانوية."
+        }
+      ],
+      "vocab": [
+        {
+          "no": "en grunnskole",
+          "ar": "التعليم الأساسي (1–10)",
+          "emoji": "🎒",
+          "pos": "subst. m",
+          "forms": "en grunnskole – grunnskolen",
+          "ex": "Grunnskolen varer i ti år.",
+          "ex_ar": "يستمر التعليم الأساسي عشر سنوات.",
+          "img": ""
+        },
+        {
+          "no": "obligatorisk",
+          "ar": "إلزامي",
+          "emoji": "❗",
+          "pos": "adj.",
+          "forms": "obligatorisk – obligatoriske",
+          "ex": "Skolen er obligatorisk.",
+          "ex_ar": "المدرسة إلزامية.",
+          "img": ""
+        },
+        {
+          "no": "offentlig",
+          "ar": "عام، حكومي",
+          "emoji": "🏛️",
+          "pos": "adj.",
+          "forms": "offentlig – offentlige",
+          "ex": "De fleste går på offentlig skole.",
+          "ex_ar": "معظمهم يدرسون في مدارس عامة.",
+          "img": ""
+        },
+        {
+          "no": "en opplæring",
+          "ar": "تعليم، تدريب",
+          "emoji": "📖",
+          "pos": "subst. m",
+          "forms": "en opplæring – opplæringen",
+          "ex": "Han får tilpasset opplæring.",
+          "ex_ar": "يحصل على تعليم مكيّف.",
+          "img": ""
+        },
+        {
+          "no": "å tilpasse",
+          "ar": "يكيّف، يلائم",
+          "emoji": "🎛️",
+          "pos": "verb",
+          "forms": "tilpasser – tilpasset",
+          "ex": "Læreren tilpasser oppgavene.",
+          "ex_ar": "المعلم يكيّف المهام.",
+          "img": ""
+        },
+        {
+          "no": "en solidaritet",
+          "ar": "تضامن",
+          "emoji": "🤲",
+          "pos": "subst. m",
+          "forms": "en solidaritet – solidariteten",
+          "ex": "Solidaritet er en viktig verdi.",
+          "ex_ar": "التضامن قيمة مهمة.",
+          "img": ""
+        },
+        {
+          "no": "å fullføre",
+          "ar": "يُكمل، يُنهي",
+          "emoji": "🏁",
+          "pos": "verb",
+          "forms": "fullfører – fullførte – har fullført",
+          "ex": "Hun fullførte videregående.",
+          "ex_ar": "أنهت الثانوية.",
+          "img": ""
+        },
+        {
+          "no": "en videregående skole",
+          "ar": "مدرسة ثانوية",
+          "emoji": "🏫",
+          "pos": "subst. m",
+          "forms": "",
+          "ex": "Han går på videregående.",
+          "ex_ar": "يدرس في الثانوية.",
+          "img": "high school"
+        }
+      ],
+      "expressions": [
+        {
+          "no": "å ha rett til",
+          "ar": "له الحق في"
+        },
+        {
+          "no": "uansett hvor man bor",
+          "ar": "بغض النظر عن مكان السكن"
+        },
+        {
+          "no": "hver enkelt",
+          "ar": "كل فرد على حدة"
+        }
+      ],
+      "exercises": [
+        {
+          "type": "mcq",
+          "q": "Hva betyr «enhetsskolen»?",
+          "q_ar": "ماذا تعني «المدرسة الموحدة»؟",
+          "options": [
+            "Alle barn skal ha samme rettigheter og muligheter",
+            "Alle skoler er private",
+            "Bare flinke elever får gå på skole",
+            "Gutter og jenter går på forskjellige skoler"
+          ],
+          "answer": "Alle barn skal ha samme rettigheter og muligheter",
+          "explain_ar": "نفس الحقوق والفرص للجميع.",
+          "tag": "reading"
+        },
+        {
+          "type": "mcq",
+          "q": "Hvor mange prosent går på offentlig skole?",
+          "q_ar": "كم بالمئة يدرسون في مدارس عامة؟",
+          "options": [
+            "96",
+            "50",
+            "75",
+            "100"
+          ],
+          "answer": "96",
+          "explain_ar": "96%.",
+          "tag": "reading"
+        },
+        {
+          "type": "tf",
+          "q": "Grunnskolen i Norge koster penger.",
+          "q_ar": "صح أم خطأ؟",
+          "options": [
+            "Riktig",
+            "Galt"
+          ],
+          "answer": "Galt",
+          "explain_ar": "المدرسة مجانية بالقانون.",
+          "tag": "reading"
+        },
+        {
+          "type": "mcq",
+          "q": "Det er ___ å ta utdanning i Norge enn i mange andre land.",
+          "q_ar": "أرخص",
+          "options": [
+            "billigere",
+            "billigst",
+            "mer billig",
+            "billig"
+          ],
+          "answer": "billigere",
+          "explain_ar": "comparativ + enn.",
+          "tag": "comparison"
+        },
+        {
+          "type": "fill",
+          "q": "Alle har rett ___ plass på videregående skole.",
+          "q_ar": "حرف الجر",
+          "answer": "til",
+          "explain_ar": "rett til.",
+          "tag": "preposition"
+        },
+        {
+          "type": "open",
+          "q": "Hvorfor er det viktig at skolen er gratis for alle?",
+          "q_ar": "لماذا من المهم أن تكون المدرسة مجانية للجميع؟",
+          "answer": "",
+          "reference": "Det er viktig fordi alle barn skal ha de samme mulighetene, uansett hvor mye penger foreldrene har.",
+          "keywords": [
+            "fordi",
+            "samme|like",
+            "muligheter|rettigheter",
+            "penger|økonomi"
+          ],
+          "explain_ar": "علّل بـ fordi.",
+          "tag": "reading"
+        }
+      ],
+      "speaking": [
+        {
+          "no": "Er skolen gratis i hjemlandet ditt?",
+          "ar": "هل المدرسة مجانية في بلدك؟"
+        },
+        {
+          "no": "Hva er forskjellen på offentlig og privat skole?",
+          "ar": "ما الفرق بين المدرسة العامة والخاصة؟"
+        }
+      ]
+    },
+    {
+      "id": "6.3",
+      "title": "Skoletur",
+      "title_ar": "رحلة مدرسية",
+      "page": 84,
+      "pageEnd": 85,
+      "emoji": "🚆",
+      "summary_ar": "رسالة من المدرسة إلى أولياء الأمور عن رحلة الصف العاشر إلى أوسلو (البرلمان، جائزة نوبل للسلام، المتاحف). إيمان متحمسة لكنها قلقة لأن والد صديقتها سوزان لا يسمح لها بالذهاب. ووالد إيمان يوافق!",
+      "goals_ar": [
+        "فهم رسالة رسمية من المدرسة",
+        "مفردات: foresatte, bindende påmelding, å dekke utgifter",
+        "مناقشة مشكلة ثقافية"
+      ],
+      "text": [
+        {
+          "no": "Klasse 9e skal reise til Oslo i begynnelsen av 10. klasse for å lære om Stortinget og Nobels fredspris.",
+          "ar": "الصف 9e سيسافر إلى أوسلو في بداية الصف العاشر للتعرف على البرلمان وجائزة نوبل للسلام."
+        },
+        {
+          "no": "Turen er en del av skolearbeidet, og klassen skal betale for den ved å ha dugnader.",
+          "ar": "الرحلة جزء من العمل المدرسي، وسيدفع الصف تكاليفها عن طريق أعمال تطوعية جماعية."
+        },
+        {
+          "no": "De skal bo på et hotell nær Slottet og besøke Holmenkollen, Vikingskipmuseet og Operaen.",
+          "ar": "سيسكنون في فندق قرب القصر ويزورون هولمنكولن ومتحف سفن الفايكنغ والأوبرا."
+        },
+        {
+          "no": "Det er bindende påmelding, og foreldrene må skrive under.",
+          "ar": "التسجيل ملزم، ويجب على الأهل التوقيع."
+        },
+        {
+          "no": "Iman ser fram til turen, men Suzan fra klassen får ikke reise, for faren hennes vil ikke at hun skal dra uten foreldrene.",
+          "ar": "إيمان متشوقة للرحلة، لكن سوزان من صفها لا يُسمح لها بالسفر، لأن أباها لا يريدها أن تذهب بدون والديها."
+        },
+        {
+          "no": "Iman er redd for at pappa skal si det samme, men han sier: «Husk å ta mange bilder!»",
+          "ar": "تخاف إيمان أن يقول والدها الشيء نفسه، لكنه يقول: «تذكّري أن تلتقطي صوراً كثيرة!»"
+        }
+      ],
+      "vocab": [
+        {
+          "no": "foresatte",
+          "ar": "أولياء الأمور",
+          "emoji": "👨‍👩‍👦",
+          "pos": "subst. pl.",
+          "forms": "en foresatt – foresatte",
+          "ex": "Brevet er til elever og foresatte.",
+          "ex_ar": "الرسالة للتلاميذ وأولياء الأمور.",
+          "img": ""
+        },
+        {
+          "no": "ei påmelding",
+          "ar": "تسجيل (اشتراك)",
+          "emoji": "🖊️",
+          "pos": "subst. f",
+          "forms": "ei påmelding – påmeldinga – påmeldinger",
+          "ex": "Fristen for påmelding er fredag.",
+          "ex_ar": "آخر موعد للتسجيل يوم الجمعة.",
+          "img": ""
+        },
+        {
+          "no": "en undervisning",
+          "ar": "تدريس",
+          "emoji": "👩‍🏫",
+          "pos": "subst. m",
+          "forms": "en undervisning – undervisningen",
+          "ex": "Undervisningen begynner kl. 8.",
+          "ex_ar": "يبدأ التدريس الساعة 8.",
+          "img": ""
+        },
+        {
+          "no": "Stortinget",
+          "ar": "البرلمان النرويجي",
+          "emoji": "🏛️",
+          "pos": "egennavn",
+          "forms": "",
+          "ex": "Stortinget ligger i Oslo sentrum.",
+          "ex_ar": "البرلمان في وسط أوسلو.",
+          "img": "Storting building"
+        },
+        {
+          "no": "en fredspris",
+          "ar": "جائزة السلام",
+          "emoji": "🕊️",
+          "pos": "subst. m",
+          "forms": "",
+          "ex": "Nobels fredspris deles ut i Oslo.",
+          "ex_ar": "جائزة نوبل للسلام تُمنح في أوسلو.",
+          "img": "Nobel Peace Prize"
+        },
+        {
+          "no": "bekymret",
+          "ar": "قلق",
+          "emoji": "😟",
+          "pos": "adj.",
+          "forms": "bekymret – bekymrede",
+          "ex": "Hun er bekymret for venninna si.",
+          "ex_ar": "هي قلقة على صديقتها.",
+          "img": ""
+        },
+        {
+          "no": "stakkars",
+          "ar": "مسكين",
+          "emoji": "🥺",
+          "pos": "adj.",
+          "forms": "uendret",
+          "ex": "Stakkars Suzan!",
+          "ex_ar": "مسكينة سوزان!",
+          "img": ""
+        },
+        {
+          "no": "et museum",
+          "ar": "متحف",
+          "emoji": "🏺",
+          "pos": "subst. n",
+          "forms": "et museum – museet – museer",
+          "ex": "Vi besøkte Vikingskipmuseet.",
+          "ex_ar": "زرنا متحف سفن الفايكنغ.",
+          "img": "Viking Ship Museum Oslo"
+        }
+      ],
+      "expressions": [
+        {
+          "no": "å dekke utgiftene",
+          "ar": "يغطي التكاليف"
+        },
+        {
+          "no": "å ha anledning til",
+          "ar": "تكون لديه الفرصة/الإمكانية لـ"
+        },
+        {
+          "no": "å få lov til",
+          "ar": "يُسمح له بـ"
+        },
+        {
+          "no": "å gå glipp av",
+          "ar": "يفوته شيء"
+        }
+      ],
+      "exercises": [
+        {
+          "type": "mcq",
+          "q": "Hvordan skal klassen betale for turen?",
+          "q_ar": "كيف سيدفع الصف تكاليف الرحلة؟",
+          "options": [
+            "Med dugnader",
+            "Foreldrene betaler",
+            "Skolen betaler alt",
+            "Kommunen betaler"
+          ],
+          "answer": "Med dugnader",
+          "explain_ar": "«dugnader kommer til å dekke utgiftene».",
+          "tag": "reading"
+        },
+        {
+          "type": "mcq",
+          "q": "Hvorfor får ikke Suzan bli med?",
+          "q_ar": "لماذا لا يُسمح لسوزان؟",
+          "options": [
+            "Faren vil ikke la henne reise uten foreldre",
+            "Hun er syk",
+            "Turen er for dyr",
+            "Hun har ikke lyst"
+          ],
+          "answer": "Faren vil ikke la henne reise uten foreldre",
+          "explain_ar": "الأب لا يريد أن تسافر بدون الأهل.",
+          "tag": "reading"
+        },
+        {
+          "type": "tf",
+          "q": "Imans far sier nei til turen.",
+          "q_ar": "صح أم خطأ؟",
+          "options": [
+            "Riktig",
+            "Galt"
+          ],
+          "answer": "Galt",
+          "explain_ar": "قال: تذكّري التقاط الصور.",
+          "tag": "reading"
+        },
+        {
+          "type": "fill",
+          "q": "Suzan får ikke ___ til å bli med.",
+          "q_ar": "يُسمح",
+          "answer": "lov",
+          "explain_ar": "å få lov til.",
+          "tag": "expressions"
+        },
+        {
+          "type": "mcq",
+          "q": "Faren til Suzan vil ikke la ___ reise.",
+          "q_ar": "ضمير المفعول",
+          "options": [
+            "henne",
+            "hun",
+            "hennes",
+            "seg"
+          ],
+          "answer": "henne",
+          "explain_ar": "مفعول به ← henne.",
+          "tag": "pronoun"
+        },
+        {
+          "type": "open",
+          "q": "Hva kan læreren gjøre for at Suzan skal få bli med? Gi to forslag.",
+          "q_ar": "ماذا يمكن للمعلم أن يفعل كي تذهب سوزان؟ اقترح اقتراحين.",
+          "answer": "",
+          "reference": "Læreren kan snakke med faren og forklare at turen er en del av undervisningen. Faren kan også få bli med på turen som voksen.",
+          "keywords": [
+            "snakke|møte|forklare",
+            "faren|foreldrene",
+            "bli med|trygg|voksne"
+          ],
+          "explain_ar": "استخدم: Læreren kan… / Kanskje…",
+          "tag": "reading"
+        }
+      ],
+      "speaking": [
+        {
+          "no": "Var du på skoletur da du var ung? Fortell.",
+          "ar": "هل ذهبت في رحلة مدرسية في صغرك؟ احكِ."
+        },
+        {
+          "no": "Skal barn få reise på klassetur uten foreldre?",
+          "ar": "هل يجب السماح للأطفال بالسفر في رحلة مدرسية بدون الأهل؟"
+        }
+      ]
+    },
+    {
+      "id": "6.4",
+      "title": "Hvordan bør skolen være?",
+      "title_ar": "كيف يجب أن تكون المدرسة؟",
+      "page": 86,
+      "pageEnd": 87,
+      "emoji": "📝",
+      "summary_ar": "حوار بين ستيان وبيرنيله: ستيان يشكو من كثرة الاختبارات والواجبات ويرى الحفظ بلا فائدة، وبيرنيله تفضّل الاختبارات على العمل الجماعي لأن بعض الطلاب لا يعملون. معلومة: الدرجات من 1 إلى 6 في الإعدادي والثانوي.",
+      "goals_ar": [
+        "التعبير عن التفضيل: heller … enn",
+        "لغة الشباب العامية",
+        "نظام الدرجات"
+      ],
+      "text": [
+        {
+          "no": "Stian klager: Det er altfor mange prøver denne uka, og de har altfor mye lekser.",
+          "ar": "ستيان يشتكي: هناك اختبارات كثيرة جداً هذا الأسبوع، والواجبات كثيرة جداً."
+        },
+        {
+          "no": "Pernille foretrekker prøver framfor gruppearbeid, for til en prøve kan man i det minste lese seg opp.",
+          "ar": "بيرنيله تفضّل الاختبارات على العمل الجماعي، لأنك على الأقل تستطيع أن تذاكر للاختبار."
+        },
+        {
+          "no": "Stian mener at det ikke er noen vits i å pugge, fordi man glemmer alt rett etter prøven.",
+          "ar": "يرى ستيان أنه لا فائدة من الحفظ، لأن المرء ينسى كل شيء بعد الاختبار مباشرة."
+        },
+        {
+          "no": "Hun havner stadig i grupper der noen ikke orker å bidra.",
+          "ar": "ينتهي بها الأمر دائماً في مجموعات فيها أشخاص لا يكلّفون أنفسهم المساهمة."
+        },
+        {
+          "no": "Norske elever får karakterer fra og med 8. trinn. Skalaen går fra 1 til 6, der 6 er høyest.",
+          "ar": "يحصل التلاميذ في النرويج على علامات بدءاً من الصف الثامن. السلّم من 1 إلى 6، و6 هي الأعلى."
+        },
+        {
+          "no": "Elever i grunnskolen kan få hjelp med leksene uten å betale.",
+          "ar": "يمكن لتلاميذ المدرسة الأساسية الحصول على مساعدة في الواجبات مجاناً."
+        }
+      ],
+      "vocab": [
+        {
+          "no": "ei prøve",
+          "ar": "اختبار",
+          "emoji": "📄",
+          "pos": "subst. f",
+          "forms": "ei prøve – prøva – prøver",
+          "ex": "Vi har prøve i engelsk i morgen.",
+          "ex_ar": "لدينا اختبار في الإنجليزية غداً.",
+          "img": ""
+        },
+        {
+          "no": "et gruppearbeid",
+          "ar": "عمل جماعي",
+          "emoji": "👥",
+          "pos": "subst. n",
+          "forms": "et gruppearbeid – -arbeidet",
+          "ex": "Jeg liker gruppearbeid.",
+          "ex_ar": "أحب العمل الجماعي.",
+          "img": "group work students"
+        },
+        {
+          "no": "en karakter",
+          "ar": "درجة (علامة)؛ أيضاً: شخصية",
+          "emoji": "6️⃣",
+          "pos": "subst. m",
+          "forms": "en karakter – karakteren – karakterer",
+          "ex": "Hun fikk 6 på prøven.",
+          "ex_ar": "حصلت على 6 في الاختبار.",
+          "img": ""
+        },
+        {
+          "no": "å gidde",
+          "ar": "يكلّف نفسه، يتكاسل عن (مع النفي)",
+          "emoji": "🥱",
+          "pos": "verb",
+          "forms": "gidder – gadd – har giddet",
+          "ex": "Jeg gidder ikke å gå ut.",
+          "ex_ar": "لا أرغب (لا أكلّف نفسي) في الخروج.",
+          "img": ""
+        },
+        {
+          "no": "dødskjedelig",
+          "ar": "مملّ جداً",
+          "emoji": "😴",
+          "pos": "adj.",
+          "forms": "uformelt",
+          "ex": "Timen var dødskjedelig.",
+          "ex_ar": "كانت الحصة مملة جداً.",
+          "img": ""
+        },
+        {
+          "no": "ei lekse",
+          "ar": "واجب منزلي",
+          "emoji": "📓",
+          "pos": "subst. f",
+          "forms": "ei lekse – lekse – lekser",
+          "ex": "Har du gjort leksene?",
+          "ex_ar": "هل أنجزت واجباتك؟",
+          "img": "homework"
+        },
+        {
+          "no": "en tilbakemelding",
+          "ar": "تغذية راجعة، ملاحظات",
+          "emoji": "💬",
+          "pos": "subst. m",
+          "forms": "en tilbakemelding – -en – -er",
+          "ex": "Læreren gir god tilbakemelding.",
+          "ex_ar": "المعلم يعطي ملاحظات جيدة.",
+          "img": ""
+        }
+      ],
+      "expressions": [
+        {
+          "no": "Hva er vitsen?",
+          "ar": "ما الفائدة؟"
+        },
+        {
+          "no": "sykt mange (ungdomsspråk)",
+          "ar": "كثير جداً (لغة شبابية)"
+        },
+        {
+          "no": "å gjøre sitt beste",
+          "ar": "يبذل قصارى جهده"
+        },
+        {
+          "no": "i hvert fall",
+          "ar": "على الأقل / على أي حال"
+        }
+      ],
+      "exercises": [
+        {
+          "type": "mcq",
+          "q": "Hvorfor liker ikke Pernille gruppearbeid?",
+          "q_ar": "لماذا لا تحب بيرنيله العمل الجماعي؟",
+          "options": [
+            "Noen i gruppa gidder ikke å jobbe",
+            "Det er for vanskelig",
+            "Hun liker å være alene",
+            "Læreren er streng"
+          ],
+          "answer": "Noen i gruppa gidder ikke å jobbe",
+          "explain_ar": "«noen som ikke gidder».",
+          "tag": "reading"
+        },
+        {
+          "type": "mcq",
+          "q": "Hvilken karakter er best i Norge?",
+          "q_ar": "ما أفضل درجة في النرويج؟",
+          "options": [
+            "6",
+            "1",
+            "A",
+            "10"
+          ],
+          "answer": "6",
+          "explain_ar": "من 1 إلى 6، و6 الأفضل.",
+          "tag": "reading"
+        },
+        {
+          "type": "mcq",
+          "q": "Jeg vil ___ ha prøver enn gruppearbeid.",
+          "q_ar": "أفضّل",
+          "options": [
+            "heller",
+            "helst",
+            "gjerne",
+            "mer"
+          ],
+          "answer": "heller",
+          "explain_ar": "heller … enn.",
+          "tag": "comparison"
+        },
+        {
+          "type": "mcq",
+          "q": "Av alle fagene liker jeg ___ matte.",
+          "q_ar": "أكثر شيء",
+          "options": [
+            "best",
+            "bedre",
+            "godest",
+            "mest godt"
+          ],
+          "answer": "best",
+          "explain_ar": "liker best = أحب أكثر شيء.",
+          "tag": "comparison"
+        },
+        {
+          "type": "tf",
+          "q": "Elever i barneskolen får karakterer.",
+          "q_ar": "صح أم خطأ؟",
+          "options": [
+            "Riktig",
+            "Galt"
+          ],
+          "answer": "Galt",
+          "explain_ar": "الدرجات تبدأ في الإعدادي (8.–10.).",
+          "tag": "reading"
+        },
+        {
+          "type": "open",
+          "q": "Hva liker du best: prøver eller gruppearbeid? Begrunn.",
+          "q_ar": "ماذا تفضل: الاختبارات أم العمل الجماعي؟ علّل.",
+          "answer": "",
+          "reference": "Jeg liker gruppearbeid best, fordi vi lærer av hverandre. Men det er viktig at alle i gruppa jobber.",
+          "keywords": [
+            "liker best|heller|helst",
+            "fordi",
+            "prøve|gruppearbeid"
+          ],
+          "explain_ar": "استخدم heller/helst + fordi.",
+          "tag": "comparison"
+        }
+      ],
+      "speaking": [
+        {
+          "no": "Hvordan bør en god lærer være?",
+          "ar": "كيف يجب أن يكون المعلم الجيد؟"
+        },
+        {
+          "no": "Bør elever få lekser? Hvorfor / hvorfor ikke?",
+          "ar": "هل يجب أن يحصل التلاميذ على واجبات؟"
+        }
+      ]
+    },
+    {
+      "id": "6.5",
+      "title": "Livslang læring",
+      "title_ar": "التعلّم مدى الحياة",
+      "page": 88,
+      "pageEnd": 89,
+      "emoji": "📈",
+      "summary_ar": "أربع قصص: آينا (16) البنت الوحيدة في تخصص الكهرباء، سيندره (27) أراد أن يكون مهندساً معمارياً وأصبح نجاراً، إنغريد (32) حلاقة اضطرت لتغيير مهنتها بسبب الحساسية، ومارك (40) محاسب تم الاعتراف بجزء من شهادته فقط عبر NOKUT.",
+      "goals_ar": [
+        "الحديث عن التعليم والمسار المهني",
+        "مفردات: fagbrev, omskolere, godkjenne",
+        "معرفة دور NOKUT"
+      ],
+      "text": [
+        {
+          "no": "Aina har alltid vært nysgjerrig. Nå går hun på elektrofag, og hun er den eneste jenta i klassen.",
+          "ar": "آينا كانت دائماً فضولية. الآن تدرس تخصص الكهرباء، وهي البنت الوحيدة في الصف."
+        },
+        {
+          "no": "Sindre drømte om å bli arkitekt, men han mistet motivasjonen. Nå har han fagbrev som snekker og trives i jobben.",
+          "ar": "حلم سيندره بأن يصبح مهندساً معمارياً، لكنه فقد الحافز. الآن لديه شهادة مهنية كنجار ومرتاح في عمله."
+        },
+        {
+          "no": "Ingrid jobbet som frisør i over ti år, men hun fikk allergi mot kjemikaliene og måtte omskolere seg.",
+          "ar": "عملت إنغريد حلاقة أكثر من عشر سنوات، لكنها أصيبت بحساسية من المواد الكيميائية فاضطرت لتغيير مهنتها."
+        },
+        {
+          "no": "Mark er utdannet bedriftsøkonom, men bare deler av utdanningen hans ble godkjent i Norge.",
+          "ar": "مارك درس إدارة الأعمال، لكن جزءاً فقط من شهادته تمت معادلته في النرويج."
+        },
+        {
+          "no": "Han har nettopp bestått B2, og til høsten blir han student igjen.",
+          "ar": "نجح للتو في B2، وفي الخريف سيصبح طالباً من جديد."
+        },
+        {
+          "no": "NOKUT har ansvar for å vurdere og godkjenne utdanning fra andre land.",
+          "ar": "NOKUT مسؤولة عن تقييم ومعادلة الشهادات من بلدان أخرى."
+        }
+      ],
+      "vocab": [
+        {
+          "no": "nysgjerrig",
+          "ar": "فضولي، محب للاستطلاع",
+          "emoji": "🧐",
+          "pos": "adj.",
+          "forms": "nysgjerrig – nysgjerrige",
+          "ex": "Barn er nysgjerrige.",
+          "ex_ar": "الأطفال فضوليون.",
+          "img": ""
+        },
+        {
+          "no": "en snekker",
+          "ar": "نجّار",
+          "emoji": "🪚",
+          "pos": "subst. m",
+          "forms": "en snekker – snekkeren – snekkere",
+          "ex": "Snekkeren bygde et nytt hus.",
+          "ex_ar": "بنى النجار بيتاً جديداً.",
+          "img": "carpenter"
+        },
+        {
+          "no": "en arkitekt",
+          "ar": "مهندس معماري",
+          "emoji": "📐",
+          "pos": "subst. m",
+          "forms": "en arkitekt – -en – -er",
+          "ex": "Hun vil bli arkitekt.",
+          "ex_ar": "تريد أن تصبح مهندسة معمارية.",
+          "img": "architect"
+        },
+        {
+          "no": "å omskolere seg",
+          "ar": "يغيّر مهنته (بإعادة تأهيل)",
+          "emoji": "🔄",
+          "pos": "verb (refl.)",
+          "forms": "omskolerer – omskolerte",
+          "ex": "Han måtte omskolere seg etter ulykken.",
+          "ex_ar": "اضطر لتغيير مهنته بعد الحادث.",
+          "img": ""
+        },
+        {
+          "no": "en allergi",
+          "ar": "حساسية",
+          "emoji": "🤧",
+          "pos": "subst. m",
+          "forms": "en allergi – allergien – allergier",
+          "ex": "Jeg har allergi mot nøtter.",
+          "ex_ar": "لدي حساسية من المكسرات.",
+          "img": ""
+        },
+        {
+          "no": "å godkjenne",
+          "ar": "يعتمد، يعادل، يوافق على",
+          "emoji": "✅",
+          "pos": "verb",
+          "forms": "godkjenner – godkjente – har godkjent",
+          "ex": "Utdanningen ble godkjent.",
+          "ex_ar": "تمت معادلة الشهادة.",
+          "img": ""
+        },
+        {
+          "no": "en regnskapsfører",
+          "ar": "محاسب",
+          "emoji": "🧮",
+          "pos": "subst. m",
+          "forms": "en regnskapsfører – -en – -e",
+          "ex": "Han jobbet som regnskapsfører.",
+          "ex_ar": "عمل محاسباً.",
+          "img": "accountant"
+        },
+        {
+          "no": "flytende",
+          "ar": "بطلاقة",
+          "emoji": "🗣️",
+          "pos": "adj./adv.",
+          "forms": "uendret",
+          "ex": "Hun snakker flytende engelsk.",
+          "ex_ar": "تتحدث الإنجليزية بطلاقة.",
+          "img": ""
+        }
+      ],
+      "expressions": [
+        {
+          "no": "å gå sine egne veier",
+          "ar": "يسلك طريقه الخاص"
+        },
+        {
+          "no": "å få studiekompetanse",
+          "ar": "يحصل على أهلية الدراسة الجامعية"
+        },
+        {
+          "no": "til høsten",
+          "ar": "في الخريف القادم"
+        }
+      ],
+      "exercises": [
+        {
+          "type": "mcq",
+          "q": "Hvorfor måtte Ingrid slutte som frisør?",
+          "q_ar": "لماذا تركت إنغريد عمل الحلاقة؟",
+          "options": [
+            "Hun fikk allergi mot kjemikalier",
+            "Hun ble arbeidsledig",
+            "Hun flyttet",
+            "Hun ville bli arkitekt"
+          ],
+          "answer": "Hun fikk allergi mot kjemikalier",
+          "explain_ar": "حساسية من المواد الكيميائية.",
+          "tag": "reading"
+        },
+        {
+          "type": "mcq",
+          "q": "Hva gjør NOKUT?",
+          "q_ar": "ماذا تفعل NOKUT؟",
+          "options": [
+            "Godkjenner utenlandsk utdanning",
+            "Gir studielån",
+            "Driver videregående skoler",
+            "Arrangerer norskprøven"
+          ],
+          "answer": "Godkjenner utenlandsk utdanning",
+          "explain_ar": "تقيّم وتعادل الشهادات الأجنبية.",
+          "tag": "reading"
+        },
+        {
+          "type": "tf",
+          "q": "Sindre ble arkitekt.",
+          "q_ar": "صح أم خطأ؟",
+          "options": [
+            "Riktig",
+            "Galt"
+          ],
+          "answer": "Galt",
+          "explain_ar": "أصبح نجاراً.",
+          "tag": "reading"
+        },
+        {
+          "type": "mcq",
+          "q": "Aina er ___ jenta i klassen.",
+          "q_ar": "الوحيدة",
+          "options": [
+            "den eneste",
+            "eneste",
+            "en eneste",
+            "det eneste"
+          ],
+          "answer": "den eneste",
+          "explain_ar": "den eneste jenta (تعريف مزدوج).",
+          "tag": "adjective"
+        },
+        {
+          "type": "fill",
+          "q": "Bare deler av utdanningen hans ble ___ (godkjenne).",
+          "q_ar": "اسم المفعول",
+          "answer": "godkjent",
+          "explain_ar": "bli + godkjent (مبني للمجهول).",
+          "tag": "passive"
+        },
+        {
+          "type": "open",
+          "q": "Fortell om utdanningen din og hva du vil gjøre i framtida.",
+          "q_ar": "احكِ عن تعليمك وماذا تريد أن تفعل في المستقبل.",
+          "answer": "",
+          "reference": "Jeg har utdanning som lærer fra hjemlandet mitt. Jeg skal søke om å få den godkjent av NOKUT. I framtida vil jeg jobbe på en skole i Norge.",
+          "keywords": [
+            "utdanning",
+            "godkjent|NOKUT|studere|kurs",
+            "framtida|vil|skal"
+          ],
+          "explain_ar": "الماضي للتعليم + skal/vil للمستقبل.",
+          "tag": "future"
+        }
+      ],
+      "speaking": [
+        {
+          "no": "Kan du bruke utdanningen din i Norge?",
+          "ar": "هل يمكنك استخدام تعليمك في النرويج؟"
+        },
+        {
+          "no": "Hva betyr livslang læring for deg?",
+          "ar": "ماذا يعني لك التعلم مدى الحياة؟"
+        }
+      ]
+    }
+  ]
+}

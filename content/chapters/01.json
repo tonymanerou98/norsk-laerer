@@ -1,0 +1,216 @@
+{
+  "no": 1, "title": "Det flerkulturelle Norge", "title_ar": "النرويج متعددة الثقافات", "pages": [9, 24], "emoji": "🌍",
+  "theme_ar": "الهجرة إلى النرويج ومنها، قصص مهاجرين، المجتمع متعدد الثقافات، الشعب السامي، وخطاب الملك عن النرويج.",
+  "grammar": ["nouns", "definite"],
+  "lessons": [
+    {
+      "id": "1.1", "title": "Innvandring og utvandring", "title_ar": "الهجرة إلى النرويج والهجرة منها", "page": 10, "pageEnd": 11, "emoji": "🚢",
+      "summary_ar": "تاريخ مختصر: في القرن التاسع عشر هاجر كثير من النرويجيين إلى أمريكا بسبب الفقر. منذ نهاية الستينيات أصبحت النرويج بلداً يستقبل المهاجرين: عمال، ثم لاجئون، ثم عمال من أوروبا الشرقية.",
+      "goals_ar": ["التمييز بين innvandring و utvandring", "الحديث عن أسباب الهجرة", "استخدام الأسماء في صيغة النكرة والمعرفة"],
+      "text": [
+        { "no": "I mange hundre år har mennesker flyttet fra ett land til et annet.", "ar": "منذ مئات السنين ينتقل الناس من بلد إلى آخر." },
+        { "no": "På 1800-tallet var Norge et fattig land, og mange nordmenn utvandret til Amerika.", "ar": "في القرن التاسع عشر كانت النرويج بلداً فقيراً، وهاجر كثير من النرويجيين إلى أمريكا." },
+        { "no": "Fra 1825 til 1930 reiste rundt 800 000 nordmenn over Atlanterhavet for å få et bedre liv.", "ar": "من 1825 إلى 1930 سافر نحو 800 ألف نرويجي عبر المحيط الأطلسي ليعيشوا حياة أفضل." },
+        { "no": "I dag er situasjonen motsatt: Norge er et rikt land, og mange mennesker innvandrer hit.", "ar": "اليوم الوضع معكوس: النرويج بلد غني، وكثير من الناس يهاجرون إليه." },
+        { "no": "På slutten av 1960-tallet kom de første arbeidsinnvandrerne, blant annet fra Pakistan, Tyrkia og Marokko.", "ar": "في أواخر الستينيات جاء أول العمال المهاجرين، من بينهم من باكستان وتركيا والمغرب." },
+        { "no": "Senere kom det flyktninger fra land med krig og konflikter.", "ar": "لاحقاً جاء لاجئون من بلدان فيها حروب ونزاعات." },
+        { "no": "Etter 2004 kom mange arbeidsinnvandrere fra Øst-Europa, særlig fra Polen og Litauen.", "ar": "بعد 2004 جاء كثير من العمال المهاجرين من أوروبا الشرقية، خاصة من بولندا وليتوانيا." },
+        { "no": "Folk flytter av mange grunner: arbeid, utdanning, kjærlighet eller flukt.", "ar": "ينتقل الناس لأسباب كثيرة: العمل، الدراسة، الحب أو الهروب (اللجوء)." }
+      ],
+      "vocab": [
+        { "no": "en innvandrer", "ar": "مهاجر (قادم إلى البلد)", "emoji": "🧳", "pos": "subst. m", "forms": "en innvandrer – innvandreren – innvandrere – innvandrerne", "ex": "Det bor mange innvandrere i Oslo.", "ex_ar": "يعيش كثير من المهاجرين في أوسلو.", "img": "immigration" },
+        { "no": "å utvandre", "ar": "يهاجر (يغادر بلده)", "emoji": "✈️", "pos": "verb", "forms": "utvandrer – utvandret – har utvandret", "ex": "Bestefaren min utvandret til USA.", "ex_ar": "هاجر جدي إلى الولايات المتحدة.", "img": "Norwegian emigration to America" },
+        { "no": "en flyktning", "ar": "لاجئ", "emoji": "🏕️", "pos": "subst. m", "forms": "en flyktning – flyktningen – flyktninger – flyktningene", "ex": "Hun kom til Norge som flyktning.", "ex_ar": "جاءت إلى النرويج كلاجئة.", "img": "refugee" },
+        { "no": "fattig", "ar": "فقير", "emoji": "🪙", "pos": "adj.", "forms": "fattig – fattig – fattige", "ex": "Norge var et fattig land før.", "ex_ar": "كانت النرويج بلداً فقيراً من قبل.", "img": "" },
+        { "no": "en krig", "ar": "حرب", "emoji": "⚔️", "pos": "subst. m", "forms": "en krig – krigen – kriger – krigene", "ex": "Mange flyktet fra krigen.", "ex_ar": "فرّ كثيرون من الحرب.", "img": "" },
+        { "no": "en grunn", "ar": "سبب", "emoji": "❓", "pos": "subst. m", "forms": "en grunn – grunnen – grunner – grunnene", "ex": "Hva var grunnen til at du flyttet?", "ex_ar": "ما سبب انتقالك؟", "img": "" },
+        { "no": "et skip", "ar": "سفينة", "emoji": "🚢", "pos": "subst. n", "forms": "et skip – skipet – skip – skipene", "ex": "De reiste med skip til Amerika.", "ex_ar": "سافروا بالسفينة إلى أمريكا.", "img": "sailing ship" },
+        { "no": "en arbeidsinnvandrer", "ar": "عامل مهاجر", "emoji": "👷", "pos": "subst. m", "forms": "en arbeidsinnvandrer – -en – -e – -ne", "ex": "Mange arbeidsinnvandrere jobber i byggebransjen.", "ex_ar": "كثير من العمال المهاجرين يعملون في قطاع البناء.", "img": "construction worker" },
+        { "no": "motsatt", "ar": "معاكس، عكس", "emoji": "🔄", "pos": "adj./adv.", "forms": "", "ex": "Nå er det motsatt.", "ex_ar": "الآن الأمر معكوس.", "img": "" },
+        { "no": "en utdanning", "ar": "تعليم، دراسة (مؤهل)", "emoji": "🎓", "pos": "subst. m", "forms": "en utdanning – utdanningen – utdanninger", "ex": "Hun kom hit for å ta utdanning.", "ex_ar": "جاءت إلى هنا لتدرس.", "img": "graduation" }
+      ],
+      "expressions": [
+        { "no": "å få et bedre liv", "ar": "أن يحصل على حياة أفضل" },
+        { "no": "av mange grunner", "ar": "لأسباب كثيرة" },
+        { "no": "blant annet", "ar": "من بين أشياء أخرى / منها" }
+      ],
+      "exercises": [
+        { "type": "mcq", "q": "Hvorfor utvandret mange nordmenn på 1800-tallet?", "q_ar": "لماذا هاجر كثير من النرويجيين في القرن التاسع عشر؟", "options": ["Fordi Norge var fattig", "Fordi det var krig i Norge", "Fordi de ville studere", "Fordi de fikk jobb i Polen"], "answer": "Fordi Norge var fattig", "explain_ar": "النص: «Norge var et fattig land».", "tag": "reading" },
+        { "type": "tf", "q": "De første arbeidsinnvandrerne kom til Norge etter 2004.", "q_ar": "صح أم خطأ؟", "options": ["Riktig", "Galt"], "answer": "Galt", "explain_ar": "جاء أوائلهم في أواخر الستينيات. بعد 2004 جاء عمال أوروبا الشرقية.", "tag": "reading" },
+        { "type": "match", "q": "Koble ordene", "q_ar": "صِل الكلمة بمعناها", "pairs": [{ "no": "en flyktning", "ar": "لاجئ" }, { "no": "å utvandre", "ar": "يهاجر من بلده" }, { "no": "fattig", "ar": "فقير" }, { "no": "en grunn", "ar": "سبب" }], "answer": "", "explain_ar": "راجع قائمة المفردات.", "tag": "vocabulary" },
+        { "type": "fill", "q": "Mange ___ (innvandrer, flertall ubestemt) jobber i helsesektoren.", "q_ar": "اكتب الجمع النكرة", "answer": "innvandrere", "explain_ar": "en innvandrer ← innvandrere.", "tag": "nouns" },
+        { "type": "mcq", "q": "___ fra Syria kom til Norge i 2015.", "q_ar": "اللاجئون (معرفة جمع)", "options": ["Flyktningene", "Flyktningen", "Flyktninger", "Flyktninga"], "answer": "Flyktningene", "explain_ar": "جمع معرفة ← -ene.", "tag": "noun_definite" },
+        { "type": "open", "q": "Hvorfor flytter mennesker fra ett land til et annet? Skriv 2–3 setninger.", "q_ar": "لماذا ينتقل الناس من بلد إلى آخر؟ اكتب 2–3 جمل.", "answer": "", "reference": "Mennesker flytter av mange grunner. Noen flytter fordi de vil ha arbeid eller utdanning, andre flytter på grunn av kjærlighet. Mange må flykte fra krig og konflikter.", "keywords": ["arbeid|jobb", "krig|flukt|flykte", "utdanning|studere|kjærlighet"], "explain_ar": "استخدم fordi و på grunn av.", "tag": "reading" }
+      ],
+      "speaking": [
+        { "no": "Hvorfor kom du til Norge?", "ar": "لماذا جئت إلى النرويج؟" },
+        { "no": "Har noen i familien din utvandret til et annet land?", "ar": "هل هاجر أحد من عائلتك إلى بلد آخر؟" },
+        { "no": "Er det mange innvandrere i hjemlandet ditt?", "ar": "هل يوجد مهاجرون كثيرون في بلدك؟" }
+      ]
+    },
+    {
+      "id": "1.2", "title": "Hvem er innvandrerne i Norge?", "title_ar": "من هم المهاجرون في النرويج؟", "page": 12, "pageEnd": 15, "emoji": "👨‍👩‍👧",
+      "summary_ar": "ثلاث قصص: محمد (38 سنة) جاء لاجئاً من سوريا مع عائلته، بولينا (16 سنة) جاءت من بولندا لأن والدها حصل على عمل، وإدواردو (30 سنة) من المكسيك جاء بسبب الحب.",
+      "goals_ar": ["فهم قصص شخصية ورواية قصتك", "استخدام bestemt form بعد ضمائر الملكية (faren min)", "تعابير: å føle seg ensom, å bli kjent med, å ha dårlig råd"],
+      "text": [
+        { "no": "Mohammad og kona hans reiste fra Syria med de tre barna sine for fire år siden, fordi hjembyen deres var ødelagt av bomber.", "ar": "سافر محمد وزوجته من سوريا مع أطفالهم الثلاثة قبل أربع سنوات، لأن مدينتهم دُمّرت بالقنابل." },
+        { "no": "Først bodde de på et asylmottak i Nord-Norge, og senere begynte Mohammad på norskkurs og introduksjonsprogram.", "ar": "في البداية سكنوا في مركز استقبال اللاجئين في شمال النرويج، ثم بدأ محمد دورة اللغة النرويجية وبرنامج الإدماج." },
+        { "no": "Barna har lært norsk fort, og Mohammad gleder seg til å jobbe igjen. I Syria var han skredder.", "ar": "تعلم الأطفال النرويجية بسرعة، ومحمد متشوق للعمل من جديد. في سوريا كان خياطاً." },
+        { "no": "Paulina er 16 år. Hun flyttet fra Polen med foreldrene sine fordi faren fikk jobb i et byggefirma.", "ar": "بولينا عمرها 16 سنة. انتقلت من بولندا مع والديها لأن والدها حصل على عمل في شركة بناء." },
+        { "no": "I starten følte hun seg ensom, men nå spiller hun håndball og har blitt kjent med norske jenter på hennes alder.", "ar": "في البداية شعرت بالوحدة، لكنها الآن تلعب كرة اليد وتعرّفت على فتيات نرويجيات في عمرها." },
+        { "no": "Eduardo jobbet som servitør i Mexico da han møtte Synnøve. Det var kjærlighet ved første blikk.", "ar": "كان إدواردو يعمل نادلاً في المكسيك عندما التقى سينوفه. كان حباً من النظرة الأولى." },
+        { "no": "De giftet seg og flyttet til Norge. Han mistet jobben da kaféen gikk konkurs, og begynte å studere.", "ar": "تزوجا وانتقلا إلى النرويج. فقد عمله عندما أفلس المقهى، فبدأ الدراسة." },
+        { "no": "Nå er han snart ferdig med ingeniørutdanningen, og de venter sitt første barn.", "ar": "الآن هو على وشك إنهاء دراسة الهندسة، وهما ينتظران طفلهما الأول." }
+      ],
+      "vocab": [
+        { "no": "et asylmottak", "ar": "مركز استقبال طالبي اللجوء", "emoji": "🏢", "pos": "subst. n", "forms": "et asylmottak – asylmottaket – asylmottak", "ex": "Vi bodde på asylmottak i tre måneder.", "ex_ar": "سكنا في مركز اللجوء ثلاثة أشهر.", "img": "" },
+        { "no": "en skredder", "ar": "خيّاط", "emoji": "🧵", "pos": "subst. m", "forms": "en skredder – skredderen – skreddere", "ex": "Faren min var skredder.", "ex_ar": "كان أبي خياطاً.", "img": "tailor" },
+        { "no": "ødelagt", "ar": "مدمَّر، مكسور", "emoji": "🏚️", "pos": "adj.", "forms": "ødelagt – ødelagt – ødelagte", "ex": "Huset ble ødelagt i krigen.", "ex_ar": "دُمّر البيت في الحرب.", "img": "" },
+        { "no": "ensom", "ar": "وحيد", "emoji": "😔", "pos": "adj.", "forms": "ensom – ensomt – ensomme", "ex": "Jeg følte meg ensom den første tida.", "ex_ar": "شعرت بالوحدة في الفترة الأولى.", "img": "" },
+        { "no": "å savne", "ar": "يشتاق إلى، يفتقد", "emoji": "💭", "pos": "verb", "forms": "savner – savnet – har savnet", "ex": "Jeg savner vennene mine.", "ex_ar": "أشتاق إلى أصدقائي.", "img": "" },
+        { "no": "tålmodig", "ar": "صبور", "emoji": "⏳", "pos": "adj.", "forms": "tålmodig – tålmodig – tålmodige", "ex": "Det er vanskelig å være tålmodig.", "ex_ar": "من الصعب أن تكون صبوراً.", "img": "" },
+        { "no": "en praksisplass", "ar": "مكان تدريب عملي", "emoji": "🏪", "pos": "subst. m", "forms": "en praksisplass – -en – -er", "ex": "Han har praksisplass i en matbutikk.", "ex_ar": "لديه تدريب عملي في متجر أغذية.", "img": "" },
+        { "no": "en servitør", "ar": "نادل", "emoji": "🍽️", "pos": "subst. m", "forms": "en servitør – servitøren – servitører", "ex": "Han jobbet som servitør på et hotell.", "ex_ar": "عمل نادلاً في فندق.", "img": "waiter" },
+        { "no": "å gå konkurs", "ar": "يُفلِس", "emoji": "📉", "pos": "uttrykk", "forms": "gikk konkurs – har gått konkurs", "ex": "Kaféen gikk konkurs.", "ex_ar": "أفلس المقهى.", "img": "" },
+        { "no": "å forsørge", "ar": "يُعيل", "emoji": "👨‍👩‍👧‍👦", "pos": "verb", "forms": "forsørger – forsørget – har forsørget", "ex": "Han vil forsørge familien sin.", "ex_ar": "يريد أن يعيل عائلته.", "img": "" }
+      ],
+      "expressions": [
+        { "no": "å føle seg ensom", "ar": "يشعر بالوحدة" },
+        { "no": "å bli kjent med", "ar": "يتعرّف على" },
+        { "no": "kjærlighet ved første blikk", "ar": "حب من النظرة الأولى" },
+        { "no": "å ha dårlig råd", "ar": "يعاني ضائقة مالية" },
+        { "no": "Ting tar tid.", "ar": "الأمور تحتاج وقتاً." }
+      ],
+      "exercises": [
+        { "type": "mcq", "q": "Hva jobbet Mohammad med i Syria?", "q_ar": "ماذا كان عمل محمد في سوريا؟", "options": ["Han var skredder", "Han var servitør", "Han var ingeniør", "Han jobbet i en matbutikk"], "answer": "Han var skredder", "explain_ar": "«I Syria var han skredder».", "tag": "reading" },
+        { "type": "mcq", "q": "Hvorfor flyttet Paulina til Norge?", "q_ar": "لماذا انتقلت بولينا إلى النرويج؟", "options": ["Faren fikk jobb i Norge", "Hun skulle studere", "Hun møtte en norsk gutt", "Det var krig i Polen"], "answer": "Faren fikk jobb i Norge", "explain_ar": "«fordi faren fikk jobb i et byggefirma».", "tag": "reading" },
+        { "type": "tf", "q": "Eduardo har fast jobb på en kafé nå.", "q_ar": "صح أم خطأ؟", "options": ["Riktig", "Galt"], "answer": "Galt", "explain_ar": "فقد عمله عندما أفلس المقهى، وهو الآن يدرس الهندسة.", "tag": "reading" },
+        { "type": "mcq", "q": "Paulina bor med ___.", "q_ar": "مع والديها", "options": ["foreldrene sine", "foreldre sine", "sine foreldre", "foreldrene hennes sine"], "answer": "foreldrene sine", "explain_ar": "قبل ضمير الملكية المتأخر ← صيغة المعرفة: foreldrene sine.", "tag": "possessive" },
+        { "type": "fill", "q": "Jeg vil gjerne bli ___ med nye mennesker.", "q_ar": "أتعرّف على", "answer": "kjent", "explain_ar": "å bli kjent med.", "tag": "expressions" },
+        { "type": "translate", "q": "Oversett til norsk", "q_ar": "أشتاق إلى عائلتي.", "answer": "Jeg savner familien min", "accept": ["Jeg savner min familie"], "explain_ar": "å savne + familien min.", "tag": "vocabulary" },
+        { "type": "open", "q": "Velg én av personene. Fortell om livet hans/hennes i Norge.", "q_ar": "اختر شخصاً من الثلاثة واحكِ عن حياته في النرويج.", "answer": "", "reference": "Mohammad kom fra Syria for fire år siden. Han går på norskkurs, og snart skal han ha praksis i en matbutikk. Han vil jobbe og forsørge familien.", "keywords": ["Syria|Polen|Mexico", "norskkurs|håndball|studere|ingeniør", "jobb|venner|barn"], "explain_ar": "استخدم الماضي (kom, flyttet) والحاضر (går, bor).", "tag": "reading" }
+      ],
+      "speaking": [
+        { "no": "Fortell om den første tida di i Norge. Hva var vanskelig?", "ar": "احكِ عن فترتك الأولى في النرويج. ما الذي كان صعباً؟" },
+        { "no": "Hvordan trives du i Norge nå?", "ar": "كيف حالك في النرويج الآن؟ هل أنت مرتاح؟" },
+        { "no": "Hvilke planer eller drømmer har du for framtida?", "ar": "ما خططك أو أحلامك للمستقبل؟" }
+      ]
+    },
+    {
+      "id": "1.3", "title": "Det flerkulturelle Norge", "title_ar": "النرويج متعددة الثقافات", "page": 16, "pageEnd": 17, "emoji": "🤝",
+      "summary_ar": "النرويج اليوم مجتمع متعدد الثقافات: ناس من أكثر من 200 بلد يعيشون فيها. التنوع يعطي فرصاً (لغات، طعام، أفكار) وتحديات (الاندماج، سوق العمل، الأحكام المسبقة).",
+      "goals_ar": ["مفردات الاندماج والتنوع", "التعبير عن الرأي: Jeg synes at… / Jeg mener at…", "الأسماء: الجنس والتعريف"],
+      "text": [
+        { "no": "Norge har blitt et flerkulturelt samfunn.", "ar": "أصبحت النرويج مجتمعاً متعدد الثقافات." },
+        { "no": "I dag bor det mennesker fra over 200 land her, og omtrent hver sjette innbygger er innvandrer eller har foreldre som er innvandrere.", "ar": "اليوم يعيش هنا أناس من أكثر من 200 بلد، وتقريباً كل سادس ساكن مهاجر أو أبواه مهاجران." },
+        { "no": "Mangfoldet gir oss nye språk, ny mat, ny musikk og nye ideer.", "ar": "التنوع يعطينا لغات جديدة وطعاماً جديداً وموسيقى وأفكاراً جديدة." },
+        { "no": "Samtidig er integrering en utfordring. Det tar tid å lære språket og å få jobb.", "ar": "في الوقت نفسه الاندماج تحدٍّ. يحتاج المرء وقتاً لتعلم اللغة والحصول على عمل." },
+        { "no": "Noen opplever fordommer og diskriminering, for eksempel når de søker jobb eller leier bolig.", "ar": "بعضهم يواجه أحكاماً مسبقة وتمييزاً، مثلاً عندما يبحثون عن عمل أو يستأجرون سكناً." },
+        { "no": "Mange mener at både innvandrerne og resten av samfunnet har ansvar for god integrering.", "ar": "كثيرون يرون أن المهاجرين وبقية المجتمع يتحملون معاً مسؤولية الاندماج الجيد." }
+      ],
+      "vocab": [
+        { "no": "flerkulturell", "ar": "متعدد الثقافات", "emoji": "🌐", "pos": "adj.", "forms": "flerkulturell – flerkulturelt – flerkulturelle", "ex": "Oslo er en flerkulturell by.", "ex_ar": "أوسلو مدينة متعددة الثقافات.", "img": "" },
+        { "no": "et samfunn", "ar": "مجتمع", "emoji": "🏘️", "pos": "subst. n", "forms": "et samfunn – samfunnet – samfunn – samfunnene", "ex": "Alle er en del av samfunnet.", "ex_ar": "الجميع جزء من المجتمع.", "img": "" },
+        { "no": "et mangfold", "ar": "تنوّع", "emoji": "🌈", "pos": "subst. n", "forms": "et mangfold – mangfoldet", "ex": "Mangfold er en styrke.", "ex_ar": "التنوع قوة.", "img": "" },
+        { "no": "en integrering", "ar": "اندماج", "emoji": "🧩", "pos": "subst. m", "forms": "en integrering – integreringen", "ex": "Språk er nøkkelen til integrering.", "ex_ar": "اللغة مفتاح الاندماج.", "img": "" },
+        { "no": "en utfordring", "ar": "تحدٍّ", "emoji": "🧗", "pos": "subst. m", "forms": "en utfordring – utfordringen – utfordringer", "ex": "Det er en stor utfordring å få jobb.", "ex_ar": "الحصول على عمل تحدٍّ كبير.", "img": "" },
+        { "no": "en fordom", "ar": "حكم مسبق", "emoji": "🙈", "pos": "subst. m", "forms": "en fordom – fordommen – fordommer", "ex": "Vi må kjempe mot fordommer.", "ex_ar": "يجب أن نحارب الأحكام المسبقة.", "img": "" },
+        { "no": "en innbygger", "ar": "ساكن، مواطن", "emoji": "🧍", "pos": "subst. m", "forms": "en innbygger – innbyggeren – innbyggere", "ex": "Byen har 100 000 innbyggere.", "ex_ar": "في المدينة 100 ألف ساكن.", "img": "" },
+        { "no": "et ansvar", "ar": "مسؤولية", "emoji": "🎯", "pos": "subst. n", "forms": "et ansvar – ansvaret", "ex": "Alle har ansvar for integrering.", "ex_ar": "الجميع مسؤول عن الاندماج.", "img": "" }
+      ],
+      "expressions": [
+        { "no": "å ha ansvar for", "ar": "يكون مسؤولاً عن" },
+        { "no": "for eksempel", "ar": "على سبيل المثال" },
+        { "no": "Jeg mener at …", "ar": "أرى أن…" }
+      ],
+      "exercises": [
+        { "type": "mcq", "q": "Hvor mange land kommer innbyggerne i Norge fra?", "q_ar": "من كم بلد يأتي سكان النرويج؟", "options": ["Over 200", "Rundt 50", "Omtrent 100", "Bare fra Europa"], "answer": "Over 200", "explain_ar": "«fra over 200 land».", "tag": "reading" },
+        { "type": "tf", "q": "Teksten sier at integrering bare er innvandrernes ansvar.", "q_ar": "صح أم خطأ؟", "options": ["Riktig", "Galt"], "answer": "Galt", "explain_ar": "«både innvandrerne og resten av samfunnet har ansvar».", "tag": "reading" },
+        { "type": "mcq", "q": "Hvilket kjønn har «samfunn»?", "q_ar": "ما جنس كلمة samfunn؟", "options": ["et (intetkjønn)", "en (hankjønn)", "ei (hunkjønn)"], "answer": "et (intetkjønn)", "explain_ar": "et samfunn – samfunnet.", "tag": "gender" },
+        { "type": "fill", "q": "Det er mange ___ (utfordring, flertall) for nye innvandrere.", "q_ar": "اكتب الجمع", "answer": "utfordringer", "explain_ar": "en utfordring ← utfordringer.", "tag": "nouns" },
+        { "type": "mcq", "q": "Språk er nøkkelen til ___.", "q_ar": "اختر الكلمة", "options": ["integrering", "fordom", "krig", "skip"], "answer": "integrering", "explain_ar": "اللغة مفتاح الاندماج.", "tag": "vocabulary" },
+        { "type": "open", "q": "Hva er fordeler og utfordringer med et flerkulturelt samfunn? Skriv 3 setninger.", "q_ar": "ما مزايا وتحديات المجتمع متعدد الثقافات؟", "answer": "", "reference": "En fordel er at vi lærer nye språk og blir kjent med ny mat og nye ideer. En utfordring er at integrering tar tid. Noen opplever også fordommer.", "keywords": ["fordel|positivt", "utfordring|vanskelig", "språk|mat|ideer|fordommer"], "explain_ar": "استخدم: En fordel er at… / En utfordring er at…", "tag": "reading" }
+      ],
+      "speaking": [
+        { "no": "Hvilke kulturer møter du i hverdagen din i Norge?", "ar": "ما الثقافات التي تقابلها في حياتك اليومية في النرويج؟" },
+        { "no": "Hva betyr god integrering for deg?", "ar": "ماذا يعني الاندماج الجيد بالنسبة لك؟" }
+      ]
+    },
+    {
+      "id": "1.4", "title": "Samer i Norge", "title_ar": "السّاميون في النرويج", "page": 18, "pageEnd": 19, "emoji": "🦌",
+      "summary_ar": "السّاميون هم الشعب الأصلي في شمال النرويج والسويد وفنلندا وروسيا (Sápmi). عانوا من سياسة «النرْوَجة» حين مُنعوا من لغتهم. اليوم لهم برلمانهم (Sametinget) ويومهم الوطني في 6 فبراير.",
+      "goals_ar": ["معرفة الشعب الأصلي في النرويج", "مفردات التاريخ والثقافة", "الأسماء المعرّفة لأسماء الشعوب واللغات"],
+      "text": [
+        { "no": "Samene er et urfolk som har bodd i Nord-Skandinavia i flere tusen år.", "ar": "السّاميون شعب أصلي عاش في شمال إسكندنافيا منذ آلاف السنين." },
+        { "no": "Det samiske området heter Sápmi og ligger i Norge, Sverige, Finland og Russland.", "ar": "المنطقة السّامية اسمها سابمي وتقع في النرويج والسويد وفنلندا وروسيا." },
+        { "no": "Tradisjonelt har mange samer levd av reindrift, fiske og jordbruk.", "ar": "تقليدياً عاش كثير من السّاميين على رعي الرنّة وصيد السمك والزراعة." },
+        { "no": "I lang tid førte staten en fornorskingspolitikk: Samiske barn fikk ikke snakke samisk på skolen.", "ar": "لفترة طويلة اتبعت الدولة سياسة «النرْوَجة»: لم يُسمح للأطفال السّاميين بالتحدث بلغتهم في المدرسة." },
+        { "no": "I dag har samene sitt eget parlament, Sametinget, som ligger i Karasjok.", "ar": "اليوم للسّاميين برلمانهم الخاص، سامِتينغت، ويقع في كاراشوك." },
+        { "no": "Samenes nasjonaldag er 6. februar. Da heiser mange det samiske flagget og kler seg i kofte.", "ar": "اليوم الوطني للسّاميين في 6 فبراير. فيه يرفع كثيرون العلم السّامي ويلبسون الزيّ التقليدي «كوفته»." }
+      ],
+      "vocab": [
+        { "no": "et urfolk", "ar": "شعب أصلي", "emoji": "🪶", "pos": "subst. n", "forms": "et urfolk – urfolket – urfolk", "ex": "Samene er Norges urfolk.", "ex_ar": "السّاميون هم الشعب الأصلي للنرويج.", "img": "Sami people" },
+        { "no": "en rein", "ar": "حيوان الرنّة", "emoji": "🦌", "pos": "subst. m", "forms": "en rein – reinen – rein – reinene", "ex": "Familien har mange rein.", "ex_ar": "لدى العائلة رنّات كثيرة.", "img": "reindeer" },
+        { "no": "en reindrift", "ar": "رعي حيوان الرنّة", "emoji": "🏔️", "pos": "subst. m", "forms": "en reindrift – reindrifta/reindriften", "ex": "Reindrift er viktig i samisk kultur.", "ex_ar": "رعي الرنّة مهم في الثقافة السّامية.", "img": "reindeer herding" },
+        { "no": "en kofte", "ar": "الزيّ السّامي التقليدي", "emoji": "👘", "pos": "subst. m", "forms": "en kofte – kofta/koften – kofter", "ex": "Hun har på seg en blå kofte.", "ex_ar": "ترتدي كوفته زرقاء.", "img": "gákti" },
+        { "no": "et parlament", "ar": "برلمان", "emoji": "🏛️", "pos": "subst. n", "forms": "et parlament – parlamentet – parlamenter", "ex": "Sametinget er samenes parlament.", "ex_ar": "سامِتينغت هو برلمان السّاميين.", "img": "Sámediggi" },
+        { "no": "tradisjonelt", "ar": "تقليدياً", "emoji": "📜", "pos": "adv.", "forms": "", "ex": "Tradisjonelt levde de av fiske.", "ex_ar": "تقليدياً عاشوا على صيد السمك.", "img": "" },
+        { "no": "et flagg", "ar": "علم", "emoji": "🚩", "pos": "subst. n", "forms": "et flagg – flagget – flagg", "ex": "Det samiske flagget er rødt, grønt, gult og blått.", "ex_ar": "العلم السّامي أحمر وأخضر وأصفر وأزرق.", "img": "Sami flag" }
+      ],
+      "expressions": [
+        { "no": "å leve av noe", "ar": "يعيش على (مصدر رزق)" },
+        { "no": "i lang tid", "ar": "لفترة طويلة" },
+        { "no": "å kle seg i", "ar": "يرتدي" }
+      ],
+      "exercises": [
+        { "type": "mcq", "q": "Hva heter samenes parlament?", "q_ar": "ما اسم برلمان السّاميين؟", "options": ["Sametinget", "Stortinget", "Sápmi", "Karasjok"], "answer": "Sametinget", "explain_ar": "Sametinget في كاراشوك.", "tag": "reading" },
+        { "type": "mcq", "q": "Når er samenes nasjonaldag?", "q_ar": "متى اليوم الوطني للسّاميين؟", "options": ["6. februar", "17. mai", "24. desember", "1. mai"], "answer": "6. februar", "explain_ar": "6 فبراير.", "tag": "reading" },
+        { "type": "tf", "q": "Under fornorskingen fikk samiske barn snakke samisk på skolen.", "q_ar": "صح أم خطأ؟", "options": ["Riktig", "Galt"], "answer": "Galt", "explain_ar": "مُنعوا من ذلك.", "tag": "reading" },
+        { "type": "mcq", "q": "Familien har mange ___.", "q_ar": "رنّات (جمع)", "options": ["rein", "reiner", "reinene", "reins"], "answer": "rein", "explain_ar": "rein جمعه rein (بدون نهاية) مثل كثير من أسماء الحيوانات.", "tag": "nouns" },
+        { "type": "fill", "q": "Mange samer har levd ___ reindrift.", "q_ar": "عاشوا على", "answer": "av", "explain_ar": "å leve av.", "tag": "preposition" }
+      ],
+      "speaking": [
+        { "no": "Finnes det urfolk eller minoriteter i hjemlandet ditt?", "ar": "هل توجد شعوب أصلية أو أقليات في بلدك؟" },
+        { "no": "Hvorfor er det viktig å ta vare på et minoritetsspråk?", "ar": "لماذا من المهم الحفاظ على لغة أقلية؟" }
+      ]
+    },
+    {
+      "id": "1.5", "title": "Kongens tale", "title_ar": "خطاب الملك", "page": 20, "pageEnd": 24, "emoji": "👑",
+      "summary_ar": "في عام 2016 ألقى الملك هارالد خطاباً مشهوراً قال فيه إن النرويجيين هم من الشمال والجنوب، ومن بلدان أخرى، ومن ديانات مختلفة، وإن «النرويج هي أنتم». الخطاب عن الانتماء والتسامح.",
+      "goals_ar": ["فهم خطاب رسمي", "الحديث عن الهوية والانتماء", "مراجعة الأسماء والتعريف"],
+      "text": [
+        { "no": "Høsten 2016 holdt kong Harald en tale i Slottsparken som ble kjent over hele verden.", "ar": "في خريف 2016 ألقى الملك هارالد خطاباً في حديقة القصر اشتهر في العالم كله." },
+        { "no": "Han sa at nordmenn er nordlendinger, trøndere og sørlendinger, og at nordmenn også har innvandret fra mange land.", "ar": "قال إن النرويجيين هم من الشمال ومن ترونديلاغ ومن الجنوب، وإن النرويجيين أيضاً هاجروا من بلدان كثيرة." },
+        { "no": "Nordmenn tror på Gud, Allah, altet eller ingenting.", "ar": "النرويجيون يؤمنون بالله، أو بـ«الله»، أو بالكون، أو لا يؤمنون بشيء." },
+        { "no": "Kongen sa at Norge er dere, og Norge er oss.", "ar": "قال الملك: النرويج هي أنتم، والنرويج هي نحن." },
+        { "no": "Talen handler om at alle som bor i landet, hører til, uansett bakgrunn.", "ar": "يتحدث الخطاب عن أن كل من يسكن البلد ينتمي إليه، بغض النظر عن خلفيته." },
+        { "no": "Mange innvandrere ble rørt av talen og følte seg velkomne.", "ar": "تأثر كثير من المهاجرين بالخطاب وشعروا بأنهم مرحَّب بهم." }
+      ],
+      "vocab": [
+        { "no": "en tale", "ar": "خطاب، كلمة", "emoji": "🎤", "pos": "subst. m", "forms": "en tale – talen – taler", "ex": "Kongen holdt en tale.", "ex_ar": "ألقى الملك خطاباً.", "img": "Harald V of Norway" },
+        { "no": "en konge", "ar": "ملك", "emoji": "👑", "pos": "subst. m", "forms": "en konge – kongen – konger", "ex": "Kongen bor på Slottet.", "ex_ar": "يسكن الملك في القصر.", "img": "Royal Palace, Oslo" },
+        { "no": "å høre til", "ar": "ينتمي إلى", "emoji": "🏠", "pos": "verb", "forms": "hører til – hørte til – har hørt til", "ex": "Jeg føler at jeg hører til her.", "ex_ar": "أشعر أنني أنتمي إلى هنا.", "img": "" },
+        { "no": "uansett", "ar": "بغض النظر عن", "emoji": "↔️", "pos": "adv.", "forms": "", "ex": "Alle er velkomne, uansett bakgrunn.", "ex_ar": "الجميع مرحَّب بهم بغض النظر عن خلفيتهم.", "img": "" },
+        { "no": "en bakgrunn", "ar": "خلفية", "emoji": "🖼️", "pos": "subst. m", "forms": "en bakgrunn – bakgrunnen – bakgrunner", "ex": "Vi har forskjellig bakgrunn.", "ex_ar": "لدينا خلفيات مختلفة.", "img": "" },
+        { "no": "rørt", "ar": "متأثر (عاطفياً)", "emoji": "🥲", "pos": "adj.", "forms": "rørt – rørt – rørte", "ex": "Hun ble rørt til tårer.", "ex_ar": "تأثرت حتى البكاء.", "img": "" },
+        { "no": "velkommen", "ar": "مرحَّب به", "emoji": "👋", "pos": "adj.", "forms": "velkommen – velkomment – velkomne", "ex": "Dere er hjertelig velkomne!", "ex_ar": "أهلاً وسهلاً بكم من القلب!", "img": "" }
+      ],
+      "expressions": [
+        { "no": "å holde en tale", "ar": "يلقي خطاباً" },
+        { "no": "Norge er dere, og Norge er oss.", "ar": "النرويج هي أنتم، والنرويج هي نحن." },
+        { "no": "å føle seg velkommen", "ar": "يشعر بالترحيب" }
+      ],
+      "exercises": [
+        { "type": "mcq", "q": "Hva er hovedbudskapet i kongens tale?", "q_ar": "ما الرسالة الرئيسية في خطاب الملك؟", "options": ["Alle som bor i Norge, hører til", "Innvandrere må lære norsk", "Norge er et rikt land", "Nordmenn må tro på Gud"], "answer": "Alle som bor i Norge, hører til", "explain_ar": "الفكرة الرئيسية: الانتماء للجميع.", "tag": "reading" },
+        { "type": "tf", "q": "Talen ble holdt i 2016.", "q_ar": "صح أم خطأ؟", "options": ["Riktig", "Galt"], "answer": "Riktig", "explain_ar": "«Høsten 2016».", "tag": "reading" },
+        { "type": "fill", "q": "Kongen holdt en ___ i Slottsparken.", "q_ar": "خطاب", "answer": "tale", "explain_ar": "å holde en tale.", "tag": "vocabulary" },
+        { "type": "mcq", "q": "Dere er hjertelig ___!", "q_ar": "مرحَّب بكم (جمع)", "options": ["velkomne", "velkommen", "velkomment", "velkommer"], "answer": "velkomne", "explain_ar": "dere جمع ← velkomne.", "tag": "adjective" },
+        { "type": "open", "q": "Hva betyr det for deg å «høre til» et sted?", "q_ar": "ماذا يعني لك أن «تنتمي» إلى مكان؟", "answer": "", "reference": "For meg betyr det å høre til at jeg føler meg trygg og velkommen. Jeg har venner, jobb og en plass i samfunnet.", "keywords": ["trygg|velkommen|hjemme", "venner|familie|jobb"], "explain_ar": "استخدم: For meg betyr det at…", "tag": "reading" }
+      ],
+      "speaking": [
+        { "no": "Hva synes du om talen til kongen?", "ar": "ما رأيك في خطاب الملك؟" },
+        { "no": "Føler du at du hører til i Norge? Hvorfor / hvorfor ikke?", "ar": "هل تشعر أنك تنتمي إلى النرويج؟ لماذا/لماذا لا؟" }
+      ]
+    }
+  ]
+}

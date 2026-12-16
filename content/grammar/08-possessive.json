@@ -1,0 +1,41 @@
+{
+  "id": "possessive", "order": 8, "tag": "possessive", "level": "B1", "chapter": 3, "bookPages": [46, 231],
+  "title": "Eiendomsord – min, din, sin, hans", "title_ar": "ضمائر الملكية: min / sin / hans",
+  "intro_ar": "ضمائر الملكية تتغيّر حسب جنس الاسم وعدده (min/mi/mitt/mine). وأهم نقطة في B1: الفرق بين sin (ملكه هو نفسه = الفاعل) و hans/hennes/deres (ملك شخص آخر).",
+  "sections": [
+    {
+      "title": "Former", "explain_ar": "الشائع أن يأتي ضمير الملكية بعد الاسم، والاسم يكون معرفة: mannen min, dattera mi, huset mitt, sønnene mine. إذا جاء قبل الاسم، يكون الاسم نكرة: min mann (للتأكيد).",
+      "alt_ar": "الضمير يطابق الشيء المملوك وليس المالك: «Han elsker dattera si» — si لأن datter مؤنث.",
+      "diagram": { "type": "table", "headers": ["eier", "hankjønn (en)", "hunkjønn (ei)", "intetkjønn (et)", "flertall"], "rows": [
+        ["jeg", "min", "mi", "mitt", "mine"], ["du", "din", "di", "ditt", "dine"], ["han / hun", "hans / hennes", "hans / hennes", "hans / hennes", "hans / hennes"], ["refleksiv (han/hun/de)", "sin", "si", "sitt", "sine"], ["vi", "vår", "vår", "vårt", "våre"], ["dere", "deres", "deres", "deres", "deres"], ["de", "deres", "deres", "deres", "deres"]
+      ] },
+      "examples": [{ "no": "*Kona mi* og jeg reiste fra Syria med *barna våre*.", "ar": "سافرت أنا وزوجتي من سوريا مع أطفالنا." }]
+    },
+    {
+      "title": "Sin eller hans?", "explain_ar": "نستخدم sin/si/sitt/sine عندما: (1) المالك غائب (han, hun, den, det, de)، (2) والمالك هو فاعل الجملة نفسها، (3) و sin ليس جزءاً من الفاعل. في غير ذلك نستخدم hans/hennes/deres.",
+      "alt_ar": "اسأل: هل الشيء ملك الفاعل نفسه؟ نعم ← sin. ملك شخص آخر ← hans/hennes. في العربية «أحبّ ابنَه» غامضة (ابنه هو أم ابن غيره؟) — النرويجية تزيل الغموض: sønnen sin = ابنه هو، sønnen hans = ابن رجل آخر.",
+      "diagram": { "type": "table", "headers": ["setning", "hvem eier?"], "rows": [
+        ["Øyvind er fornøyd med bilen *sin*.", "Øyvind selv ✔"], ["Øyvind vil kjøpe bilen *hans*.", "en annen mann (Martin)"], ["Øyvind og kona *hans* skal reise.", "sin kan ikke stå i subjektet → hans"], ["De passer barna *sine*.", "deres egne barn"], ["De passer barna *deres*.", "naboens barn"]
+      ] },
+      "examples": [
+        { "no": "Lillian snakker med *elevene sine*.", "ar": "ليليان تتحدث مع تلاميذها (تلاميذها هي)." },
+        { "no": "Gutten skrek, og mora *hans* ga opp.", "ar": "صرخ الولد، واستسلمت أمه. (mora جزء من الفاعل ← hans)" }
+      ]
+    }
+  ],
+  "common_errors": [
+    { "wrong": "Han elsker kona hans. (= sin egen kone)", "right": "Han elsker kona si.", "why_ar": "الزوجة ملك الفاعل نفسه ← si." },
+    { "wrong": "Ahmed og kona sin bor i Oslo.", "right": "Ahmed og kona hans bor i Oslo.", "why_ar": "sin لا يأتي داخل الفاعل." },
+    { "wrong": "huset min", "right": "huset mitt", "why_ar": "hus محايد ← mitt." }
+  ],
+  "exercises": [
+    { "type": "mcq", "q": "Mohammad vil forsørge familien ___.", "q_ar": "عائلته هو", "options": ["sin", "hans", "si", "hennes"], "answer": "sin", "explain_ar": "العائلة ملك الفاعل Mohammad، و familie مذكر ← sin.", "tag": "possessive" },
+    { "type": "mcq", "q": "Paulina og foreldrene ___ flyttet fra Polen.", "q_ar": "اختر", "options": ["hennes", "sine", "sin", "deres"], "answer": "hennes", "explain_ar": "foreldrene جزء من الفاعل ← لا نستخدم sine ← hennes.", "tag": "possessive" },
+    { "type": "mcq", "q": "Jeg har bodd i huset ___ i ti år.", "q_ar": "بيتي", "options": ["mitt", "min", "mine", "mi"], "answer": "mitt", "explain_ar": "et hus ← mitt.", "tag": "possessive" },
+    { "type": "fill", "q": "Espen er fornøyd med foreldrene ___.", "q_ar": "والداه هو", "answer": "sine", "explain_ar": "ملك الفاعل + جمع ← sine.", "tag": "possessive" },
+    { "type": "mcq", "q": "Naboen er syk, så vi passer hunden ___.", "q_ar": "كلب الجار", "options": ["hans", "sin", "vår", "sine"], "answer": "hans", "explain_ar": "الكلب ملك الجار وليس الفاعل (vi) ← hans.", "tag": "possessive" },
+    { "type": "fill", "q": "Hun ringte til dattera ___ hver dag.", "q_ar": "ابنتها هي", "answer": "si", "explain_ar": "ei datter ← si (refleksiv hunkjønn).", "tag": "possessive" },
+    { "type": "tf", "q": "«Ola og kona si har to barn» er riktig.", "q_ar": "صح أم خطأ؟", "options": ["Riktig", "Galt"], "answer": "Galt", "explain_ar": "kona جزء من الفاعل ← Ola og kona hans.", "tag": "possessive" },
+    { "type": "mcq", "q": "Vi elsker barna ___.", "q_ar": "أطفالنا", "options": ["våre", "vår", "sine", "vårt"], "answer": "våre", "explain_ar": "vi + جمع ← våre.", "tag": "possessive" }
+  ]
+}

@@ -1,0 +1,952 @@
+{
+  "no": 7,
+  "title": "Jobbsøking",
+  "title_ar": "البحث عن عمل",
+  "pages": [
+    93,
+    104
+  ],
+  "emoji": "📄",
+  "theme_ar": "كتابة السيرة الذاتية، وصف الصفات الشخصية، قراءة إعلان وظيفة وكتابة طلب، والمقابلة الوظيفية.",
+  "grammar": [
+    "indirect"
+  ],
+  "lessons": [
+    {
+      "id": "7.1",
+      "title": "Gustavo skriver CV",
+      "title_ar": "غوستافو يكتب سيرته الذاتية",
+      "page": 94,
+      "pageEnd": 95,
+      "emoji": "🧾",
+      "summary_ar": "غوستافو من البرازيل يقترب من مستوى B1 ويريد عملاً في متجر رياضي. النص يشرح ما هي السيرة الذاتية (CV): قصيرة، مرتبة، صفحتان كحد أقصى، ومكيّفة للوظيفة. ثم نرى سيرته: خبرة في متجر رياضي ومدرب كرة قدم ومدرب شخصي.",
+      "goals_ar": [
+        "أقسام السيرة الذاتية بالنرويجية",
+        "كتابة سيرتك",
+        "الأسئلة غير المباشرة: Han lurer på om…"
+      ],
+      "text": [
+        {
+          "no": "Gustavo tar norskkurs og er snart på B1-nivå. Nå er det på tide å se etter jobb.",
+          "ar": "يدرس غوستافو في دورة نرويجية وسيصل قريباً إلى مستوى B1. حان الوقت الآن للبحث عن عمل."
+        },
+        {
+          "no": "Han har lyst til å jobbe i en sportsbutikk og spør seg om det er realistisk.",
+          "ar": "يريد أن يعمل في متجر رياضي ويتساءل إن كان ذلك واقعياً."
+        },
+        {
+          "no": "En CV skal fortelle kort om deg: erfaringen din, kompetansen din og utdanningen din.",
+          "ar": "السيرة الذاتية يجب أن تخبر باختصار عنك: خبرتك، وكفاءتك، وتعليمك."
+        },
+        {
+          "no": "Hold CV-en oversiktlig og ikke lenger enn to sider, og tilpass den til hver stilling.",
+          "ar": "اجعل سيرتك الذاتية واضحة ولا تزيد على صفحتين، وكيّفها مع كل وظيفة."
+        },
+        {
+          "no": "CV-en kan legges inn på nettsider som nav.no og Jobbnorge.no, og mange er også på LinkedIn.",
+          "ar": "يمكن وضع السيرة الذاتية على مواقع مثل nav.no وJobbnorge.no، وكثيرون موجودون أيضاً على LinkedIn."
+        },
+        {
+          "no": "I CV-en til Gustavo står det at han har jobbet i en sportsbutikk, som fotballtrener og som personlig trener i Brasil.",
+          "ar": "في سيرة غوستافو مكتوب أنه عمل في متجر رياضي، ومدرباً لكرة القدم، ومدرباً شخصياً في البرازيل."
+        }
+      ],
+      "vocab": [
+        {
+          "no": "en CV",
+          "ar": "سيرة ذاتية",
+          "emoji": "🧾",
+          "pos": "subst. m",
+          "forms": "en CV – CV-en – CV-er",
+          "ex": "Send CV-en din til oss.",
+          "ex_ar": "أرسل سيرتك الذاتية إلينا.",
+          "img": "curriculum vitae"
+        },
+        {
+          "no": "en erfaring",
+          "ar": "خبرة، تجربة",
+          "emoji": "🧰",
+          "pos": "subst. m",
+          "forms": "en erfaring – erfaringen – erfaringer",
+          "ex": "Jeg har mye erfaring med salg.",
+          "ex_ar": "لدي خبرة كبيرة في البيع.",
+          "img": ""
+        },
+        {
+          "no": "en referanse",
+          "ar": "مرجع (شخص يزكيك)",
+          "emoji": "📞",
+          "pos": "subst. m",
+          "forms": "en referanse – -n – -r",
+          "ex": "Sjefen min kan være referanse.",
+          "ex_ar": "يمكن لمديري أن يكون مرجعاً.",
+          "img": ""
+        },
+        {
+          "no": "et vitnemål",
+          "ar": "شهادة دراسية",
+          "emoji": "🎓",
+          "pos": "subst. n",
+          "forms": "et vitnemål – vitnemålet – vitnemål",
+          "ex": "Vitnemål kan sendes ved forespørsel.",
+          "ex_ar": "يمكن إرسال الشهادات عند الطلب.",
+          "img": ""
+        },
+        {
+          "no": "en attest",
+          "ar": "شهادة خبرة (من صاحب عمل)",
+          "emoji": "📃",
+          "pos": "subst. m",
+          "forms": "en attest – attesten – attester",
+          "ex": "Jeg fikk en god attest fra jobben.",
+          "ex_ar": "حصلت على شهادة خبرة جيدة من العمل.",
+          "img": ""
+        },
+        {
+          "no": "et morsmål",
+          "ar": "لغة أم",
+          "emoji": "🗣️",
+          "pos": "subst. n",
+          "forms": "et morsmål – morsmålet",
+          "ex": "Morsmålet mitt er arabisk.",
+          "ex_ar": "لغتي الأم العربية.",
+          "img": ""
+        },
+        {
+          "no": "ryddig",
+          "ar": "مرتّب، منظّم",
+          "emoji": "🗂️",
+          "pos": "adj.",
+          "forms": "ryddig – ryddige",
+          "ex": "CV-en må være ryddig.",
+          "ex_ar": "يجب أن تكون السيرة مرتبة.",
+          "img": ""
+        },
+        {
+          "no": "en heltidsstilling",
+          "ar": "وظيفة بدوام كامل",
+          "emoji": "⏲️",
+          "pos": "subst. m",
+          "forms": "en heltidsstilling – -en",
+          "ex": "Han har heltidsstilling.",
+          "ex_ar": "لديه وظيفة بدوام كامل.",
+          "img": ""
+        },
+        {
+          "no": "å lure på",
+          "ar": "يتساءل",
+          "emoji": "🤔",
+          "pos": "verb",
+          "forms": "lurer – lurte – har lurt",
+          "ex": "Jeg lurer på hva det koster.",
+          "ex_ar": "أتساءل كم يكلّف.",
+          "img": ""
+        }
+      ],
+      "expressions": [
+        {
+          "no": "å nærme seg",
+          "ar": "يقترب من"
+        },
+        {
+          "no": "ved behov",
+          "ar": "عند الحاجة"
+        },
+        {
+          "no": "ved forespørsel",
+          "ar": "عند الطلب"
+        },
+        {
+          "no": "å legge inn CV-en",
+          "ar": "يُدخل/يرفع سيرته الذاتية"
+        }
+      ],
+      "exercises": [
+        {
+          "type": "mcq",
+          "q": "Hvor lang bør en CV være?",
+          "q_ar": "كم يجب أن يكون طول السيرة الذاتية؟",
+          "options": [
+            "Maksimalt to A4-sider",
+            "Minst fem sider",
+            "Én setning",
+            "Så lang som mulig"
+          ],
+          "answer": "Maksimalt to A4-sider",
+          "explain_ar": "صفحتان كحد أقصى.",
+          "tag": "reading"
+        },
+        {
+          "type": "mcq",
+          "q": "Gustavo lurer på ___ det er mulig å få jobb.",
+          "q_ar": "إن كان",
+          "options": [
+            "om",
+            "hvis",
+            "at",
+            "som"
+          ],
+          "answer": "om",
+          "explain_ar": "سؤال غير مباشر نعم/لا ← om.",
+          "tag": "indirect_question"
+        },
+        {
+          "type": "mcq",
+          "q": "Han lurer på hvor ___.",
+          "q_ar": "أين يمكنه تسجيل سيرته",
+          "options": [
+            "han kan registrere CV-en",
+            "kan han registrere CV-en",
+            "registrere han kan CV-en",
+            "han registrere kan CV-en"
+          ],
+          "answer": "han kan registrere CV-en",
+          "explain_ar": "سؤال غير مباشر: فاعل + فعل.",
+          "tag": "indirect_question"
+        },
+        {
+          "type": "tf",
+          "q": "Morsmålet til Gustavo er spansk.",
+          "q_ar": "صح أم خطأ؟",
+          "options": [
+            "Riktig",
+            "Galt"
+          ],
+          "answer": "Galt",
+          "explain_ar": "البرتغالية (من البرازيل).",
+          "tag": "reading"
+        },
+        {
+          "type": "match",
+          "q": "Koble",
+          "q_ar": "صِل",
+          "pairs": [
+            {
+              "no": "et vitnemål",
+              "ar": "شهادة دراسية"
+            },
+            {
+              "no": "en attest",
+              "ar": "شهادة خبرة"
+            },
+            {
+              "no": "en referanse",
+              "ar": "شخص يزكيك"
+            },
+            {
+              "no": "et morsmål",
+              "ar": "لغة أم"
+            }
+          ],
+          "answer": "",
+          "explain_ar": "راجع المفردات.",
+          "tag": "vocabulary"
+        },
+        {
+          "type": "open",
+          "q": "Skriv delen «Arbeidserfaring» i din egen CV (2–3 linjer).",
+          "q_ar": "اكتب قسم «الخبرة العملية» في سيرتك (2–3 أسطر).",
+          "answer": "",
+          "reference": "2015–2020: Kokk på en restaurant i Damaskus. Matlaging, bestilling av varer og opplæring av nye ansatte. Heltidsstilling.",
+          "keywords": [
+            "20",
+            "jobb|stilling|medarbeider|kokk|lærer|sjåfør|selger|ansatt|arbeid",
+            "heltid|deltid|ansvar|oppgaver|salg"
+          ],
+          "explain_ar": "سنوات + المسمى + المهام.",
+          "tag": "reading"
+        }
+      ],
+      "speaking": [
+        {
+          "no": "Hva slags arbeidserfaring har du?",
+          "ar": "ما خبرتك العملية؟"
+        },
+        {
+          "no": "Hvem kan være referanse for deg?",
+          "ar": "من يمكن أن يكون مرجعاً لك؟"
+        }
+      ]
+    },
+    {
+      "id": "7.2",
+      "title": "Positive og negative egenskaper",
+      "title_ar": "الصفات الإيجابية والسلبية",
+      "page": 96,
+      "pageEnd": 97,
+      "emoji": "⚖️",
+      "summary_ar": "كيف تتحدث عن نقاط قوتك وضعفك في المقابلة دون مبالغة: اذكر نقطة ضعف ثم بيّن أنك تعمل على تحسينها. أمثلة: متعاون، مرن، دقيق، خجول قليلاً…",
+      "goals_ar": [
+        "صفات الشخصية للمقابلة",
+        "تقديم نقطة ضعف بشكل إيجابي",
+        "الأسئلة غير المباشرة: Du må si hva du er flink til"
+      ],
+      "text": [
+        {
+          "no": "Arbeidsgivere spør ofte om dine sterke og svake sider.",
+          "ar": "يسأل أصحاب العمل غالباً عن نقاط قوتك وضعفك."
+        },
+        {
+          "no": "Mange synes det er vanskelig å snakke om egne styrker uten å virke skrytete.",
+          "ar": "كثيرون يجدون صعوبة في الحديث عن نقاط قوتهم دون أن يبدوا متفاخرين."
+        },
+        {
+          "no": "På et jobbintervju skal du «selge deg selv», men du må være ærlig.",
+          "ar": "في المقابلة يجب أن «تسوّق لنفسك»، لكن يجب أن تكون صادقاً."
+        },
+        {
+          "no": "Simen sier: «Jeg er flink til å samarbeide, jeg er fleksibel, og jeg jobber nøyaktig. Jeg kan være litt sjenert, men jeg prøver å bli bedre på det.»",
+          "ar": "يقول سيمن: «أنا جيد في التعاون، ومرن، وأعمل بدقة. قد أكون خجولاً قليلاً، لكنني أحاول أن أتحسّن في ذلك.»"
+        },
+        {
+          "no": "Velg ut de egenskapene som passer best til akkurat den stillingen du søker.",
+          "ar": "اختر الصفات التي تناسب أكثر الوظيفة التي تتقدّم إليها بالذات."
+        }
+      ],
+      "vocab": [
+        {
+          "no": "en egenskap",
+          "ar": "صفة، خاصية",
+          "emoji": "🧩",
+          "pos": "subst. m",
+          "forms": "en egenskap – egenskapen – egenskaper",
+          "ex": "Hvilke egenskaper har du?",
+          "ex_ar": "ما صفاتك؟",
+          "img": ""
+        },
+        {
+          "no": "samarbeidsvillig",
+          "ar": "متعاون",
+          "emoji": "🤝",
+          "pos": "adj.",
+          "forms": "samarbeidsvillig – -e",
+          "ex": "Hun er samarbeidsvillig.",
+          "ex_ar": "هي متعاونة.",
+          "img": ""
+        },
+        {
+          "no": "nøyaktig",
+          "ar": "دقيق",
+          "emoji": "🎯",
+          "pos": "adj.",
+          "forms": "nøyaktig – -e",
+          "ex": "Han er nøyaktig i arbeidet.",
+          "ex_ar": "هو دقيق في عمله.",
+          "img": ""
+        },
+        {
+          "no": "sjenert",
+          "ar": "خجول",
+          "emoji": "🙈",
+          "pos": "adj.",
+          "forms": "sjenert – sjenerte",
+          "ex": "Jeg var sjenert som barn.",
+          "ex_ar": "كنت خجولاً في طفولتي.",
+          "img": ""
+        },
+        {
+          "no": "utadvendt",
+          "ar": "اجتماعي، منفتح",
+          "emoji": "😄",
+          "pos": "adj.",
+          "forms": "utadvendt – utadvendte",
+          "ex": "Han er utadvendt og blid.",
+          "ex_ar": "هو منفتح وبشوش.",
+          "img": ""
+        },
+        {
+          "no": "fleksibel",
+          "ar": "مرن",
+          "emoji": "🤸",
+          "pos": "adj.",
+          "forms": "fleksibel – fleksibelt – fleksible",
+          "ex": "Jeg er fleksibel med arbeidstid.",
+          "ex_ar": "أنا مرن في أوقات العمل.",
+          "img": ""
+        },
+        {
+          "no": "pålitelig",
+          "ar": "موثوق",
+          "emoji": "🛡️",
+          "pos": "adj.",
+          "forms": "pålitelig – pålitelige",
+          "ex": "Hun er en pålitelig kollega.",
+          "ex_ar": "هي زميلة موثوقة.",
+          "img": ""
+        },
+        {
+          "no": "å skryte",
+          "ar": "يتباهى",
+          "emoji": "🦚",
+          "pos": "verb",
+          "forms": "skryter – skrøt – har skrytt",
+          "ex": "Han skryter av bilen sin.",
+          "ex_ar": "يتباهى بسيارته.",
+          "img": ""
+        },
+        {
+          "no": "ansvarsbevisst",
+          "ar": "يتحمّل المسؤولية",
+          "emoji": "🎒",
+          "pos": "adj.",
+          "forms": "ansvarsbevisst – -e",
+          "ex": "Vi søker en ansvarsbevisst person.",
+          "ex_ar": "نبحث عن شخص يتحمل المسؤولية.",
+          "img": ""
+        }
+      ],
+      "expressions": [
+        {
+          "no": "å selge seg selv",
+          "ar": "يسوّق لنفسه"
+        },
+        {
+          "no": "sterke og svake sider",
+          "ar": "نقاط القوة والضعف"
+        },
+        {
+          "no": "å komme overens med",
+          "ar": "يتفاهم مع"
+        },
+        {
+          "no": "på den andre siden",
+          "ar": "من ناحية أخرى"
+        }
+      ],
+      "exercises": [
+        {
+          "type": "mcq",
+          "q": "Hva er Simens svake side?",
+          "q_ar": "ما نقطة ضعف سيمن؟",
+          "options": [
+            "Han kan være litt sjenert",
+            "Han er ikke nøyaktig",
+            "Han er ikke fleksibel",
+            "Han skryter mye"
+          ],
+          "answer": "Han kan være litt sjenert",
+          "explain_ar": "«kan være litt sjenert».",
+          "tag": "reading"
+        },
+        {
+          "type": "mcq",
+          "q": "Du må si hva ___.",
+          "q_ar": "ما تجيده",
+          "options": [
+            "du er flink til",
+            "er du flink til",
+            "flink du er til",
+            "du flink er til"
+          ],
+          "answer": "du er flink til",
+          "explain_ar": "سؤال غير مباشر: hva + فاعل + فعل.",
+          "tag": "indirect_question"
+        },
+        {
+          "type": "match",
+          "q": "Koble",
+          "q_ar": "صِل",
+          "pairs": [
+            {
+              "no": "nøyaktig",
+              "ar": "دقيق"
+            },
+            {
+              "no": "sjenert",
+              "ar": "خجول"
+            },
+            {
+              "no": "pålitelig",
+              "ar": "موثوق"
+            },
+            {
+              "no": "utadvendt",
+              "ar": "منفتح"
+            }
+          ],
+          "answer": "",
+          "explain_ar": "راجع المفردات.",
+          "tag": "vocabulary"
+        },
+        {
+          "type": "fill",
+          "q": "Det er vanskelig å fortelle om seg selv uten å ___ (يتباهى).",
+          "q_ar": "اكتب الفعل",
+          "answer": "skryte",
+          "explain_ar": "uten å skryte.",
+          "tag": "vocabulary"
+        },
+        {
+          "type": "open",
+          "q": "Beskriv deg selv: to positive egenskaper og én svak side (som du jobber med).",
+          "q_ar": "صف نفسك: صفتان إيجابيتان ونقطة ضعف تعمل عليها.",
+          "answer": "",
+          "reference": "Jeg er pålitelig og samarbeidsvillig. En svak side er at jeg kan være litt utålmodig, men jeg prøver å ta det mer med ro.",
+          "keywords": [
+            "jeg er",
+            "svak side|dårlig side|negativ",
+            "jobber med|prøver|bedre"
+          ],
+          "explain_ar": "اذكر نقطة الضعف ثم ما تفعله لتحسينها.",
+          "tag": "reading"
+        }
+      ],
+      "speaking": [
+        {
+          "no": "Hva er dine sterke sider?",
+          "ar": "ما نقاط قوتك؟"
+        },
+        {
+          "no": "Er det vanlig å skryte av seg selv i hjemlandet ditt?",
+          "ar": "هل من المعتاد التباهي بالنفس في بلدك؟"
+        }
+      ]
+    },
+    {
+      "id": "7.3",
+      "title": "Ledig stilling",
+      "title_ar": "وظيفة شاغرة",
+      "page": 98,
+      "pageEnd": 99,
+      "emoji": "📢",
+      "summary_ar": "غوستافو يجد إعلاناً من سلسلة متاجر «Sporty»: بائع بنسبة 75%. يكتب طلب توظيف: «أشير إلى الإعلان في finn.no…»، يذكر خبرته وصفاته ولماذا هو الشخص المناسب.",
+      "goals_ar": [
+        "قراءة إعلان وظيفة",
+        "بنية طلب التوظيف وعباراته الثابتة",
+        "تمرين للكتابة في الامتحان"
+      ],
+      "text": [
+        {
+          "no": "Sporty er en kjede med butikker fra Tromsø til Kristiansand. De søker en butikkmedarbeider i 75 prosent stilling.",
+          "ar": "Sporty سلسلة متاجر من ترومسو إلى كريستيانساند. يبحثون عن موظف مبيعات بنسبة 75%."
+        },
+        {
+          "no": "Arbeidsoppgavene er salg og kundebehandling, varemottak og vareutstilling.",
+          "ar": "المهام: البيع وخدمة العملاء، واستلام البضائع، وعرض البضائع."
+        },
+        {
+          "no": "De søker en person som er fleksibel, positiv og opptatt av trening.",
+          "ar": "يبحثون عن شخص مرن وإيجابي ومهتم بالرياضة."
+        },
+        {
+          "no": "Gustavo begynner søknaden slik: «Jeg har sett annonsen deres på finn.no og vil gjerne søke på jobben som butikkmedarbeider.»",
+          "ar": "يبدأ غوستافو طلبه هكذا: «رأيت إعلانكم على finn.no وأودّ التقدّم لوظيفة موظف متجر.»"
+        },
+        {
+          "no": "Han forteller om erfaringen sin fra Brasil og skriver at han er sosial, blid og pålitelig.",
+          "ar": "يحكي عن خبرته في البرازيل ويكتب أنه اجتماعي وبشوش وموثوق."
+        },
+        {
+          "no": "Han avslutter med: «Jeg ser fram til å høre fra dere og kommer gjerne på intervju.»",
+          "ar": "ويختم بـ: «أتطلّع إلى سماع ردّكم، ويسعدني أن أحضر مقابلة.»"
+        }
+      ],
+      "vocab": [
+        {
+          "no": "en stilling",
+          "ar": "وظيفة، منصب",
+          "emoji": "💼",
+          "pos": "subst. m",
+          "forms": "en stilling – stillingen – stillinger",
+          "ex": "Jeg søker på stillingen som lærer.",
+          "ex_ar": "أتقدم لوظيفة معلم.",
+          "img": ""
+        },
+        {
+          "no": "en søknad",
+          "ar": "طلب (توظيف)",
+          "emoji": "✉️",
+          "pos": "subst. m",
+          "forms": "en søknad – søknaden – søknader",
+          "ex": "Jeg sendte søknaden i går.",
+          "ex_ar": "أرسلت الطلب أمس.",
+          "img": ""
+        },
+        {
+          "no": "en annonse",
+          "ar": "إعلان",
+          "emoji": "📰",
+          "pos": "subst. m",
+          "forms": "en annonse – annonsen – annonser",
+          "ex": "Jeg så annonsen på finn.no.",
+          "ex_ar": "رأيت الإعلان في finn.no.",
+          "img": ""
+        },
+        {
+          "no": "en kundebehandling",
+          "ar": "خدمة العملاء",
+          "emoji": "🛍️",
+          "pos": "subst. m",
+          "forms": "",
+          "ex": "Jeg har erfaring med kundebehandling.",
+          "ex_ar": "لدي خبرة في خدمة العملاء.",
+          "img": ""
+        },
+        {
+          "no": "et arbeidsmiljø",
+          "ar": "بيئة العمل",
+          "emoji": "🏢",
+          "pos": "subst. n",
+          "forms": "et arbeidsmiljø – -miljøet",
+          "ex": "Vi har et godt arbeidsmiljø.",
+          "ex_ar": "لدينا بيئة عمل جيدة.",
+          "img": ""
+        },
+        {
+          "no": "et vedlegg",
+          "ar": "مرفق",
+          "emoji": "📎",
+          "pos": "subst. n",
+          "forms": "et vedlegg – vedlegget – vedlegg",
+          "ex": "Vedlegg: CV og attester.",
+          "ex_ar": "المرفقات: السيرة وشهادات الخبرة.",
+          "img": ""
+        },
+        {
+          "no": "målrettet",
+          "ar": "هادف، يعرف هدفه",
+          "emoji": "🎯",
+          "pos": "adj.",
+          "forms": "målrettet – målrettede",
+          "ex": "Hun jobber målrettet.",
+          "ex_ar": "تعمل بشكل هادف.",
+          "img": ""
+        },
+        {
+          "no": "en tiltredelse",
+          "ar": "بدء العمل في الوظيفة",
+          "emoji": "🚪",
+          "pos": "subst. m",
+          "forms": "",
+          "ex": "Tiltredelse snarest.",
+          "ex_ar": "بدء العمل في أقرب وقت.",
+          "img": ""
+        }
+      ],
+      "expressions": [
+        {
+          "no": "Jeg viser til annonsen …",
+          "ar": "أشير إلى الإعلان…"
+        },
+        {
+          "no": "og søker med dette på stillingen som …",
+          "ar": "وأتقدم بهذا لوظيفة…"
+        },
+        {
+          "no": "Jeg stiller gjerne til intervju.",
+          "ar": "يسعدني الحضور لمقابلة."
+        },
+        {
+          "no": "Med vennlig hilsen",
+          "ar": "مع أطيب التحيات"
+        }
+      ],
+      "exercises": [
+        {
+          "type": "mcq",
+          "q": "Hvor stor er stillingen hos Sporty?",
+          "q_ar": "ما نسبة الوظيفة؟",
+          "options": [
+            "75 %",
+            "100 %",
+            "50 %",
+            "20 %"
+          ],
+          "answer": "75 %",
+          "explain_ar": "75% stilling.",
+          "tag": "reading"
+        },
+        {
+          "type": "mcq",
+          "q": "Hvordan begynner man ofte en jobbsøknad?",
+          "q_ar": "كيف يبدأ طلب التوظيف عادة؟",
+          "options": [
+            "Jeg viser til annonsen …",
+            "Hei, jeg heter …",
+            "Kjære venn …",
+            "Hva skjer?"
+          ],
+          "answer": "Jeg viser til annonsen …",
+          "explain_ar": "عبارة رسمية ثابتة.",
+          "tag": "expressions"
+        },
+        {
+          "type": "tf",
+          "q": "Gustavo har erfaring med vareutstilling.",
+          "q_ar": "صح أم خطأ؟",
+          "options": [
+            "Riktig",
+            "Galt"
+          ],
+          "answer": "Riktig",
+          "explain_ar": "«salg og utstilling av varer».",
+          "tag": "reading"
+        },
+        {
+          "type": "fill",
+          "q": "Jeg søker med dette ___ stillingen som butikkmedarbeider.",
+          "q_ar": "حرف الجر",
+          "answer": "på",
+          "explain_ar": "søke på en stilling.",
+          "tag": "preposition"
+        },
+        {
+          "type": "open",
+          "q": "Skriv avslutningen på en jobbsøknad (2–3 setninger).",
+          "q_ar": "اكتب خاتمة طلب توظيف (2–3 جمل).",
+          "answer": "",
+          "reference": "Jeg mener at jeg er den rette personen til denne jobben. Jeg håper på et positivt svar og stiller gjerne til intervju. Med vennlig hilsen Ali Hassan",
+          "keywords": [
+            "håper",
+            "intervju",
+            "vennlig hilsen"
+          ],
+          "explain_ar": "عبارات الختام الرسمية.",
+          "tag": "expressions"
+        }
+      ],
+      "speaking": [
+        {
+          "no": "Hvordan leter du etter ledige stillinger?",
+          "ar": "كيف تبحث عن الوظائف الشاغرة؟"
+        },
+        {
+          "no": "Hvorfor passer denne jobben for Gustavo?",
+          "ar": "لماذا تناسب هذه الوظيفة غوستافو؟"
+        }
+      ]
+    },
+    {
+      "id": "7.4",
+      "title": "På jobbintervju",
+      "title_ar": "في المقابلة الوظيفية",
+      "page": 100,
+      "pageEnd": 102,
+      "emoji": "🤝",
+      "summary_ar": "غوستافو متوتر في المقابلة. يقدّم نفسه، يتحدث عن صفاته (منفتح وعلاقته جيدة بالزبائن)، ونقطة ضعفه (متحمس زيادة أحياناً). يسأله المدير عن شهادة اللغة. يخرج بمشاعر مختلطة. ثم نصائح للطلب والمقابلة.",
+      "goals_ar": [
+        "الإجابة عن أسئلة المقابلة الشائعة",
+        "الأسئلة غير المباشرة",
+        "نصائح ثقافية للمقابلة في النرويج"
+      ],
+      "text": [
+        {
+          "no": "Gustavo er spent og litt nervøs. Han håndhilser på sjefen og prøver å puste rolig.",
+          "ar": "غوستافو متحمس ومتوتر قليلاً. يصافح المدير ويحاول التنفس بهدوء."
+        },
+        {
+          "no": "Sjefen ber ham fortelle kort om seg selv. Gustavo forteller at han har erfaring fra en sportsbutikk.",
+          "ar": "يطلب منه المدير أن يتحدث باختصار عن نفسه. يخبره غوستافو أن لديه خبرة من متجر رياضي."
+        },
+        {
+          "no": "Han forteller at han er sosial og kommer godt overens med kunder og kolleger.",
+          "ar": "يقول إنه اجتماعي ويتفاهم جيداً مع الزبائن والزملاء."
+        },
+        {
+          "no": "En svak side er at han noen ganger er for ivrig og gjør ting for raskt.",
+          "ar": "نقطة ضعفه أنه أحياناً متحمس جداً ويقوم بالأشياء بسرعة كبيرة."
+        },
+        {
+          "no": "Sjefen spør hvorfor de skal ansette akkurat ham. Han svarer at han er effektiv, blid og fleksibel.",
+          "ar": "يسأله المدير لماذا يجب أن يوظفوه هو بالذات. يجيب أنه فعّال وبشوش ومرن."
+        },
+        {
+          "no": "Gustavo går hjem med blandede følelser. Han lurer på om han gjorde et godt inntrykk.",
+          "ar": "يعود غوستافو إلى البيت بمشاعر مختلطة. يتساءل إن كان قد ترك انطباعاً جيداً."
+        },
+        {
+          "no": "Tips: Kom i god tid, ha et fast håndtrykk, se på den du snakker med, og slå av mobilen!",
+          "ar": "نصائح: احضر مبكراً، صافح بقوة، انظر إلى من تتحدث معه، وأطفئ هاتفك!"
+        }
+      ],
+      "vocab": [
+        {
+          "no": "et jobbintervju",
+          "ar": "مقابلة عمل",
+          "emoji": "🎙️",
+          "pos": "subst. n",
+          "forms": "et jobbintervju – -intervjuet – -intervjuer",
+          "ex": "Jeg har jobbintervju i morgen.",
+          "ex_ar": "لدي مقابلة عمل غداً.",
+          "img": "job interview"
+        },
+        {
+          "no": "å håndhilse",
+          "ar": "يصافح",
+          "emoji": "🤝",
+          "pos": "verb",
+          "forms": "håndhilser – håndhilste",
+          "ex": "Vi håndhilste på hverandre.",
+          "ex_ar": "تصافحنا.",
+          "img": "handshake"
+        },
+        {
+          "no": "spent",
+          "ar": "متحمس ومتوتر (في انتظار شيء)",
+          "emoji": "😬",
+          "pos": "adj.",
+          "forms": "spent – spente",
+          "ex": "Jeg er spent på svaret.",
+          "ex_ar": "أنا متشوق ومتوتر لمعرفة الجواب.",
+          "img": ""
+        },
+        {
+          "no": "ivrig",
+          "ar": "متحمّس جداً",
+          "emoji": "⚡",
+          "pos": "adj.",
+          "forms": "ivrig – ivrige",
+          "ex": "Han er ivrig etter å begynne.",
+          "ex_ar": "هو متحمس للبدء.",
+          "img": ""
+        },
+        {
+          "no": "å ansette",
+          "ar": "يوظّف",
+          "emoji": "✍️",
+          "pos": "verb",
+          "forms": "ansetter – ansatte – har ansatt",
+          "ex": "De ansatte ham i går.",
+          "ex_ar": "وظفوه أمس.",
+          "img": ""
+        },
+        {
+          "no": "blid",
+          "ar": "بشوش",
+          "emoji": "😊",
+          "pos": "adj.",
+          "forms": "blid – blidt – blide",
+          "ex": "Hun er alltid blid.",
+          "ex_ar": "هي دائماً بشوشة.",
+          "img": ""
+        },
+        {
+          "no": "et håndtrykk",
+          "ar": "مصافحة",
+          "emoji": "✋",
+          "pos": "subst. n",
+          "forms": "et håndtrykk – håndtrykket",
+          "ex": "Et fast håndtrykk er viktig.",
+          "ex_ar": "المصافحة القوية مهمة.",
+          "img": ""
+        },
+        {
+          "no": "en øyekontakt",
+          "ar": "تواصل بالعين",
+          "emoji": "👁️",
+          "pos": "subst. m",
+          "forms": "",
+          "ex": "Ha god øyekontakt.",
+          "ex_ar": "حافظ على تواصل جيد بالعين.",
+          "img": ""
+        }
+      ],
+      "expressions": [
+        {
+          "no": "å ha en god tone med",
+          "ar": "علاقته جيدة بـ"
+        },
+        {
+          "no": "å tenke seg om to ganger",
+          "ar": "يفكر مرتين"
+        },
+        {
+          "no": "å ta i et tak",
+          "ar": "يشمّر عن ساعديه (يعمل بجد)"
+        },
+        {
+          "no": "å ha blandede følelser",
+          "ar": "لديه مشاعر مختلطة"
+        }
+      ],
+      "exercises": [
+        {
+          "type": "mcq",
+          "q": "Hva er Gustavos svake side?",
+          "q_ar": "ما نقطة ضعف غوستافو؟",
+          "options": [
+            "Han er for ivrig",
+            "Han er sjenert",
+            "Han kommer for sent",
+            "Han er lat"
+          ],
+          "answer": "Han er for ivrig",
+          "explain_ar": "«litt for ivrig».",
+          "tag": "reading"
+        },
+        {
+          "type": "mcq",
+          "q": "Sjefen spør hvorfor ___ ansette akkurat ham.",
+          "q_ar": "لماذا يجب أن يوظفوه",
+          "options": [
+            "de skal",
+            "skal de",
+            "de skal ikke",
+            "skal"
+          ],
+          "answer": "de skal",
+          "explain_ar": "سؤال غير مباشر: فاعل + فعل.",
+          "tag": "indirect_question"
+        },
+        {
+          "type": "mcq",
+          "q": "Han lurer på ___ han gjorde et godt inntrykk.",
+          "q_ar": "إن كان",
+          "options": [
+            "om",
+            "hvis",
+            "at",
+            "hva"
+          ],
+          "answer": "om",
+          "explain_ar": "نعم/لا ← om.",
+          "tag": "indirect_question"
+        },
+        {
+          "type": "tf",
+          "q": "Det er lurt å komme fem minutter før tida til intervjuet.",
+          "q_ar": "صح أم خطأ؟",
+          "options": [
+            "Riktig",
+            "Galt"
+          ],
+          "answer": "Riktig",
+          "explain_ar": "«Kom i god tid».",
+          "tag": "reading"
+        },
+        {
+          "type": "fill",
+          "q": "«Hvor lenge har du bodd i Norge?» → Sjefen spør hvor lenge jeg ___ ___ i Norge.",
+          "q_ar": "حوّل إلى غير مباشر",
+          "answer": "har bodd",
+          "explain_ar": "فاعل + har bodd.",
+          "tag": "indirect_question"
+        },
+        {
+          "type": "open",
+          "q": "Svar på intervjuspørsmålet: «Hvorfor skal vi ansette akkurat deg?»",
+          "q_ar": "أجب عن سؤال المقابلة: «لماذا يجب أن نوظفك أنت بالذات؟»",
+          "answer": "",
+          "reference": "Hvis dere ansetter meg, får dere en pålitelig og effektiv medarbeider. Jeg har erfaring fra lignende jobber, og jeg lærer fort.",
+          "keywords": [
+            "hvis dere|dere får",
+            "erfaring",
+            "pålitelig|effektiv|fleksibel|blid|lærer fort"
+          ],
+          "explain_ar": "Hvis dere ansetter meg, får dere… (قلب بعد الشرط).",
+          "tag": "reading"
+        }
+      ],
+      "speaking": [
+        {
+          "no": "Fortell kort om deg selv – som på et jobbintervju.",
+          "ar": "تحدث باختصار عن نفسك كما في مقابلة عمل."
+        },
+        {
+          "no": "Hvordan er jobbintervjuer i hjemlandet ditt?",
+          "ar": "كيف تكون مقابلات العمل في بلدك؟"
+        }
+      ]
+    }
+  ]
+}

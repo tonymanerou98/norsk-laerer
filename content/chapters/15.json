@@ -1,0 +1,165 @@
+{"no":15,"title":"Kultur","title_ar":"الثقافة","pages":[206,220],"emoji":"🎭","theme_ar":"ما هي الثقافة، الهوية المزدوجة، الرومانسية الوطنية والحكايات الشعبية، التزلج في الثقافة النرويجية، نرويجيون مشهورون، والثقة في المجتمع.","grammar":["participle"],
+"lessons":[
+{"id":"15.1","title":"Hva er kultur?","title_ar":"ما هي الثقافة؟","page":206,"pageEnd":209,"emoji":"🌐","summary_ar":"الثقافة مكتسبة: لغة وعادات وقيم وفن. لا نولد بها بل نتعلمها. كثير من الشباب لديهم «هوية بشرطة» (نرويجي-صومالي مثلاً). قصيدة الشاعرة سمية جيردي علي عن الانتماء.","goals_ar":["مناقشة مفهوم مجرد","مفردات الهوية والانتماء","اسم الفاعل كصفة: en voksende gruppe"],
+"text":[
+{"no":"Kultur er alt vi lærer av andre mennesker: språk, mat, skikker, verdier og kunst.","ar":"الثقافة هي كل ما نتعلمه من الآخرين: اللغة والطعام والعادات والقيم والفن."},
+{"no":"Vi blir ikke født med en kultur. Vi lærer den gjennom familien, skolen og samfunnet.","ar":"لا نولد بثقافة، بل نتعلمها عبر العائلة والمدرسة والمجتمع."},
+{"no":"Kultur forandrer seg hele tida, særlig når mennesker fra ulike land møtes.","ar":"الثقافة تتغير باستمرار، خاصة عندما يلتقي أناس من بلدان مختلفة."},
+{"no":"Mange unge i Norge har en bindestreksidentitet, for eksempel norsk-somalisk eller norsk-pakistansk.","ar":"كثير من الشباب في النرويج لديهم «هوية بشرطة»، مثل نرويجي-صومالي أو نرويجي-باكستاني."},
+{"no":"De føler seg hjemme i to kulturer, men noen ganger føler de at de ikke hører helt til noen av dem.","ar":"يشعرون بالانتماء إلى ثقافتين، لكن أحياناً يشعرون أنهم لا ينتمون تماماً لأي منهما."},
+{"no":"Poeten Sumaya Jirde Ali skriver om nettopp denne følelsen.","ar":"الشاعرة سمية جيردي علي تكتب عن هذا الشعور بالضبط."},
+{"no":"En voksende gruppe nordmenn har røtter i mange land, og det gjør den norske kulturen rikere.","ar":"مجموعة متزايدة من النرويجيين لهم جذور في بلدان كثيرة، وهذا يجعل الثقافة النرويجية أغنى."}],
+"vocab":[
+{"no":"en kultur","ar":"ثقافة","emoji":"🎭","pos":"subst. m","forms":"en kultur – -en – -er","ex":"Norsk kultur er spennende.","ex_ar":"الثقافة النرويجية مثيرة.","img":""},
+{"no":"en skikk","ar":"عادة، عُرف","emoji":"🤝","pos":"subst. m","forms":"en skikk – -en – -er","ex":"Det er skikk å ta av skoene.","ex_ar":"من العادة خلع الحذاء.","img":""},
+{"no":"en verdi","ar":"قيمة","emoji":"💎","pos":"subst. m","forms":"en verdi – -en – -er","ex":"Felles verdier er viktige.","ex_ar":"القيم المشتركة مهمة.","img":""},
+{"no":"en identitet","ar":"هوية","emoji":"🪪","pos":"subst. m","forms":"en identitet – -en – -er","ex":"Språket er en del av identiteten.","ex_ar":"اللغة جزء من الهوية.","img":""},
+{"no":"å høre til","ar":"ينتمي","emoji":"🏠","pos":"verb","forms":"hører – hørte til","ex":"Jeg føler at jeg hører til her.","ex_ar":"أشعر أنني أنتمي إلى هنا.","img":""},
+{"no":"ei rot / røtter","ar":"جذر / جذور","emoji":"🌳","pos":"subst. f","forms":"ei rot – rota – røtter","ex":"Hun har røtter i Somalia.","ex_ar":"لها جذور في الصومال.","img":""},
+{"no":"voksende","ar":"متزايد، نامٍ","emoji":"📈","pos":"pres. part.","forms":"voksende (uendret)","ex":"et voksende problem","ex_ar":"مشكلة متزايدة","img":""},
+{"no":"en poet","ar":"شاعر","emoji":"🖋️","pos":"subst. m","forms":"en poet – -en – -er","ex":"Hun er en ung poet.","ex_ar":"هي شاعرة شابة.","img":""}],
+"expressions":[
+{"no":"å føle seg hjemme","ar":"يشعر بأنه في بيته"},
+{"no":"hele tida","ar":"طوال الوقت"},
+{"no":"nettopp","ar":"بالضبط، تماماً"}],
+"exercises":[
+{"type":"mcq","q":"Hva er en bindestreksidentitet?","q_ar":"ما هي «الهوية بشرطة»؟","options":["å høre til to kulturer, f.eks. norsk-somalisk","å ha to pass","å snakke tre språk","å bo i to byer"],"answer":"å høre til to kulturer, f.eks. norsk-somalisk","explain_ar":"bindestrek = الشرطة (-).","tag":"vocabulary"},
+{"type":"tf","q":"Vi blir født med en kultur.","q_ar":"نولد بثقافة.","answer":"Galt","explain_ar":"الثقافة مكتسبة.","tag":"reading"},
+{"type":"fill","q":"Det er en ___ gruppe. (vokse – presens partisipp)","q_ar":"إنها مجموعة متزايدة.","answer":"voksende","explain_ar":"اسم الفاعل = المصدر + nde: vokse → voksende. لا يتغير.","tag":"participle"},
+{"type":"fill","q":"Jeg føler at jeg hører ___ her.","q_ar":"أشعر أنني أنتمي إلى هنا.","answer":"til","explain_ar":"høre til = ينتمي.","tag":"preposition"},
+{"type":"order","q":"Lag en setning: (en del av / Språket / identiteten / er)","q_ar":"اللغة جزء من الهوية.","options":["Språket","er","en del av","identiteten"],"answer":"Språket er en del av identiteten","explain_ar":"جملة رئيسية بسيطة.","tag":"word_order"},
+{"type":"open","q":"Hva betyr kultur for deg? Skriv 4 setninger.","q_ar":"ماذا تعني الثقافة بالنسبة لك؟","answer":"","reference":"For meg er kultur språk, mat og tradisjoner. Jeg har med meg kulturen fra hjemlandet mitt. Samtidig har jeg lært mye om norsk kultur. Jeg føler at jeg hører til begge steder.","keywords":["kultur","språk|mat|tradisjon|musikk|verdier","hjemland|norsk|Norge"],"explain_ar":"استعمل For meg er … وSamtidig.","tag":"connectors"}],
+"speaking":[
+{"no":"Kultur er noe vi lærer, ikke noe vi blir født med.","ar":"الثقافة شيء نتعلمه، لا شيء نولد به."},
+{"no":"Jeg føler meg hjemme i to kulturer.","ar":"أشعر بالانتماء إلى ثقافتين."}]},
+
+{"id":"15.2","title":"Natur, folkediktning og folkemusikk","title_ar":"الطبيعة والأدب الشعبي والموسيقى الشعبية","page":210,"pageEnd":211,"emoji":"🏔️","summary_ar":"في القرن التاسع عشر جمع أسبيورنسن ومو الحكايات الشعبية ضمن الرومانسية الوطنية. حكايات مشهورة: «التيوس الثلاثة» و«أسكيلادن» الأخ الأصغر الذكي. والحكايات تنتهي بـ«Snipp, snapp, snute, så er eventyret ute».","goals_ar":["قراءة حكاية شعبية","الماضي في السرد القصصي","اسم الفاعل: gående, syngende"],
+"text":[
+{"no":"På 1800-tallet ville mange vise hva som var typisk norsk. Det kalles nasjonalromantikken.","ar":"في القرن التاسع عشر أراد كثيرون إظهار ما هو نرويجي أصيل. يسمى ذلك الرومانسية الوطنية."},
+{"no":"Asbjørnsen og Moe reiste rundt og samlet folkeeventyr som folk hadde fortalt i generasjoner.","ar":"تجوّل أسبيورنسن ومو وجمعا الحكايات الشعبية التي رواها الناس عبر الأجيال."},
+{"no":"I «De tre bukkene Bruse» skal tre geitebukker over en bro, men under broen bor et troll.","ar":"في «التيوس الثلاثة برووسه» يريد ثلاثة تيوس عبور جسر، لكن تحت الجسر يسكن غول."},
+{"no":"Den største bukken stanger trollet ut i elva.","ar":"أكبر التيوس ينطح الغول فيُسقطه في النهر."},
+{"no":"Askeladden er den yngste broren. Alle tror han er dum, men han vinner prinsessa og halve kongeriket.","ar":"أسكيلادن هو الأخ الأصغر. الجميع يظنه غبياً، لكنه يفوز بالأميرة ونصف المملكة."},
+{"no":"Eventyrene slutter ofte med: «Snipp, snapp, snute, så er eventyret ute.»","ar":"تنتهي الحكايات غالباً بـ: «سنيب، سناب، سنوته، وهكذا انتهت الحكاية.»"},
+{"no":"Folkemusikk med hardingfele ble også populær i denne tida.","ar":"الموسيقى الشعبية بكمان هاردانغر صارت أيضاً شائعة في هذا الزمن."}],
+"vocab":[
+{"no":"et eventyr","ar":"حكاية خرافية","emoji":"🧚","pos":"subst. n","forms":"et eventyr – -et – eventyr","ex":"Mormor fortalte eventyr.","ex_ar":"كانت الجدة تحكي الحكايات.","img":"fairy tale"},
+{"no":"et troll","ar":"غول (ترول)","emoji":"👹","pos":"subst. n","forms":"et troll – trollet – troll","ex":"Trollet bodde under broen.","ex_ar":"سكن الغول تحت الجسر.","img":"troll"},
+{"no":"en bukk","ar":"تيس","emoji":"🐐","pos":"subst. m","forms":"en bukk – -en – -er","ex":"De tre bukkene Bruse.","ex_ar":"التيوس الثلاثة برووسه.","img":"goat"},
+{"no":"ei bru / en bro","ar":"جسر","emoji":"🌉","pos":"subst.","forms":"brua / broen","ex":"De gikk over brua.","ex_ar":"عبروا الجسر.","img":""},
+{"no":"å samle","ar":"يجمع","emoji":"🧺","pos":"verb","forms":"samler – samlet","ex":"De samlet eventyr.","ex_ar":"جمعوا الحكايات.","img":""},
+{"no":"ei prinsesse","ar":"أميرة","emoji":"👸","pos":"subst. f","forms":"ei prinsesse – prinsessa","ex":"Han giftet seg med prinsessa.","ex_ar":"تزوج الأميرة.","img":""},
+{"no":"ei hardingfele","ar":"كمان هاردانغر","emoji":"🎻","pos":"subst. f","forms":"hardingfele – -a","ex":"Han spiller hardingfele.","ex_ar":"يعزف على كمان هاردانغر.","img":"hardanger fiddle"},
+{"no":"typisk","ar":"نموذجي، معتاد","emoji":"🔖","pos":"adj.","forms":"typisk – typiske","ex":"Det er typisk norsk.","ex_ar":"هذا نرويجي نموذجي.","img":""}],
+"expressions":[
+{"no":"Snipp, snapp, snute, så er eventyret ute.","ar":"وهكذا انتهت الحكاية."},
+{"no":"Det var en gang …","ar":"كان يا ما كان …"},
+{"no":"halve kongeriket","ar":"نصف المملكة"}],
+"exercises":[
+{"type":"mcq","q":"Hvem samlet folkeeventyrene?","q_ar":"من جمع الحكايات الشعبية؟","options":["Asbjørnsen og Moe","Ibsen og Bjørnson","Wergeland og Grieg","Brødrene Grimm"],"answer":"Asbjørnsen og Moe","explain_ar":"في القرن التاسع عشر.","tag":"reading"},
+{"type":"tf","q":"Alle tror at Askeladden er veldig smart.","q_ar":"الجميع يظن أسكيلادن ذكياً.","answer":"Galt","explain_ar":"يظنونه غبياً، لكنه يفوز في النهاية.","tag":"reading"},
+{"type":"fill","q":"Han kom ___ inn i stua. (synge – presens partisipp)","q_ar":"دخل الغرفة مغنياً.","answer":"syngende","explain_ar":"اسم الفاعل يصف طريقة الحركة: kom syngende = جاء يغني.","tag":"participle"},
+{"type":"fill","q":"Trollet bodde ___ broen. (تحت)","q_ar":"سكن الغول تحت الجسر.","answer":"under","explain_ar":"under = تحت.","tag":"preposition"},
+{"type":"fill","q":"Det var ___ gang tre bukker. (كان يا ما كان)","q_ar":"بداية الحكاية.","answer":"en","explain_ar":"Det var en gang = كان يا ما كان.","tag":"expressions"},
+{"type":"open","q":"Gjenfortell et eventyr fra hjemlandet ditt (5 setninger, preteritum).","q_ar":"أعد سرد حكاية من بلدك.","answer":"","reference":"Det var en gang en fattig gutt. Han bodde med moren sin i en liten landsby. En dag fant han en magisk lampe. Han ønsket seg mat til hele landsbyen. Snipp, snapp, snute, så er eventyret ute.","keywords":["det var en gang","bodde|fant|gikk|kom|sa","en dag|til slutt"],"explain_ar":"ابدأ بـ Det var en gang واستعمل الماضي.","tag":"verb_tense"}],
+"speaking":[
+{"no":"Det var en gang tre bukker som skulle gå over en bro.","ar":"كان يا ما كان ثلاثة تيوس أرادت عبور جسر."},
+{"no":"Snipp, snapp, snute, så er eventyret ute.","ar":"وهكذا انتهت الحكاية."}]},
+
+{"id":"15.3","title":"Typisk norsk å være god på ski?","title_ar":"هل التزلج مهارة نرويجية نموذجية؟","page":212,"pageEnd":213,"emoji":"⛷️","summary_ar":"لاورا وصامويل يتحدثان عن التزلج. يقال إن النرويجيين «يولدون والزلاجات في أقدامهم»، والنرويج تفوز بميداليات كثيرة في الأولمبياد الشتوي. صامويل بدأ التزلج كبيراً وسقط كثيراً. والقاعدة: ble sittende / ble stående.","goals_ar":["الحوار العفوي","bli + اسم الفاعل: ble sittende","مفردات الرياضة الشتوية"],
+"text":[
+{"no":"Laura spør Samuel om han har prøvd å gå på ski.","ar":"تسأل لاورا صامويل إن كان قد جرّب التزلج."},
+{"no":"«Ja, i fjor», ler Samuel. «Jeg falt hele tida og ble liggende i snøen.»","ar":"«نعم، العام الماضي»، يضحك صامويل. «كنت أسقط طوال الوقت وبقيت مستلقياً في الثلج.»"},
+{"no":"Det sies at nordmenn er født med ski på beina.","ar":"يُقال إن النرويجيين يولدون والزلاجات في أقدامهم."},
+{"no":"Norge har vunnet flere medaljer i vinter-OL enn noe annet land.","ar":"فازت النرويج بميداليات في الأولمبياد الشتوي أكثر من أي بلد آخر."},
+{"no":"Men ikke alle nordmenn liker å gå på ski. Mange ble sittende inne foran tv-en og så på skirenn.","ar":"لكن ليس كل النرويجيين يحبون التزلج. كثيرون بقوا جالسين في البيت أمام التلفاز يشاهدون سباقات التزلج."},
+{"no":"Laura foreslår at de går en tur sammen i Nordmarka på søndag.","ar":"تقترح لاورا أن يذهبا في نزهة معاً في نوردماركا يوم الأحد."},
+{"no":"«Husk kvikklunsj og appelsin – det er typisk norsk på tur!»","ar":"«تذكّر شوكولاتة كفيكلونش والبرتقال – هذا نرويجي نموذجي في النزهات!»"}],
+"vocab":[
+{"no":"å gå på ski","ar":"يتزلج","emoji":"⛷️","pos":"uttrykk","forms":"går – gikk på ski","ex":"Vi går på ski i påsken.","ex_ar":"نتزلج في عيد الفصح.","img":"cross country skiing"},
+{"no":"en medalje","ar":"ميدالية","emoji":"🥇","pos":"subst. m","forms":"en medalje – -n – -r","ex":"Hun vant gullmedalje.","ex_ar":"فازت بالميدالية الذهبية.","img":"gold medal"},
+{"no":"OL","ar":"الألعاب الأولمبية","emoji":"🏅","pos":"forkortelse","forms":"De olympiske leker","ex":"vinter-OL i 1994","ex_ar":"الأولمبياد الشتوي عام 1994","img":"Olympic rings"},
+{"no":"et skirenn","ar":"سباق تزلج","emoji":"🎿","pos":"subst. n","forms":"et skirenn – -et","ex":"Vi så på skirenn.","ex_ar":"شاهدنا سباق التزلج.","img":""},
+{"no":"å falle","ar":"يسقط","emoji":"🤕","pos":"verb","forms":"faller – falt – har falt","ex":"Jeg falt i snøen.","ex_ar":"سقطت في الثلج.","img":""},
+{"no":"en snø","ar":"ثلج","emoji":"❄️","pos":"subst. m","forms":"snø – snøen","ex":"Det er mye snø i år.","ex_ar":"الثلج كثير هذا العام.","img":"snow"},
+{"no":"ei løype","ar":"مسار تزلج","emoji":"🛤️","pos":"subst. f","forms":"ei løype – løypa","ex":"Løypene er fine i dag.","ex_ar":"المسارات جيدة اليوم.","img":"ski trail"}],
+"expressions":[
+{"no":"født med ski på beina","ar":"وُلد والزلاجات في قدميه"},
+{"no":"Det sies at …","ar":"يُقال إن …"},
+{"no":"Ut på tur, aldri sur!","ar":"اخرج في نزهة، ولن تكون متجهماً أبداً!"}],
+"exercises":[
+{"type":"fill","q":"Han falt og ble ___ i snøen. (ligge – presens partisipp)","q_ar":"سقط وبقي مستلقياً.","answer":"liggende","explain_ar":"bli + liggende/sittende/stående = يبقى في الوضع.","tag":"participle"},
+{"type":"fill","q":"Vi ble ___ i timevis og pratet. (sitte)","q_ar":"بقينا جالسين لساعات.","answer":"sittende","explain_ar":"ble sittende = بقي جالساً.","tag":"participle"},
+{"type":"mcq","q":"Hva betyr «født med ski på beina»?","q_ar":"معنى التعبير؟","options":["veldig flink på ski fra liten","født om vinteren","har lange bein","liker ikke ski"],"answer":"veldig flink på ski fra liten","explain_ar":"مبالغة لوصف مهارة النرويجيين.","tag":"expressions"},
+{"type":"tf","q":"Alle nordmenn liker å gå på ski.","q_ar":"كل النرويجيين يحبون التزلج.","answer":"Galt","explain_ar":"ikke alle.","tag":"reading"},
+{"type":"fill","q":"Det ___ at nordmenn er født med ski. (si – s-passiv)","q_ar":"يُقال إن...","answer":"sies","explain_ar":"Det sies at = يُقال إن.","tag":"passive"},
+{"type":"translate","q":"بقينا واقفين في الحافلة.","q_ar":"ترجم.","answer":"Vi ble stående på bussen","accept":["Vi ble stående i bussen"],"explain_ar":"bli stående = يبقى واقفاً.","tag":"participle"}],
+"speaking":[
+{"no":"Det sies at nordmenn er født med ski på beina.","ar":"يُقال إن النرويجيين يولدون والزلاجات في أقدامهم."},
+{"no":"Ut på tur, aldri sur!","ar":"اخرج في نزهة، ولن تكون متجهماً أبداً!"}]},
+
+{"id":"15.4","title":"Kjente nordmenn","title_ar":"نرويجيون مشهورون","page":214,"pageEnd":215,"emoji":"⭐","summary_ar":"كاميلا كوليت (1813–1895) كتبت «بنات المحافظ» وناضلت من أجل حقوق المرأة. ثور هايردال عبر المحيط الهادئ على طوف كون-تيكي عام 1947 (8000 كم) وفاز فيلمه بالأوسكار. وآخرون: إبسن، مونك، غريغ، نانسن.","goals_ar":["قراءة سيرة مختصرة","الأعوام والإنجازات","الصفات والمقارنة"],
+"text":[
+{"no":"Camilla Collett levde fra 1813 til 1895 og regnes som Norges første kvinnesaksforkjemper.","ar":"عاشت كاميلا كوليت من 1813 إلى 1895 وتُعتبر أول مناصرة لحقوق المرأة في النرويج."},
+{"no":"I romanen «Amtmandens Døtre» kritiserte hun at unge kvinner ikke fikk velge hvem de skulle gifte seg med.","ar":"في رواية «بنات المحافظ» انتقدت أن الشابات لم يكن يُسمح لهن باختيار من يتزوجن."},
+{"no":"Thor Heyerdahl ville vise at folk fra Sør-Amerika kunne ha seilt til Polynesia.","ar":"أراد ثور هايردال أن يُثبت أن أناساً من أمريكا الجنوبية ربما أبحروا إلى بولينيزيا."},
+{"no":"I 1947 seilte han og fem andre over Stillehavet på flåten Kon-Tiki, rundt 8000 kilometer.","ar":"في 1947 أبحر هو وخمسة آخرون عبر المحيط الهادئ على طوف كون-تيكي، نحو 8000 كيلومتر."},
+{"no":"Filmen om ferden vant en Oscar.","ar":"فاز الفيلم عن الرحلة بجائزة الأوسكار."},
+{"no":"Andre kjente nordmenn er Henrik Ibsen, Edvard Munch, Edvard Grieg og Fridtjof Nansen.","ar":"من النرويجيين المشهورين الآخرين: هنريك إبسن، إدفارد مونك، إدفارد غريغ، وفريتيوف نانسن."},
+{"no":"Nansen fikk Nobels fredspris for arbeidet sitt med flyktninger.","ar":"حصل نانسن على جائزة نوبل للسلام لعمله مع اللاجئين."}],
+"vocab":[
+{"no":"en forkjemper","ar":"مناضل، مناصر","emoji":"🛡️","pos":"subst. m","forms":"en forkjemper – -en – -e","ex":"Hun var en forkjemper for likestilling.","ex_ar":"كانت مناصرة للمساواة.","img":""},
+{"no":"å regnes som","ar":"يُعتبر","emoji":"🏷️","pos":"verb (s-passiv)","forms":"regnes – ble regnet","ex":"Han regnes som en stor kunstner.","ex_ar":"يُعتبر فناناً كبيراً.","img":""},
+{"no":"en flåte","ar":"طوف","emoji":"🛶","pos":"subst. m","forms":"en flåte – -n – -r","ex":"De bygde en flåte.","ex_ar":"بنوا طوفاً.","img":"Kon-Tiki raft"},
+{"no":"en ferd","ar":"رحلة (استكشافية)","emoji":"🧭","pos":"subst. m","forms":"en ferd – -en – -er","ex":"Ferden tok 101 dager.","ex_ar":"استغرقت الرحلة 101 يوم.","img":""},
+{"no":"Stillehavet","ar":"المحيط الهادئ","emoji":"🌊","pos":"egennavn","forms":"","ex":"De krysset Stillehavet.","ex_ar":"عبروا المحيط الهادئ.","img":"Pacific Ocean"},
+{"no":"en kunstner","ar":"فنان","emoji":"🎨","pos":"subst. m","forms":"en kunstner – -en – -e","ex":"Munch var en kunstner.","ex_ar":"كان مونك فناناً.","img":"The Scream Munch"},
+{"no":"en flyktning","ar":"لاجئ","emoji":"🧳","pos":"subst. m","forms":"en flyktning – -en – -er","ex":"Nansen hjalp flyktninger.","ex_ar":"ساعد نانسن اللاجئين.","img":""}],
+"expressions":[
+{"no":"å vinne en Oscar","ar":"يفوز بالأوسكار"},
+{"no":"for arbeidet sitt med","ar":"لعمله في"},
+{"no":"å sette spor etter seg","ar":"يترك أثراً"}],
+"exercises":[
+{"type":"mcq","q":"Hvor langt seilte Kon-Tiki?","q_ar":"كم أبحر كون-تيكي؟","options":["ca. 8000 km","800 km","80 000 km","1947 km"],"answer":"ca. 8000 km","explain_ar":"1947 هو العام.","tag":"reading"},
+{"type":"match","q":"Koble personen med det de er kjent for.","q_ar":"صِل الشخص بما اشتهر به.","pairs":[{"no":"Camilla Collett","ar":"حقوق المرأة"},{"no":"Thor Heyerdahl","ar":"طوف كون-تيكي"},{"no":"Edvard Munch","ar":"لوحة الصرخة"},{"no":"Fridtjof Nansen","ar":"مساعدة اللاجئين"}],"answer":"","explain_ar":"شخصيات نرويجية.","tag":"reading"},
+{"type":"fill","q":"Hun ___ som Norges første kvinnesaksforkjemper. (regne – s-passiv)","q_ar":"تُعتبر أول مناصرة...","answer":"regnes","explain_ar":"regnes som = يُعتبر.","tag":"passive"},
+{"type":"tf","q":"Filmen om Kon-Tiki vant en Oscar.","q_ar":"فاز فيلم كون-تيكي بالأوسكار.","answer":"Riktig","explain_ar":"vant en Oscar.","tag":"reading"},
+{"type":"fill","q":"De seilte ___ Stillehavet. (عبر)","q_ar":"أبحروا عبر المحيط.","answer":"over","explain_ar":"over = عبر/فوق.","tag":"preposition"},
+{"type":"open","q":"Skriv om en kjent person fra hjemlandet ditt (4–5 setninger).","q_ar":"اكتب عن شخص مشهور من بلدك.","answer":"","reference":"En kjent person fra hjemlandet mitt er Naguib Mahfouz. Han ble født i 1911 og var forfatter. Han skrev mange romaner om livet i Kairo. I 1988 fikk han Nobelprisen i litteratur.","keywords":["ble født|levde","var|skrev|fikk|vant","kjent|berømt"],"explain_ar":"سيرة: الولادة + المهنة + الإنجاز + الجائزة.","tag":"verb_tense"}],
+"speaking":[
+{"no":"Thor Heyerdahl seilte over Stillehavet på en flåte.","ar":"أبحر ثور هايردال عبر المحيط الهادئ على طوف."},
+{"no":"Hun regnes som Norges første kvinnesaksforkjemper.","ar":"تُعتبر أول مناصرة لحقوق المرأة في النرويج."}]},
+
+{"id":"15.5","title":"Å stole på folk du ikke kjenner","title_ar":"أن تثق بأناس لا تعرفهم","page":216,"pageEnd":220,"emoji":"🤝","summary_ar":"مقالة للأنثروبولوجي توماس هيلاند إريكسن: النرويج من أكثر المجتمعات ثقة في العالم. قصة في القطار: ترك مسافر جهاز الآيباد على المقعد وذهب إلى عربة المطعم، ولم يأخذه أحد. الثقة توفر المال والوقت لكنها تحتاج حماية.","goals_ar":["قراءة مقالة رأي (kronikk) B2","الحجة والمثال","اسم الفاعل وتعبيرات B2"],
+"text":[
+{"no":"Sosialantropologen Thomas Hylland Eriksen skriver at Norge er et av verdens mest tillitsfulle samfunn.","ar":"يكتب عالم الأنثروبولوجيا توماس هيلاند إريكسن أن النرويج من أكثر مجتمعات العالم ثقة."},
+{"no":"De fleste nordmenn stoler på naboer, politiet og myndighetene – og på folk de ikke kjenner.","ar":"معظم النرويجيين يثقون بالجيران والشرطة والسلطات – وبأناس لا يعرفونهم."},
+{"no":"På et tog så han en passasjer legge fra seg iPaden på setet og gå til kafévogna.","ar":"في قطار رأى مسافراً يترك جهاز الآيباد على المقعد ويذهب إلى عربة المقهى."},
+{"no":"Da passasjeren kom tilbake, lå iPaden der fortsatt. Ingen hadde rørt den.","ar":"عندما عاد المسافر كان الآيباد لا يزال هناك. لم يلمسه أحد."},
+{"no":"Tillit gjør hverdagen enklere og billigere: vi trenger færre kontroller og mindre byråkrati.","ar":"الثقة تجعل الحياة اليومية أسهل وأرخص: نحتاج رقابة أقل وبيروقراطية أقل."},
+{"no":"Men tillit er skjør. Den bygges opp sakte og kan rives ned raskt.","ar":"لكن الثقة هشّة. تُبنى ببطء ويمكن أن تُهدم بسرعة."},
+{"no":"Derfor er det viktig at nye innbyggere blir inkludert og føler seg som en del av fellesskapet.","ar":"لذلك من المهم أن يُدمج السكان الجدد ويشعروا بأنهم جزء من المجتمع."}],
+"vocab":[
+{"no":"en kronikk","ar":"مقالة رأي (لكاتب متخصص)","emoji":"📰","pos":"subst. m","forms":"en kronikk – -en – -er","ex":"Han skrev en kronikk i Aftenposten.","ex_ar":"كتب مقالة في Aftenposten.","img":""},
+{"no":"tillitsfull","ar":"واثق، كثير الثقة","emoji":"🤝","pos":"adj.","forms":"tillitsfull – tillitsfullt – tillitsfulle","ex":"Norge er et tillitsfullt samfunn.","ex_ar":"النرويج مجتمع واثق.","img":""},
+{"no":"en passasjer","ar":"مسافر، راكب","emoji":"🧳","pos":"subst. m","forms":"en passasjer – -en – -er","ex":"Toget hadde mange passasjerer.","ex_ar":"كان في القطار ركاب كثيرون.","img":"train passenger"},
+{"no":"å røre","ar":"يلمس","emoji":"✋","pos":"verb","forms":"rører – rørte","ex":"Ikke rør!","ex_ar":"لا تلمس!","img":""},
+{"no":"et byråkrati","ar":"بيروقراطية","emoji":"🗄️","pos":"subst. n","forms":"byråkrati – -et","ex":"Det er mye byråkrati.","ex_ar":"هناك بيروقراطية كثيرة.","img":""},
+{"no":"skjør","ar":"هش","emoji":"🥚","pos":"adj.","forms":"skjør – skjørt – skjøre","ex":"Glasset er skjørt.","ex_ar":"الزجاج هش.","img":""},
+{"no":"å inkludere","ar":"يدمج، يشمل","emoji":"🫶","pos":"verb","forms":"inkluderer – inkluderte","ex":"Alle skal inkluderes.","ex_ar":"يجب إشراك الجميع.","img":""},
+{"no":"å rive ned","ar":"يهدم","emoji":"🏚️","pos":"verb","forms":"river – rev – har revet ned","ex":"Huset ble revet ned.","ex_ar":"هُدم البيت.","img":""}],
+"expressions":[
+{"no":"å legge fra seg","ar":"يضع جانباً، يترك"},
+{"no":"en del av fellesskapet","ar":"جزء من المجتمع"},
+{"no":"Tillit kommer til fots og går til hest.","ar":"الثقة تأتي ماشية وتذهب راكبة. (تُبنى ببطء وتضيع بسرعة)"}],
+"exercises":[
+{"type":"mcq","q":"Hva skjedde med iPaden på toget?","q_ar":"ماذا حدث للآيباد؟","options":["Ingen rørte den","Den ble stjålet","Konduktøren tok den","Den falt på gulvet"],"answer":"Ingen rørte den","explain_ar":"مثال على الثقة.","tag":"reading"},
+{"type":"tf","q":"Ifølge teksten er tillit lett å bygge opp igjen.","q_ar":"الثقة سهلة إعادة البناء.","answer":"Galt","explain_ar":"تُبنى ببطء وتُهدم بسرعة.","tag":"reading"},
+{"type":"fill","q":"Tillit ___ opp sakte. (bygge – s-passiv)","q_ar":"تُبنى الثقة ببطء.","answer":"bygges","explain_ar":"bygges opp = تُبنى.","tag":"passive"},
+{"type":"mcq","q":"Hvorfor gjør tillit hverdagen billigere?","q_ar":"لماذا تجعل الثقة الحياة أرخص؟","options":["Vi trenger færre kontroller","Prisene er lavere","Skatten er lavere","Alle jobber gratis"],"answer":"Vi trenger færre kontroller","explain_ar":"رقابة وبيروقراطية أقل.","tag":"reading"},
+{"type":"fill","q":"Han så en passasjer legge ___ seg iPaden.","q_ar":"رآه يترك الآيباد.","answer":"fra","explain_ar":"legge fra seg = يضع جانباً.","tag":"preposition"},
+{"type":"open","q":"Stoler du på folk du ikke kjenner? Skriv en kort argumenterende tekst (5–6 setninger).","q_ar":"هل تثق بمن لا تعرفهم؟ اكتب نصاً حجاجياً قصيراً.","answer":"","reference":"Jeg stoler stort sett på folk jeg ikke kjenner. I Norge har jeg opplevd at folk leverer tilbake ting jeg har mistet. Dessuten gjør tillit livet enklere. Likevel må man være forsiktig på nettet. Tillit kommer til fots og går til hest. Derfor må vi ta vare på den.","keywords":["stoler|tillit","dessuten|likevel|derfor","opplevd|eksempel","mener|synes|jeg"],"explain_ar":"رأي + مثال من تجربتك + حجة إضافية + تحفظ + خلاصة.","tag":"connectors"}],
+"speaking":[
+{"no":"Tillit kommer til fots og går til hest.","ar":"الثقة تأتي ماشية وتذهب راكبة."},
+{"no":"Norge er et av verdens mest tillitsfulle samfunn.","ar":"النرويج من أكثر مجتمعات العالم ثقة."}]}
+]}

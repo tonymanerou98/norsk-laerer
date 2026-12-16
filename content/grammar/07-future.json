@@ -1,0 +1,30 @@
+{
+  "id": "future", "order": 7, "tag": "future", "level": "A2–B1", "chapter": 2, "bookPages": [32, 224],
+  "title": "Uttrykk for framtid", "title_ar": "التعبير عن المستقبل",
+  "intro_ar": "لا يوجد في النرويجية صيغة واحدة للمستقبل. نختار حسب المعنى: خطة (skal)، رغبة (vil)، توقّع (kommer til å)، أو المضارع مع ظرف زمان.",
+  "sections": [
+    {
+      "title": "Fire måter", "explain_ar": "skal + مصدر: خطة أو موعد متفق عليه. vil + مصدر: رغبة أو قرار. kommer til å + مصدر: توقّع أو تنبؤ (شيء سيحدث على الأرجح). المضارع + ظرف زمان: i morgen, neste uke.",
+      "alt_ar": "skal = «عندي خطة». vil = «أريد». kommer til å = «أتوقع أنه سيحدث». فكر في الفرق بين: «سأسافر غداً (حجزت التذكرة)» و«سيمطر غداً (توقّع)».",
+      "diagram": { "type": "table", "headers": ["form", "betydning", "eksempel"], "rows": [
+        ["skal + infinitiv", "plan / avtale", "Neste uke *skal* jeg begynne i praksis."], ["vil + infinitiv", "ønske", "Jeg *vil* jobbe som ingeniør."], ["kommer til å + infinitiv", "forventning", "Det *kommer til å* regne i morgen."], ["presens + tidsuttrykk", "fast plan", "Vi *reiser* til Bergen i morgen."]
+      ] },
+      "examples": [
+        { "no": "Om tre måneder *venter* vi vårt første barn.", "ar": "بعد ثلاثة أشهر ننتظر مولودنا الأول." },
+        { "no": "Neste gang *kommer* han *til å* gjøre akkurat det samme.", "ar": "في المرة القادمة سيفعل الشيء نفسه بالضبط." }
+      ]
+    }
+  ],
+  "common_errors": [
+    { "wrong": "Jeg kommer til jobbe.", "right": "Jeg kommer til å jobbe.", "why_ar": "kommer til å — لا تنسَ å." },
+    { "wrong": "Jeg vil reise i morgen (= jeg har billett).", "right": "Jeg skal reise i morgen.", "why_ar": "عند وجود خطة مؤكدة نستخدم skal." }
+  ],
+  "exercises": [
+    { "type": "mcq", "q": "Jeg har kjøpt billett. Jeg ___ reise til Tromsø på fredag.", "q_ar": "خطة مؤكدة", "options": ["skal", "kommer til å", "vil å", "ville"], "answer": "skal", "explain_ar": "خطة/موعد ← skal.", "tag": "future" },
+    { "type": "mcq", "q": "Se på skyene! Det ___ regne snart.", "q_ar": "توقّع", "options": ["kommer til å", "skal", "vil å", "kommer å"], "answer": "kommer til å", "explain_ar": "توقّع ← kommer til å.", "tag": "future" },
+    { "type": "fill", "q": "Prisene kommer til ___ øke neste år.", "q_ar": "أكمل", "answer": "å", "explain_ar": "kommer til å + مصدر.", "tag": "future" },
+    { "type": "mcq", "q": "Etter norskkurset ___ jeg gjerne studere sykepleie.", "q_ar": "رغبة", "options": ["vil", "kommer til å", "skal til", "blir"], "answer": "vil", "explain_ar": "رغبة ← vil (gjerne).", "tag": "future" },
+    { "type": "tf", "q": "«Vi drar på ferie i morgen» kan handle om framtida.", "q_ar": "صح أم خطأ؟", "options": ["Riktig", "Galt"], "answer": "Riktig", "explain_ar": "المضارع + ظرف زمان مستقبلي = مستقبل.", "tag": "future" },
+    { "type": "translate", "q": "Oversett til norsk", "q_ar": "سأبدأ عملاً جديداً الأسبوع القادم.", "answer": "Jeg skal begynne i ny jobb neste uke", "accept": ["Neste uke skal jeg begynne i ny jobb", "Jeg begynner i ny jobb neste uke", "Neste uke begynner jeg i ny jobb", "Jeg skal begynne i en ny jobb neste uke", "Neste uke skal jeg begynne i en ny jobb"], "explain_ar": "خطة ← skal begynne، أو المضارع + neste uke. لاحظ الـ V2 إذا بدأت بـ Neste uke.", "tag": "future" }
+  ]
+}

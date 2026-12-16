@@ -1,0 +1,32 @@
+{
+  "id": "indirect", "order": 15, "tag": "indirect_question", "level": "B1", "chapter": 7, "bookPages": [95, 239],
+  "title": "Spørrende leddsetninger (indirekte spørsmål)", "title_ar": "الأسئلة غير المباشرة",
+  "intro_ar": "عندما نضع سؤالاً داخل جملة أخرى (Jeg lurer på… / Kan du si meg…) يصبح جملة تابعة: الفاعل قبل الفعل ولا يحدث قلب. أسئلة نعم/لا تبدأ بـ om.",
+  "sections": [
+    {
+      "title": "Fra direkte til indirekte spørsmål", "explain_ar": "سؤال مباشر: Hvor bor du? ← غير مباشر: Kan du si meg hvor du bor? — سؤال نعم/لا: Har du bil? ← Jeg lurer på om du har bil. ومع hvem/hva كفاعل نضيف som: Hvem kommer? ← Jeg vet ikke hvem som kommer.",
+      "alt_ar": "الفكرة: السؤال «يفقد» شكل السؤال ويصبح خبراً داخل الجملة. لذلك يعود الترتيب العادي: أداة ← فاعل ← (ikke) ← فعل.",
+      "diagram": { "type": "transform", "rows": [
+        ["Hvor bor du?", "Han spør *hvor du bor*."], ["Når begynner jobben?", "Jeg lurer på *når jobben begynner*."], ["Har du førerkort?", "De spør *om du har førerkort*."], ["Hvem har ansvaret?", "Vet du *hvem som har ansvaret*?"], ["Hvorfor kom du ikke?", "Hun spurte *hvorfor jeg ikke kom*."]
+      ] },
+      "examples": [
+        { "no": "Kan du fortelle litt om *hvorfor du søker* denne stillingen?", "ar": "هل يمكنك أن تخبرنا قليلاً عن سبب تقدّمك لهذه الوظيفة؟" },
+        { "no": "Jeg lurer på *om det er mulig* å jobbe deltid.", "ar": "أتساءل إن كان من الممكن العمل بدوام جزئي." }
+      ]
+    }
+  ],
+  "common_errors": [
+    { "wrong": "Jeg vet ikke hvor bor han.", "right": "Jeg vet ikke hvor han bor.", "why_ar": "في السؤال غير المباشر الفاعل قبل الفعل." },
+    { "wrong": "Hun spør hvis jeg har tid.", "right": "Hun spør om jeg har tid.", "why_ar": "سؤال نعم/لا غير مباشر يبدأ بـ om وليس hvis." },
+    { "wrong": "Vet du hvem kommer?", "right": "Vet du hvem som kommer?", "why_ar": "hvem/hva فاعل ← نضيف som." }
+  ],
+  "exercises": [
+    { "type": "mcq", "q": "Kan du si meg hvor ___?", "q_ar": "أين المحطة", "options": ["stasjonen er", "er stasjonen", "stasjonen", "er det stasjonen"], "answer": "stasjonen er", "explain_ar": "سؤال غير مباشر: فاعل + فعل.", "tag": "indirect_question" },
+    { "type": "mcq", "q": "Arbeidsgiveren spurte ___ jeg kunne begynne på mandag.", "q_ar": "هل", "options": ["om", "hvis", "at", "som"], "answer": "om", "explain_ar": "نعم/لا ← om.", "tag": "indirect_question" },
+    { "type": "mcq", "q": "Jeg vet ikke hvem ___ har skrevet brevet.", "q_ar": "اختر", "options": ["som", "at", "om", "—"], "answer": "som", "explain_ar": "hvem فاعل ← som.", "tag": "indirect_question" },
+    { "type": "order", "q": "Lag en indirekte setning", "q_ar": "رتّب: أتساءل لماذا لم يأتِ", "options": ["Jeg lurer på", "hvorfor", "han", "ikke", "kom"], "answer": "Jeg lurer på hvorfor han ikke kom", "explain_ar": "hvorfor + فاعل + ikke + فعل.", "tag": "indirect_question" },
+    { "type": "fill", "q": "Direkte: «Når slutter du?» → Hun spør når ___ ___.", "q_ar": "أكمل بالفاعل والفعل", "answer": "jeg slutter", "explain_ar": "يتغير الضمير حسب المتكلم: du ← jeg، والترتيب: فاعل + فعل.", "tag": "indirect_question" },
+    { "type": "tf", "q": "«Kan du fortelle meg hva koster det?» er riktig.", "q_ar": "صح أم خطأ؟", "options": ["Riktig", "Galt"], "answer": "Galt", "explain_ar": "الصحيح: hva det koster.", "tag": "indirect_question" },
+    { "type": "translate", "q": "Oversett til norsk", "q_ar": "سألني إن كنت أتكلم النرويجية.", "answer": "Han spurte om jeg snakker norsk", "accept": ["Han spurte meg om jeg snakket norsk", "Han spurte om jeg snakket norsk", "Han spurte meg om jeg snakker norsk"], "explain_ar": "spurte + om + فاعل + فعل.", "tag": "indirect_question" }
+  ]
+}

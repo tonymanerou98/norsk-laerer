@@ -1,0 +1,54 @@
+{
+  "id": "prepositions", "order": 18, "tag": "preposition", "level": "A2–B2", "chapter": 10, "bookPages": [133, 238],
+  "title": "Preposisjoner – sted, tid og faste uttrykk", "title_ar": "حروف الجر: المكان، الزمان والتعابير الثابتة",
+  "intro_ar": "حروف الجر من أصعب الأشياء لأنها لا تُترجم كلمة بكلمة من العربية. «في» قد تكون i أو på، و«على» قد تكون på أو over. تعلّمها مع الكلمات كوحدة واحدة (på jobb, i Norge, om morgenen).",
+  "sections": [
+    {
+      "title": "Sted: i, på, under, over, ved siden av …", "explain_ar": "i = داخل شيء مغلق/له حدود (i huset, i Norge, i byen). på = على سطح، وأيضاً مع الجزر والأماكن العامة والمؤسسات (på bordet, på jobb, på skolen, på sykehuset, på butikken, på Hamar). under = تحت. over = فوق (بدون لمس). foran = أمام. bak = خلف. mellom = بين. ved siden av = بجانب. ved = عند/قرب.",
+      "alt_ar": "قاعدة تقريبية: البلدان والمدن الكبيرة والغرف ← i. أماكن العمل والدراسة والأنشطة ← på (på kurs, på kino, på ferie, på besøk).",
+      "diagram": { "type": "prepositions", "items": [
+        { "prep": "i", "ar": "في (داخل)", "pos": "in" }, { "prep": "på", "ar": "على", "pos": "on" }, { "prep": "under", "ar": "تحت", "pos": "under" }, { "prep": "over", "ar": "فوق", "pos": "over" }, { "prep": "foran", "ar": "أمام", "pos": "front" }, { "prep": "bak", "ar": "خلف", "pos": "behind" }, { "prep": "ved siden av", "ar": "بجانب", "pos": "beside" }, { "prep": "mellom", "ar": "بين", "pos": "between" }
+      ], "caption_ar": "الصندوق = البيت/الطاولة، والكرة = الشيء. لاحظ مكان الكرة مع كل حرف جر." },
+      "examples": [
+        { "no": "Plastposen lå *i* havet, og hvalen fant den *på* bunnen.", "ar": "كان الكيس البلاستيكي في البحر، ووجده الحوت في القاع." },
+        { "no": "Jeg jobber *på* et sykehjem *i* Bergen.", "ar": "أعمل في دار رعاية مسنين في بيرغن." }
+      ]
+    },
+    {
+      "title": "Tid", "explain_ar": "i = منذ/لمدة وللسنوات والأشهر والمواسم الحالية (i 2015, i mai, i fjor, i sommer, i to år). på = أيام الأسبوع والمدة في النفي (på mandag, på 1800-tallet, ikke på lenge). om = مستقبل (om to dager = بعد يومين) وللعادات (om morgenen, om vinteren). for … siden = منذ (ماضٍ): for tre år siden. til = حتى. fra … til = من … إلى. etter = بعد. før = قبل.",
+      "alt_ar": "«بعد ساعة» = om en time (مستقبل). «قبل ساعة» = for en time siden. «لمدة ساعة» = i en time.",
+      "diagram": { "type": "timeline", "points": [
+        { "pos": 10, "label": "for tre år siden", "sub": "قبل ثلاث سنوات" }, { "pos": 35, "label": "i tre år (til nå)", "sub": "لمدة ثلاث سنوات", "range": [10, 50] }, { "pos": 50, "label": "nå", "sub": "الآن" }, { "pos": 85, "label": "om tre år", "sub": "بعد ثلاث سنوات" }
+      ] },
+      "examples": [
+        { "no": "Jeg kom til Norge *for* fire år *siden*.", "ar": "جئت إلى النرويج قبل أربع سنوات." },
+        { "no": "*Om* vinteren er det mørkt *om* morgenen.", "ar": "في الشتاء يكون الجو مظلماً في الصباح." }
+      ]
+    },
+    {
+      "title": "Faste uttrykk (verb + preposisjon)", "explain_ar": "كثير من الأفعال تأتي مع حرف جر ثابت يجب حفظه معها.",
+      "alt_ar": "احفظ الفعل وحرف الجر كقطعة واحدة مثل كلمة مركبة.",
+      "diagram": { "type": "table", "headers": ["uttrykk", "العربية"], "rows": [
+        ["være interessert *i*", "مهتم بـ"], ["være redd *for*", "خائف من"], ["tenke *på*", "يفكر في"], ["vente *på*", "ينتظر"], ["passe *på*", "ينتبه إلى/يعتني بـ"], ["ta vare *på*", "يعتني بـ"], ["være glad *i*", "يحب"], ["bry seg *om*", "يهتم بـ"], ["drømme *om*", "يحلم بـ"], ["lytte *til*", "يستمع إلى"], ["delta *i*", "يشارك في"], ["være enig *med* noen / *i* noe", "يتفق مع شخص / على شيء"], ["søke *på* en jobb", "يتقدم لوظيفة"], ["bidra *til*", "يساهم في"], ["være avhengig *av*", "معتمد على / مدمن على"]
+      ] },
+      "examples": [{ "no": "Vi må *ta vare på* miljøet.", "ar": "يجب أن نعتني بالبيئة." }]
+    }
+  ],
+  "common_errors": [
+    { "wrong": "Jeg jobber i et sykehus.", "right": "Jeg jobber på et sykehus.", "why_ar": "مؤسسات وأماكن عمل ← på." },
+    { "wrong": "Jeg venter for bussen.", "right": "Jeg venter på bussen.", "why_ar": "vente på." },
+    { "wrong": "Jeg kom til Norge før tre år.", "right": "Jeg kom til Norge for tre år siden.", "why_ar": "«قبل (مدة)» ← for … siden." },
+    { "wrong": "Jeg er interessert på politikk.", "right": "Jeg er interessert i politikk.", "why_ar": "interessert i." }
+  ],
+  "exercises": [
+    { "type": "mcq", "q": "Hun jobber ___ en barnehage.", "q_ar": "في روضة", "options": ["i", "på", "til", "ved"], "answer": "i", "accept": ["på"], "explain_ar": "يقال i en barnehage و på en barnehage كلاهما مقبول، لكن i أكثر شيوعاً.", "tag": "preposition" },
+    { "type": "mcq", "q": "Vi skal reise til Spania ___ to uker.", "q_ar": "بعد أسبوعين", "options": ["om", "for … siden", "i", "på"], "answer": "om", "explain_ar": "مستقبل ← om.", "tag": "preposition" },
+    { "type": "mcq", "q": "Jeg har bodd i Norge ___ fem år.", "q_ar": "لمدة", "options": ["i", "om", "på", "for"], "answer": "i", "explain_ar": "مدة ← i.", "tag": "preposition" },
+    { "type": "fill", "q": "Jeg tenker ofte ___ familien min.", "q_ar": "أفكر في", "answer": "på", "explain_ar": "tenke på.", "tag": "preposition" },
+    { "type": "fill", "q": "Han er redd ___ hunder.", "q_ar": "خائف من", "answer": "for", "explain_ar": "redd for.", "tag": "preposition" },
+    { "type": "mcq", "q": "Boka ligger ___ bordet.", "q_ar": "على الطاولة", "options": ["på", "i", "over", "ved"], "answer": "på", "explain_ar": "على سطح ← på.", "tag": "preposition" },
+    { "type": "mcq", "q": "Vi må bidra ___ et bedre miljø.", "q_ar": "نساهم في", "options": ["til", "på", "i", "for"], "answer": "til", "explain_ar": "bidra til.", "tag": "preposition" },
+    { "type": "match", "q": "Koble verbet med riktig preposisjon", "q_ar": "صِل كل فعل بحرف الجر الصحيح", "pairs": [{ "no": "vente", "ar": "på" }, { "no": "være interessert", "ar": "i" }, { "no": "drømme", "ar": "om" }, { "no": "lytte", "ar": "til" }], "answer": "", "explain_ar": "vente på, interessert i, drømme om, lytte til.", "tag": "preposition" },
+    { "type": "translate", "q": "Oversett til norsk", "q_ar": "جئت إلى النرويج قبل ثلاث سنوات.", "answer": "Jeg kom til Norge for tre år siden", "explain_ar": "for … siden.", "tag": "preposition" }
+  ]
+}

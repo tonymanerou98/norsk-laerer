@@ -1,0 +1,46 @@
+{
+  "id": "definite", "order": 2, "tag": "noun_definite", "level": "B1", "chapter": 1, "bookPages": [12, 25],
+  "title": "Bestemt og ubestemt form – bruk", "title_ar": "متى نستخدم المعرفة ومتى النكرة؟",
+  "intro_ar": "نستخدم النكرة لشيء جديد يُذكر أول مرة، والمعرفة لشيء معروف للمستمع. لكن هناك قواعد ثابتة مهمة جداً مع ضمائر الملكية والأعداد و den/det/de.",
+  "sections": [
+    {
+      "title": "Ny informasjon – kjent informasjon", "explain_ar": "أول مرة نذكر الشيء: نكرة (en tale). بعد ذلك يصبح معروفاً: معرفة (talen). تماماً مثل العربية: «ألقى الملك خطاباً… كان الخطاب جميلاً».",
+      "alt_ar": "اسأل نفسك: هل يعرف السامع عن أي شيء أتكلم؟ لا ← نكرة. نعم ← معرفة.",
+      "examples": [
+        { "no": "Kongen holdt *en tale*. *Talen* ble veldig populær.", "ar": "ألقى الملك خطاباً. أصبح الخطاب مشهوراً جداً." },
+        { "no": "Vi kjøpte *et hus*. *Huset* ligger ved sjøen.", "ar": "اشترينا بيتاً. البيت يقع قرب البحر." }
+      ]
+    },
+    {
+      "title": "Faste regler", "explain_ar": "نكرة دائماً: بعد الأعداد وكلمات الكمية (to barn, mange samer, flere språk)، وبعد ضمير الملكية القادم قبل الاسم (min alder, mitt liv)، وبعد الإضافة بـ s (pappas jobb, Norges befolkning).\nمعرفة دائماً: عندما يأتي ضمير الملكية بعد الاسم (faren min, landet vårt)، وبعد den/det/de + صفة (den norske befolkningen)، وبعد denne/dette/disse (dette landet).",
+      "alt_ar": "قاعدة الإضافة بـ s تشبه الإضافة في العربية: «عملُ أبي» — لا نقول «العمل أبي». كذلك Norges befolkning (سكان النرويج) بدون أداة تعريف.",
+      "diagram": { "type": "table", "headers": ["ubestemt form ✔", "bestemt form ✔"], "rows": [
+        ["to *barn*, mange *land*", "*barna* mine"],
+        ["min *alder*, mitt *liv*", "*faren* min, *livet* mitt"],
+        ["pappas *jobb*, Norges *befolkning*", "*jobben* til pappa"],
+        ["en *ny* jobb", "den nye *jobben*"],
+        ["—", "dette *landet*, disse *problemene*"]
+      ], "caption_ar": "قارن العمودين: نفس المعنى، لكن شكل مختلف حسب موقع الكلمات." },
+      "examples": [
+        { "no": "*Faren min* fikk jobb i et byggefirma.", "ar": "حصل أبي على عمل في شركة بناء." },
+        { "no": "Det var urettferdig å flytte på grunn av *pappas jobb*.", "ar": "كان من الظلم أن ننتقل بسبب عمل أبي." },
+        { "no": "*Den norske befolkningen* er 5,2 millioner.", "ar": "عدد سكان النرويج 5,2 مليون." }
+      ]
+    }
+  ],
+  "common_errors": [
+    { "wrong": "far min", "right": "faren min", "why_ar": "ضمير الملكية بعد الاسم ← الاسم معرفة." },
+    { "wrong": "pappas jobben", "right": "pappas jobb", "why_ar": "بعد الإضافة بـ s ← الاسم نكرة." },
+    { "wrong": "den norske befolkning", "right": "den norske befolkningen", "why_ar": "den + صفة + اسم معرفة (تعريف مزدوج)." }
+  ],
+  "exercises": [
+    { "type": "mcq", "q": "Jeg savner ___ i hjemlandet.", "q_ar": "اختر الشكل الصحيح: أصدقائي", "options": ["vennene mine", "venner mine", "mine vennene", "vennen mine"], "answer": "vennene mine", "explain_ar": "ضمير الملكية بعد الاسم ← معرفة جمع: vennene mine.", "tag": "noun_definite" },
+    { "type": "mcq", "q": "Vi måtte flytte på grunn av ___.", "q_ar": "بسبب عمل أبي", "options": ["pappas jobb", "pappas jobben", "jobb til pappa", "pappa jobben"], "answer": "pappas jobb", "explain_ar": "بعد s-genitiv يأتي الاسم نكرة.", "tag": "noun_definite" },
+    { "type": "fill", "q": "Den gamle ___ (bil) står i garasjen.", "q_ar": "اكتب الشكل الصحيح لـ bil", "answer": "bilen", "explain_ar": "den + صفة + اسم معرفة: den gamle bilen.", "tag": "noun_definite" },
+    { "type": "mcq", "q": "Det bor ca. 50 000 ___ i Norge.", "q_ar": "اختر الشكل بعد العدد", "options": ["samer", "samene", "same", "samen"], "answer": "samer", "explain_ar": "بعد الأعداد نستخدم الجمع النكرة.", "tag": "noun_definite" },
+    { "type": "fill", "q": "Kongen holdt en tale. ___ ble veldig populær.", "q_ar": "الخطاب (معروف الآن)", "answer": "Talen", "explain_ar": "ذُكر الخطاب سابقاً، فأصبح معروفاً ← معرفة.", "tag": "noun_definite" },
+    { "type": "mcq", "q": "___ er viktig for meg.", "q_ar": "اختر: حياتي", "options": ["Livet mitt", "Liv mitt", "Mitt livet", "Livet min"], "answer": "Livet mitt", "explain_ar": "liv اسم محايد ← livet mitt (الملكية بعد الاسم ← معرفة، و mitt للمحايد).", "tag": "noun_definite" },
+    { "type": "tf", "q": "«Norges befolkningen» er riktig.", "q_ar": "صح أم خطأ؟", "options": ["Riktig", "Galt"], "answer": "Galt", "explain_ar": "الصحيح: Norges befolkning (بعد s-genitiv نكرة).", "tag": "noun_definite" },
+    { "type": "translate", "q": "Oversett til norsk", "q_ar": "هذا البلد جميل.", "answer": "Dette landet er vakkert", "accept": ["Dette landet er fint", "Dette landet er pent"], "explain_ar": "dette + اسم معرفة: dette landet. والصفة مع et تأخذ -t: vakkert/fint/pent.", "tag": "noun_definite" }
+  ]
+}

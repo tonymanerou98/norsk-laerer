@@ -1,0 +1,1207 @@
+{
+  "no": 8,
+  "title": "I arbeid",
+  "title_ar": "في العمل",
+  "pages": [
+    105,
+    116
+  ],
+  "emoji": "👷",
+  "theme_ar": "حقوق وواجبات العامل، أحاديث الاستراحة، ثقافة العمل النرويجية غير المباشرة، محادثة التقييم السنوي، والنقابات.",
+  "grammar": [
+    "adverbs"
+  ],
+  "lessons": [
+    {
+      "id": "8.1",
+      "title": "Rettigheter og plikter i arbeidslivet",
+      "title_ar": "الحقوق والواجبات في سوق العمل",
+      "page": 106,
+      "pageEnd": 107,
+      "emoji": "📑",
+      "summary_ar": "عقد العمل، أسبوع العمل 37.5 ساعة، الإجازة 4 أسابيع ويوم، الإجازة المرضية الذاتية (egenmelding) والتقرير الطبي، الإذن (permisjon)، الراتب الإجمالي والصافي، كشف الراتب، الضرائب، والعمل «الأسود» غير القانوني.",
+      "goals_ar": [
+        "المصطلحات الأساسية لسوق العمل",
+        "ظروف الطريقة: automatisk, raskt",
+        "فهم نص قانوني مبسط"
+      ],
+      "text": [
+        {
+          "no": "Alle som jobber, skal ha en skriftlig kontrakt som sier noe om lønn og arbeidstid.",
+          "ar": "يجب أن يكون لكل من يعمل عقد مكتوب يذكر الراتب وساعات العمل."
+        },
+        {
+          "no": "En vanlig arbeidsuke er på 37,5 timer, og alle har krav på fire uker og én dag ferie i året.",
+          "ar": "أسبوع العمل العادي 37.5 ساعة، ولكل شخص الحق في أربعة أسابيع ويوم إجازة في السنة."
+        },
+        {
+          "no": "Er du eller barnet ditt sykt, kan du være borte fra jobben noen dager og likevel få lønn. Da leverer du egenmelding.",
+          "ar": "إذا كنت أنت أو طفلك مريضاً، يمكنك الغياب عن العمل بضعة أيام مع الاحتفاظ بالراتب. عندها تقدّم إقراراً ذاتياً بالمرض."
+        },
+        {
+          "no": "Har du brukt opp egenmeldingsdagene, trenger du sykemelding fra fastlegen.",
+          "ar": "إذا استنفدت أيام الإقرار الذاتي، تحتاج إلى إجازة مرضية من طبيبك الثابت."
+        },
+        {
+          "no": "Trenger du fri i arbeidstida, må du spørre om permisjon i god tid.",
+          "ar": "إذا احتجت إلى إجازة خلال وقت العمل، يجب أن تطلب الإذن مسبقاً بوقت كافٍ."
+        },
+        {
+          "no": "Bruttolønn er hele lønna før skatten er trukket, mens nettolønn er beløpet du faktisk får på konto. På lønnsslippen ser du skattetrekket.",
+          "ar": "الراتب الإجمالي هو الراتب كله قبل خصم الضريبة، أما الصافي فهو المبلغ الذي يصل فعلاً إلى حسابك. في قسيمة الراتب ترى خصم الضريبة."
+        },
+        {
+          "no": "Arbeidsgiveren trekker skatt automatisk. Å jobbe uten å betale skatt kalles svart arbeid, og det er ulovlig.",
+          "ar": "صاحب العمل يقتطع الضريبة تلقائياً. العمل دون دفع ضريبة يسمى «العمل الأسود»، وهو غير قانوني."
+        }
+      ],
+      "vocab": [
+        {
+          "no": "en arbeidskontrakt",
+          "ar": "عقد عمل",
+          "emoji": "📝",
+          "pos": "subst. m",
+          "forms": "en arbeidskontrakt – -en – -er",
+          "ex": "Les arbeidskontrakten nøye.",
+          "ex_ar": "اقرأ عقد العمل بعناية.",
+          "img": ""
+        },
+        {
+          "no": "ei egenmelding",
+          "ar": "إقرار ذاتي بالمرض",
+          "emoji": "🤒",
+          "pos": "subst. f",
+          "forms": "ei egenmelding – egenmeldinga – egenmeldinger",
+          "ex": "Jeg leverte egenmelding.",
+          "ex_ar": "سلّمت إقراراً ذاتياً بالمرض.",
+          "img": ""
+        },
+        {
+          "no": "ei sykemelding",
+          "ar": "إجازة مرضية (من الطبيب)",
+          "emoji": "🩺",
+          "pos": "subst. f",
+          "forms": "ei sykemelding – sykemeldinga",
+          "ex": "Legen ga meg sykemelding.",
+          "ex_ar": "أعطاني الطبيب إجازة مرضية.",
+          "img": ""
+        },
+        {
+          "no": "en permisjon",
+          "ar": "إذن، إجازة (بإذن)",
+          "emoji": "🗓️",
+          "pos": "subst. m",
+          "forms": "en permisjon – -en – -er",
+          "ex": "Hun har foreldrepermisjon.",
+          "ex_ar": "لديها إجازة أمومة.",
+          "img": ""
+        },
+        {
+          "no": "en lønnsslipp",
+          "ar": "كشف الراتب",
+          "emoji": "🧾",
+          "pos": "subst. m",
+          "forms": "en lønnsslipp – -en – -er",
+          "ex": "Sjekk lønnsslippen hver måned.",
+          "ex_ar": "افحص كشف الراتب كل شهر.",
+          "img": ""
+        },
+        {
+          "no": "en skatt",
+          "ar": "ضريبة",
+          "emoji": "🏛️",
+          "pos": "subst. m",
+          "forms": "en skatt – skatten – skatter",
+          "ex": "Alle må betale skatt.",
+          "ex_ar": "على الجميع دفع الضرائب.",
+          "img": ""
+        },
+        {
+          "no": "ulovlig",
+          "ar": "غير قانوني",
+          "emoji": "🚫",
+          "pos": "adj.",
+          "forms": "ulovlig – ulovlige",
+          "ex": "Svart arbeid er ulovlig.",
+          "ex_ar": "العمل الأسود غير قانوني.",
+          "img": ""
+        },
+        {
+          "no": "en fastlege",
+          "ar": "طبيب العائلة (المخصص)",
+          "emoji": "👨‍⚕️",
+          "pos": "subst. m",
+          "forms": "en fastlege – fastlegen",
+          "ex": "Jeg ringte fastlegen min.",
+          "ex_ar": "اتصلت بطبيب العائلة.",
+          "img": ""
+        },
+        {
+          "no": "automatisk",
+          "ar": "تلقائياً",
+          "emoji": "⚙️",
+          "pos": "adv.",
+          "forms": "",
+          "ex": "Skatten trekkes automatisk.",
+          "ex_ar": "تُقتطع الضريبة تلقائياً.",
+          "img": ""
+        }
+      ],
+      "expressions": [
+        {
+          "no": "å ha plikt til",
+          "ar": "عليه واجب أن"
+        },
+        {
+          "no": "å jobbe svart",
+          "ar": "يعمل بشكل غير قانوني (بلا ضرائب)"
+        },
+        {
+          "no": "på forhånd",
+          "ar": "مسبقاً"
+        },
+        {
+          "no": "et visst antall",
+          "ar": "عدد معيّن"
+        }
+      ],
+      "exercises": [
+        {
+          "type": "mcq",
+          "q": "Hvor mange timer er ei normal arbeidsuke i Norge?",
+          "q_ar": "كم ساعة أسبوع العمل العادي؟",
+          "options": [
+            "37,5",
+            "40",
+            "45",
+            "35"
+          ],
+          "answer": "37,5",
+          "explain_ar": "37.5 ساعة.",
+          "tag": "reading"
+        },
+        {
+          "type": "mcq",
+          "q": "Hva er nettolønn?",
+          "q_ar": "ما هو الراتب الصافي؟",
+          "options": [
+            "Lønn etter skatt",
+            "Lønn før skatt",
+            "Feriepenger",
+            "Sykepenger"
+          ],
+          "answer": "Lønn etter skatt",
+          "explain_ar": "ما يُدفع لك بعد الضريبة.",
+          "tag": "reading"
+        },
+        {
+          "type": "tf",
+          "q": "Hvis man jobber svart, får man feriepenger.",
+          "q_ar": "صح أم خطأ؟",
+          "options": [
+            "Riktig",
+            "Galt"
+          ],
+          "answer": "Galt",
+          "explain_ar": "لا sykepenger ولا feriepenger.",
+          "tag": "reading"
+        },
+        {
+          "type": "mcq",
+          "q": "Pengene overføres ___ til kontoen din.",
+          "q_ar": "تلقائياً",
+          "options": [
+            "automatisk",
+            "automatiske",
+            "automatiskt",
+            "automatiskere"
+          ],
+          "answer": "automatisk",
+          "explain_ar": "ظرف من صفة -isk لا يأخذ -t.",
+          "tag": "adverbs"
+        },
+        {
+          "type": "fill",
+          "q": "Du må søke permisjon på ___.",
+          "q_ar": "مسبقاً",
+          "answer": "forhånd",
+          "explain_ar": "på forhånd.",
+          "tag": "expressions"
+        },
+        {
+          "type": "match",
+          "q": "Koble",
+          "q_ar": "صِل",
+          "pairs": [
+            {
+              "no": "en lønnsslipp",
+              "ar": "كشف الراتب"
+            },
+            {
+              "no": "ei egenmelding",
+              "ar": "إقرار ذاتي بالمرض"
+            },
+            {
+              "no": "en permisjon",
+              "ar": "إذن بإجازة"
+            },
+            {
+              "no": "ulovlig",
+              "ar": "غير قانوني"
+            }
+          ],
+          "answer": "",
+          "explain_ar": "راجع المفردات.",
+          "tag": "vocabulary"
+        },
+        {
+          "type": "open",
+          "q": "Hvorfor er svart arbeid negativt – både for arbeideren og for samfunnet?",
+          "q_ar": "لماذا العمل الأسود سلبي للعامل وللمجتمع؟",
+          "answer": "",
+          "reference": "Arbeideren får ikke sykepenger, feriepenger eller pensjon. Samfunnet mister skattepenger som skal betale for skoler og sykehus.",
+          "keywords": [
+            "sykepenger|feriepenger|pensjon|rettigheter",
+            "skatt|skattepenger",
+            "samfunnet|staten|sykehus|skoler"
+          ],
+          "explain_ar": "اذكر سبباً للفرد وسبباً للمجتمع.",
+          "tag": "reading"
+        }
+      ],
+      "speaking": [
+        {
+          "no": "Hvor mange uker ferie har man i hjemlandet ditt?",
+          "ar": "كم أسبوع إجازة في بلدك؟"
+        },
+        {
+          "no": "Er svart arbeid vanlig i hjemlandet ditt?",
+          "ar": "هل العمل غير القانوني شائع في بلدك؟"
+        }
+      ]
+    },
+    {
+      "id": "8.2",
+      "title": "Pausesnakk",
+      "title_ar": "أحاديث الاستراحة",
+      "page": 108,
+      "pageEnd": 109,
+      "emoji": "☕",
+      "summary_ar": "إيلين وغون تتحدثان عن الزميلة الجديدة آنّا: مهذبة لكن الحديث معها متعب لأنها تقول «ok» و«ja» دائماً. إيلين ترى أن من المهم إشراك الزملاء الجدد. ونصائح لمن هو جديد في العمل.",
+      "goals_ar": [
+        "Small talk في العمل",
+        "ظروف الدرجة: ganske, veldig, litt, enda",
+        "الاندماج في مكان العمل"
+      ],
+      "text": [
+        {
+          "no": "Elin vil hilse på Anna, den nye kollegaen, i lunsjpausen.",
+          "ar": "إيلين تريد أن تسلّم على آنّا، الزميلة الجديدة، في استراحة الغداء."
+        },
+        {
+          "no": "Gunn liker Anna, som er både høflig og blid, men samtalene med henne blir litt anstrengende.",
+          "ar": "غون تحب آنا، فهي مهذبة وبشوشة، لكن الحديث معها يصبح متعباً قليلاً."
+        },
+        {
+          "no": "Anna snakker ikke så verst, men hun svarer bare «ok» eller «ja» uansett hva man spør om.",
+          "ar": "آنّا لا تتكلم بشكل سيئ، لكنها تجيب فقط «حسناً» أو «نعم» مهما سُئلت."
+        },
+        {
+          "no": "Ifølge Elin bør man ta godt imot nye kolleger, slik at de føler seg ønsket.",
+          "ar": "بحسب إيلين يجب استقبال الزملاء الجدد جيداً حتى يشعروا بأنهم مرحّب بهم."
+        },
+        {
+          "no": "Gunn vil heller slappe av med avisa i pausen, men Elin går og hilser på Anna.",
+          "ar": "غون تفضّل الاسترخاء مع الجريدة في الاستراحة، لكن إيلين تذهب وتسلّم على آنّا."
+        },
+        {
+          "no": "Tips: Vær presis, observer kollegaene, still spørsmål og vis interesse.",
+          "ar": "نصائح: كن دقيقاً في المواعيد، راقب الزملاء، اطرح الأسئلة وأظهر الاهتمام."
+        }
+      ],
+      "vocab": [
+        {
+          "no": "et personalrom",
+          "ar": "غرفة استراحة الموظفين",
+          "emoji": "🛋️",
+          "pos": "subst. n",
+          "forms": "et personalrom – -rommet",
+          "ex": "Vi spiser lunsj på personalrommet.",
+          "ex_ar": "نتناول الغداء في غرفة الموظفين.",
+          "img": "break room"
+        },
+        {
+          "no": "høflig",
+          "ar": "مهذّب",
+          "emoji": "🙇",
+          "pos": "adj.",
+          "forms": "høflig – høflige",
+          "ex": "Hun er veldig høflig.",
+          "ex_ar": "هي مهذبة جداً.",
+          "img": ""
+        },
+        {
+          "no": "slitsom",
+          "ar": "متعِب",
+          "emoji": "😩",
+          "pos": "adj.",
+          "forms": "slitsom – slitsomt – slitsomme",
+          "ex": "Det er slitsomt å jobbe natt.",
+          "ex_ar": "العمل الليلي متعب.",
+          "img": ""
+        },
+        {
+          "no": "å inkludere",
+          "ar": "يُشرك، يضم",
+          "emoji": "🫂",
+          "pos": "verb",
+          "forms": "inkluderer – inkluderte",
+          "ex": "Vi må inkludere alle.",
+          "ex_ar": "يجب أن نشرك الجميع.",
+          "img": ""
+        },
+        {
+          "no": "flau",
+          "ar": "محرَج",
+          "emoji": "😳",
+          "pos": "adj.",
+          "forms": "flau – flaut – flaue",
+          "ex": "Det var ganske flaut.",
+          "ex_ar": "كان الأمر محرجاً جداً.",
+          "img": ""
+        },
+        {
+          "no": "å anstrenge seg",
+          "ar": "يبذل جهداً",
+          "emoji": "💦",
+          "pos": "verb (refl.)",
+          "forms": "anstrenger – anstrengte",
+          "ex": "Jeg orker ikke å anstrenge meg i dag.",
+          "ex_ar": "لا أقوى على بذل الجهد اليوم.",
+          "img": ""
+        },
+        {
+          "no": "presis",
+          "ar": "دقيق في المواعيد",
+          "emoji": "⏱️",
+          "pos": "adj.",
+          "forms": "presis – presise",
+          "ex": "Vær alltid presis!",
+          "ex_ar": "كن دائماً في الموعد!",
+          "img": ""
+        },
+        {
+          "no": "å orke",
+          "ar": "يقوى على، لديه طاقة لـ",
+          "emoji": "🔋",
+          "pos": "verb",
+          "forms": "orker – orket – har orket",
+          "ex": "Jeg orker ikke mer i dag.",
+          "ex_ar": "لا أقوى على المزيد اليوم.",
+          "img": ""
+        }
+      ],
+      "expressions": [
+        {
+          "no": "ikke så verst",
+          "ar": "ليس سيئاً (جيد نسبياً)"
+        },
+        {
+          "no": "å føle seg velkommen",
+          "ar": "يشعر بالترحيب"
+        },
+        {
+          "no": "å finne ut av",
+          "ar": "يجد حلاً، يكتشف"
+        },
+        {
+          "no": "etter hvert",
+          "ar": "مع الوقت، تدريجياً"
+        }
+      ],
+      "exercises": [
+        {
+          "type": "mcq",
+          "q": "Hvorfor synes Gunn det er slitsomt å snakke med Anna?",
+          "q_ar": "لماذا الحديث مع آنّا متعب لغون؟",
+          "options": [
+            "Anna svarer bare «ok» eller «ja»",
+            "Anna er uhøflig",
+            "Anna snakker for mye",
+            "Anna kommer alltid for sent"
+          ],
+          "answer": "Anna svarer bare «ok» eller «ja»",
+          "explain_ar": "لا تفهم كل شيء وتجيب بـ ok.",
+          "tag": "reading"
+        },
+        {
+          "type": "mcq",
+          "q": "Det er ___ slitsomt å snakke med henne.",
+          "q_ar": "قليلاً",
+          "options": [
+            "litt",
+            "lite",
+            "liten",
+            "lille"
+          ],
+          "answer": "litt",
+          "explain_ar": "ظرف الدرجة ← litt.",
+          "tag": "adverbs"
+        },
+        {
+          "type": "tf",
+          "q": "Elin vil ikke snakke med Anna.",
+          "q_ar": "صح أم خطأ؟",
+          "options": [
+            "Riktig",
+            "Galt"
+          ],
+          "answer": "Galt",
+          "explain_ar": "إيلين تذهب لتسلّم عليها.",
+          "tag": "reading"
+        },
+        {
+          "type": "fill",
+          "q": "Det blir ___ lettere når vi blir bedre kjent. (أسهل بكثير — استخدم كلمة تعني «أكثر»)",
+          "q_ar": "اكتب ظرف الدرجة",
+          "answer": "enda",
+          "accept": [
+            "mye",
+            "nok"
+          ],
+          "explain_ar": "enda/mye + comparativ.",
+          "tag": "adverbs"
+        },
+        {
+          "type": "open",
+          "q": "Hva kan kollegaer gjøre for å inkludere en ny medarbeider? Skriv tre forslag.",
+          "q_ar": "ماذا يمكن للزملاء فعله لإشراك موظف جديد؟ ثلاث اقتراحات.",
+          "answer": "",
+          "reference": "De kan spise lunsj sammen med den nye. De kan spørre om fritid og familie. De kan forklare rutinene på arbeidsplassen.",
+          "keywords": [
+            "lunsj|pause",
+            "spørre|snakke",
+            "hjelpe|forklare|invitere"
+          ],
+          "explain_ar": "استخدم: De kan…",
+          "tag": "reading"
+        }
+      ],
+      "speaking": [
+        {
+          "no": "Hva snakker man om i pausene på jobben?",
+          "ar": "عن ماذا يتحدث الناس في استراحات العمل؟"
+        },
+        {
+          "no": "Har du vært ny på en jobb? Hva var vanskelig?",
+          "ar": "هل كنت جديداً في عمل ما؟ ما الذي كان صعباً؟"
+        }
+      ]
+    },
+    {
+      "id": "8.3",
+      "title": "Fra arbeidslivet i Norge",
+      "title_ar": "من الحياة العملية في النرويج",
+      "page": 110,
+      "pageEnd": 111,
+      "emoji": "🧑‍🍳",
+      "summary_ar": "مهاجر يحكي تجاربه: المدير يقول «هل قصصت شعرك؟» بدلاً من «البس قبعة الطبخ» (أسلوب غير مباشر)، المديرة ترتب كوبه (هيكلية مسطحة)، «Gidder du…؟» ليست وقاحة، وحضور «lønningspils» ممكن دون كحول.",
+      "goals_ar": [
+        "فهم الثقافة غير المباشرة في العمل",
+        "ظروف المكان: ned, ut, inne",
+        "مقارنة ثقافات العمل"
+      ],
+      "text": [
+        {
+          "no": "En morgen hadde jeg ikke på meg kokkelua. Sjefen kikket på håret mitt og spurte: «Har du klippet deg?» Da forsto jeg poenget.",
+          "ar": "ذات صباح لم أكن أرتدي قبعة الطباخ. نظر المدير إلى شعري وسأل: «هل قصصت شعرك؟» عندها فهمت المقصود."
+        },
+        {
+          "no": "Nordmenn sier ofte ting indirekte i stedet for å si dem rett ut.",
+          "ar": "النرويجيون كثيراً ما يقولون الأشياء بطريقة غير مباشرة بدلاً من قولها صراحة."
+        },
+        {
+          "no": "I lunsjen satte sjefen seg sammen med oss og pratet om barna sine, som om han var en kamerat.",
+          "ar": "في الغداء جلس المدير معنا وتحدث عن أطفاله، كأنه صديق."
+        },
+        {
+          "no": "Da hun gikk, satte hun kaffekoppen min i oppvaskmaskinen. Jeg ble skikkelig flau!",
+          "ar": "عندما ذهبت وضعت كوب قهوتي في غسالة الصحون. شعرت بالإحراج الشديد!"
+        },
+        {
+          "no": "En kollega sa: «Gidder du å ta med søpla ut?» Jeg syntes først det var frekt, men nå vet jeg at alle hjelper til med det som må gjøres.",
+          "ar": "قال زميل: «هل تتكرّم بإخراج القمامة؟» ظننت ذلك وقاحة في البداية، لكنني الآن أعرف أن الجميع يساعدون فيما يجب عمله."
+        },
+        {
+          "no": "Jeg ble med på lønningspils, og noen drakk cola eller kaffe. Jeg følte meg ikke utenfor.",
+          "ar": "ذهبت إلى لقاء يوم الراتب، وبعضهم شرب الكولا أو القهوة. لم أشعر بأنني مستبعد."
+        }
+      ],
+      "vocab": [
+        {
+          "no": "indirekte",
+          "ar": "غير مباشر",
+          "emoji": "↪️",
+          "pos": "adj.",
+          "forms": "uendret",
+          "ex": "Nordmenn sier ofte ting indirekte.",
+          "ex_ar": "النرويجيون يقولون الأشياء غالباً بشكل غير مباشر.",
+          "img": ""
+        },
+        {
+          "no": "ei kokkelue",
+          "ar": "قبعة الطباخ",
+          "emoji": "👨‍🍳",
+          "pos": "subst. f",
+          "forms": "ei kokkelue – kokkelua",
+          "ex": "Husk kokkelua!",
+          "ex_ar": "تذكّر قبعة الطبخ!",
+          "img": "chef hat"
+        },
+        {
+          "no": "en oppvaskmaskin",
+          "ar": "غسالة صحون",
+          "emoji": "🍽️",
+          "pos": "subst. m",
+          "forms": "en oppvaskmaskin – -en – -er",
+          "ex": "Sett koppen i oppvaskmaskinen.",
+          "ex_ar": "ضع الكوب في غسالة الصحون.",
+          "img": "dishwasher"
+        },
+        {
+          "no": "uhøflig",
+          "ar": "غير مهذب",
+          "emoji": "😤",
+          "pos": "adj.",
+          "forms": "uhøflig – uhøflige",
+          "ex": "Det er uhøflig å avbryte.",
+          "ex_ar": "المقاطعة غير مهذبة.",
+          "img": ""
+        },
+        {
+          "no": "ei søppel/søpla",
+          "ar": "قمامة",
+          "emoji": "🗑️",
+          "pos": "subst.",
+          "forms": "søppel – søpla/søppelet",
+          "ex": "Kan du gå ut med søpla?",
+          "ex_ar": "هل يمكنك إخراج القمامة؟",
+          "img": "garbage bin"
+        },
+        {
+          "no": "et julebord",
+          "ar": "حفلة عيد الميلاد في العمل",
+          "emoji": "🎄",
+          "pos": "subst. n",
+          "forms": "et julebord – julebordet",
+          "ex": "Vi har julebord i desember.",
+          "ex_ar": "لدينا حفلة عيد الميلاد في ديسمبر.",
+          "img": ""
+        },
+        {
+          "no": "en lønningspils",
+          "ar": "لقاء اجتماعي يوم الراتب",
+          "emoji": "🍻",
+          "pos": "subst. m",
+          "forms": "",
+          "ex": "Blir du med på lønningspils?",
+          "ex_ar": "هل تأتي إلى لقاء يوم الراتب؟",
+          "img": ""
+        },
+        {
+          "no": "overrasket",
+          "ar": "متفاجئ",
+          "emoji": "😮",
+          "pos": "adj.",
+          "forms": "overrasket – overraskede",
+          "ex": "Jeg ble veldig overrasket.",
+          "ex_ar": "تفاجأت جداً.",
+          "img": ""
+        }
+      ],
+      "expressions": [
+        {
+          "no": "å være vant til",
+          "ar": "معتاد على"
+        },
+        {
+          "no": "å bli flau over",
+          "ar": "يحرج من"
+        },
+        {
+          "no": "å hjelpe til der det trengs",
+          "ar": "يساعد حيث توجد حاجة"
+        },
+        {
+          "no": "å føle seg utenfor",
+          "ar": "يشعر بأنه مستبعد"
+        }
+      ],
+      "exercises": [
+        {
+          "type": "mcq",
+          "q": "Hva mente sjefen med «Har du klippet deg?»",
+          "q_ar": "ماذا قصد المدير بـ«هل قصصت شعرك؟»",
+          "options": [
+            "Ta på deg kokkelua",
+            "Du har fin frisyre",
+            "Du må klippe deg",
+            "Du kom for sent"
+          ],
+          "answer": "Ta på deg kokkelua",
+          "explain_ar": "أسلوب غير مباشر.",
+          "tag": "reading"
+        },
+        {
+          "type": "mcq",
+          "q": "Hvorfor ble fortelleren flau?",
+          "q_ar": "لماذا شعر الراوي بالإحراج؟",
+          "options": [
+            "Sjefen ryddet koppen hans",
+            "Han glemte navnet på sjefen",
+            "Han kom for sent",
+            "Han drakk alkohol"
+          ],
+          "answer": "Sjefen ryddet koppen hans",
+          "explain_ar": "المديرة وضعت كوبه في الغسالة.",
+          "tag": "reading"
+        },
+        {
+          "type": "mcq",
+          "q": "Sjefen satte seg ___ og spiste lunsj.",
+          "q_ar": "جلس (حركة إلى الأسفل)",
+          "options": [
+            "ned",
+            "nede",
+            "nedenfor",
+            "under"
+          ],
+          "answer": "ned",
+          "explain_ar": "حركة ← ned.",
+          "tag": "adverbs"
+        },
+        {
+          "type": "mcq",
+          "q": "Kan du gå ___ med søpla?",
+          "q_ar": "إلى الخارج",
+          "options": [
+            "ut",
+            "ute",
+            "utenfor",
+            "uti"
+          ],
+          "answer": "ut",
+          "explain_ar": "حركة ← ut.",
+          "tag": "adverbs"
+        },
+        {
+          "type": "tf",
+          "q": "Alle drakk alkohol på lønningspilsen.",
+          "q_ar": "صح أم خطأ؟",
+          "options": [
+            "Riktig",
+            "Galt"
+          ],
+          "answer": "Galt",
+          "explain_ar": "بعضهم شرب الكولا أو القهوة.",
+          "tag": "reading"
+        },
+        {
+          "type": "open",
+          "q": "Sammenlign arbeidskulturen i Norge med hjemlandet ditt (sjef, kollegaer, pauser).",
+          "q_ar": "قارن ثقافة العمل في النرويج ببلدك.",
+          "answer": "",
+          "reference": "I Norge snakker man med sjefen nesten som med en kollega. I hjemlandet mitt er det mer avstand mellom sjef og ansatte. I Norge sier man også ting mer indirekte.",
+          "keywords": [
+            "sjef|sjefen",
+            "kollega|ansatte",
+            "i hjemlandet mitt",
+            "mer|mindre|annerledes"
+          ],
+          "explain_ar": "استخدم المقارنة: mer/mindre … enn.",
+          "tag": "comparison"
+        }
+      ],
+      "speaking": [
+        {
+          "no": "Har du opplevd noen uventede situasjoner i arbeidslivet i Norge?",
+          "ar": "هل مررت بمواقف غير متوقعة في العمل في النرويج؟"
+        },
+        {
+          "no": "Er det viktig å være sosial med kollegaer på fritida?",
+          "ar": "هل من المهم التواصل الاجتماعي مع الزملاء خارج العمل؟"
+        }
+      ]
+    },
+    {
+      "id": "8.4",
+      "title": "Medarbeidersamtale",
+      "title_ar": "محادثة التقييم مع المدير",
+      "page": 112,
+      "pageEnd": 113,
+      "emoji": "🗣️",
+      "summary_ar": "ماريك البولندي يحصل على دعوة لـ«محادثة الموظف» مع مديره. يسأله المدير عن عمله، ثم يعرض عليه أن يكون مترجماً للعمال البولنديين مقابل زيادة 1000 كرونة شهرياً. ماريك يشعر بالفخر ويطلب وقتاً للتفكير.",
+      "goals_ar": [
+        "مفردات بيئة العمل والتقييم",
+        "طلب التوضيح: Hva betyr det?",
+        "ظروف الجملة: alltid, ofte, gjerne"
+      ],
+      "text": [
+        {
+          "no": "Marek trives i jobben. Firmaet har mange oppdrag og går med overskudd.",
+          "ar": "ماريك مرتاح في عمله. الشركة لديها مشاريع كثيرة وتحقق أرباحاً."
+        },
+        {
+          "no": "Han får innkalling til medarbeidersamtale, men det er mange ord i innkallingen han ikke forstår.",
+          "ar": "يحصل على دعوة لمحادثة الموظف، لكن في الدعوة كلمات كثيرة لا يفهمها."
+        },
+        {
+          "no": "Sjefen lurer på hvordan Marek har det. Han svarer at han spør når noe er uklart, og at han tar norskkurs to ganger i uka om kvelden.",
+          "ar": "يسأل المدير كيف حال ماريك. فيجيب أنه يسأل عندما يكون شيء غير واضح، وأنه يدرس النرويجية مرتين في الأسبوع مساءً."
+        },
+        {
+          "no": "Det blir ofte misforståelser med de polske arbeiderne, så sjefen spør om Marek vil være tolk.",
+          "ar": "تحدث سوء تفاهم كثيراً مع العمال البولنديين، لذلك يسأل المدير إن كان ماريك يريد أن يكون مترجماً."
+        },
+        {
+          "no": "Hvis han sier ja, får han en lønnsøkning på 1000 kroner i måneden.",
+          "ar": "إذا وافق، يحصل على زيادة راتب 1000 كرونة شهرياً."
+        },
+        {
+          "no": "Marek er smigret og får ekstra motivasjon til å jobbe med norsken.",
+          "ar": "ماريك يشعر بالإطراء ويحصل على دافع إضافي لتحسين نرويجيته."
+        }
+      ],
+      "vocab": [
+        {
+          "no": "en medarbeidersamtale",
+          "ar": "محادثة تقييم الموظف",
+          "emoji": "🗣️",
+          "pos": "subst. m",
+          "forms": "en medarbeidersamtale – -n – -r",
+          "ex": "Vi har medarbeidersamtale én gang i året.",
+          "ex_ar": "لدينا محادثة تقييم مرة في السنة.",
+          "img": ""
+        },
+        {
+          "no": "en innkalling",
+          "ar": "دعوة رسمية (لاجتماع)",
+          "emoji": "📨",
+          "pos": "subst. m",
+          "forms": "en innkalling – -en – -er",
+          "ex": "Jeg fikk innkalling til møte.",
+          "ex_ar": "حصلت على دعوة لاجتماع.",
+          "img": ""
+        },
+        {
+          "no": "et overskudd",
+          "ar": "ربح، فائض",
+          "emoji": "📈",
+          "pos": "subst. n",
+          "forms": "et overskudd – overskuddet",
+          "ex": "Firmaet gikk med overskudd.",
+          "ex_ar": "حققت الشركة ربحاً.",
+          "img": ""
+        },
+        {
+          "no": "en tolk",
+          "ar": "مترجم فوري",
+          "emoji": "🎧",
+          "pos": "subst. m",
+          "forms": "en tolk – tolken – tolker",
+          "ex": "Vi trenger tolk på møtet.",
+          "ex_ar": "نحتاج مترجماً في الاجتماع.",
+          "img": "interpreter"
+        },
+        {
+          "no": "en misforståelse",
+          "ar": "سوء فهم",
+          "emoji": "❓",
+          "pos": "subst. m",
+          "forms": "en misforståelse – -n – -r",
+          "ex": "Det var en misforståelse.",
+          "ex_ar": "كان سوء فهم.",
+          "img": ""
+        },
+        {
+          "no": "en lønnsøkning",
+          "ar": "زيادة في الراتب",
+          "emoji": "💹",
+          "pos": "subst. m",
+          "forms": "en lønnsøkning – -en",
+          "ex": "Hun fikk lønnsøkning.",
+          "ex_ar": "حصلت على زيادة في الراتب.",
+          "img": ""
+        },
+        {
+          "no": "fristende",
+          "ar": "مغرٍ",
+          "emoji": "🍰",
+          "pos": "adj.",
+          "forms": "uendret",
+          "ex": "Det var et fristende tilbud.",
+          "ex_ar": "كان عرضاً مغرياً.",
+          "img": ""
+        },
+        {
+          "no": "smigret",
+          "ar": "يشعر بالإطراء والفخر",
+          "emoji": "😊",
+          "pos": "adj.",
+          "forms": "smigret – smigrede",
+          "ex": "Jeg er smigret.",
+          "ex_ar": "أشعر بالإطراء.",
+          "img": ""
+        },
+        {
+          "no": "en formann",
+          "ar": "رئيس عمال",
+          "emoji": "👷‍♂️",
+          "pos": "subst. m",
+          "forms": "en formann – formannen – formenn",
+          "ex": "Formannen fordeler oppgavene.",
+          "ex_ar": "رئيس العمال يوزّع المهام.",
+          "img": ""
+        }
+      ],
+      "expressions": [
+        {
+          "no": "å gå med overskudd",
+          "ar": "يحقق ربحاً"
+        },
+        {
+          "no": "Oppdragene står i kø.",
+          "ar": "المشاريع تتوالى (كثيرة جداً)."
+        },
+        {
+          "no": "Hva betyr det?",
+          "ar": "ماذا يعني ذلك؟"
+        },
+        {
+          "no": "å gi beskjed",
+          "ar": "يُبلغ، يخبر"
+        }
+      ],
+      "exercises": [
+        {
+          "type": "mcq",
+          "q": "Hva tilbyr sjefen Marek?",
+          "q_ar": "ماذا يعرض المدير على ماريك؟",
+          "options": [
+            "Å være tolk for de polske arbeiderne",
+            "Å bli formann",
+            "Gratis norskkurs",
+            "En ny bil"
+          ],
+          "answer": "Å være tolk for de polske arbeiderne",
+          "explain_ar": "مترجم مقابل زيادة.",
+          "tag": "reading"
+        },
+        {
+          "type": "mcq",
+          "q": "Hvor mye lønnsøkning får han hvis han sier ja?",
+          "q_ar": "كم الزيادة؟",
+          "options": [
+            "1000 kroner per måned",
+            "1000 kroner per år",
+            "10 prosent",
+            "Ingenting"
+          ],
+          "answer": "1000 kroner per måned",
+          "explain_ar": "1000 كرونة شهرياً.",
+          "tag": "reading"
+        },
+        {
+          "type": "mcq",
+          "q": "Jeg prøver ___ å spørre hvis jeg ikke forstår.",
+          "q_ar": "دائماً",
+          "options": [
+            "alltid",
+            "aldri",
+            "ikke",
+            "sjelden"
+          ],
+          "answer": "alltid",
+          "explain_ar": "alltid بعد الفعل في الجملة الرئيسية.",
+          "tag": "adverbs"
+        },
+        {
+          "type": "mcq",
+          "q": "Han sier at han ___ på norskkurs.",
+          "q_ar": "إنه دائماً يذهب",
+          "options": [
+            "alltid går",
+            "går alltid",
+            "alltid gå",
+            "går ikke alltid"
+          ],
+          "answer": "alltid går",
+          "explain_ar": "في الجملة التابعة الظرف قبل الفعل.",
+          "tag": "adverbs"
+        },
+        {
+          "type": "fill",
+          "q": "Firmaet går med ___. (ربح)",
+          "q_ar": "اكتب الكلمة",
+          "answer": "overskudd",
+          "explain_ar": "å gå med overskudd.",
+          "tag": "vocabulary"
+        },
+        {
+          "type": "open",
+          "q": "Hva vil du snakke om på en medarbeidersamtale? Skriv tre punkter.",
+          "q_ar": "عن ماذا تريد أن تتحدث في محادثة التقييم؟",
+          "answer": "",
+          "reference": "Jeg vil snakke om arbeidsoppgavene mine, om muligheten for kurs, og om arbeidsmiljøet.",
+          "keywords": [
+            "oppgaver|arbeidsoppgaver",
+            "kurs|utvikling|lønn",
+            "arbeidsmiljø|kollegaer|trivsel"
+          ],
+          "explain_ar": "اذكر ثلاث نقاط.",
+          "tag": "reading"
+        }
+      ],
+      "speaking": [
+        {
+          "no": "Hva gjør du når du ikke forstår et ord på jobben?",
+          "ar": "ماذا تفعل عندما لا تفهم كلمة في العمل؟"
+        },
+        {
+          "no": "Ville du sagt ja til å være tolk? Hvorfor?",
+          "ar": "هل كنت ستقبل أن تكون مترجماً؟ لماذا؟"
+        }
+      ]
+    },
+    {
+      "id": "8.5",
+      "title": "Er du fagorganisert?",
+      "title_ar": "هل أنت عضو في نقابة؟",
+      "page": 114,
+      "pageEnd": 116,
+      "emoji": "✊",
+      "summary_ar": "ممثل النقابة يحاول إقناع ماريك بالانضمام. ماريك خائف من مشاكل مع المدير ومن التكلفة. الممثل يشرح: الحق مكفول بالقانون، النقابة تفاوض على الرواتب، توفر محامياً وتأميناً أرخص، والأهم التضامن.",
+      "goals_ar": [
+        "فهم نقاش وإقناع",
+        "ترتيب الحجج: For det første… For det andre… Dessuten…",
+        "ظروف الرأي: vel, sikkert, nok, faktisk"
+      ],
+      "text": [
+        {
+          "no": "Den tillitsvalgte prøver å verve Marek til fagforeningen.",
+          "ar": "ممثل النقابة يحاول ضم ماريك إلى النقابة."
+        },
+        {
+          "no": "Marek er i tvil: «Blir ikke sjefen sur hvis vi melder oss inn i en fagforening?»",
+          "ar": "ماريك متردد: «ألن ينزعج المدير إذا انضممنا إلى نقابة؟»"
+        },
+        {
+          "no": "Den tillitsvalgte forklarer at de fleste i Norge er organisert, og at alle har rett til det etter loven.",
+          "ar": "يشرح الممثل أن معظم العمال في النرويج منظمون، وأن القانون يكفل هذا الحق للجميع."
+        },
+        {
+          "no": "For det første kjemper fagforeningen for bedre lønn. For det andre kan du få juridisk hjelp hvis noe går galt på jobben.",
+          "ar": "أولاً، تناضل النقابة من أجل رواتب أفضل. ثانياً، يمكنك أن تحصل على مساعدة قانونية إذا حدثت مشكلة في العمل."
+        },
+        {
+          "no": "I tillegg får medlemmene billigere forsikringer. Dessuten handler det om solidaritet.",
+          "ar": "إضافة لذلك يحصل الأعضاء على تأمين أرخص. وفوق ذلك الأمر يتعلق بالتضامن."
+        },
+        {
+          "no": "Medlemskapet koster litt, men det er faktisk ikke så dyrt når man ser på alt man får.",
+          "ar": "العضوية تكلف قليلاً، لكنها في الحقيقة ليست غالية بالنظر إلى كل ما يحصل عليه المرء."
+        }
+      ],
+      "vocab": [
+        {
+          "no": "en fagforening",
+          "ar": "نقابة عمال",
+          "emoji": "✊",
+          "pos": "subst. m",
+          "forms": "en fagforening – -en – -er",
+          "ex": "Jeg er medlem av en fagforening.",
+          "ex_ar": "أنا عضو في نقابة.",
+          "img": "trade union"
+        },
+        {
+          "no": "en tillitsvalgt",
+          "ar": "ممثل العمال (النقابة)",
+          "emoji": "🧑‍⚖️",
+          "pos": "subst. m",
+          "forms": "en tillitsvalgt – tillitsvalgte",
+          "ex": "Snakk med den tillitsvalgte.",
+          "ex_ar": "تحدث مع ممثل النقابة.",
+          "img": ""
+        },
+        {
+          "no": "å verve",
+          "ar": "يجنّد، يضم عضواً",
+          "emoji": "📣",
+          "pos": "verb",
+          "forms": "verver – vervet – har vervet",
+          "ex": "Han vervet tre nye medlemmer.",
+          "ex_ar": "ضم ثلاثة أعضاء جدد.",
+          "img": ""
+        },
+        {
+          "no": "å forhandle",
+          "ar": "يفاوض",
+          "emoji": "🤝",
+          "pos": "verb",
+          "forms": "forhandler – forhandlet",
+          "ex": "De forhandler om lønn.",
+          "ex_ar": "يفاوضون على الراتب.",
+          "img": ""
+        },
+        {
+          "no": "en forsikring",
+          "ar": "تأمين",
+          "emoji": "☂️",
+          "pos": "subst. m",
+          "forms": "en forsikring – -en – -er",
+          "ex": "Har du forsikring på huset?",
+          "ex_ar": "هل لديك تأمين على البيت؟",
+          "img": ""
+        },
+        {
+          "no": "en advokat",
+          "ar": "محامٍ",
+          "emoji": "⚖️",
+          "pos": "subst. m",
+          "forms": "en advokat – advokaten – advokater",
+          "ex": "Jeg trenger en advokat.",
+          "ex_ar": "أحتاج إلى محامٍ.",
+          "img": "lawyer"
+        },
+        {
+          "no": "et medlem",
+          "ar": "عضو",
+          "emoji": "🪪",
+          "pos": "subst. n",
+          "forms": "et medlem – medlemmet – medlemmer",
+          "ex": "Han er medlem i klubben.",
+          "ex_ar": "هو عضو في النادي.",
+          "img": ""
+        },
+        {
+          "no": "faktisk",
+          "ar": "في الواقع، فعلاً",
+          "emoji": "💡",
+          "pos": "adv.",
+          "forms": "",
+          "ex": "Det er faktisk ikke så dyrt.",
+          "ex_ar": "في الواقع ليس غالياً جداً.",
+          "img": ""
+        }
+      ],
+      "expressions": [
+        {
+          "no": "å melde seg inn i",
+          "ar": "ينضم إلى (يسجّل عضوية)"
+        },
+        {
+          "no": "å være organisert",
+          "ar": "عضو في نقابة"
+        },
+        {
+          "no": "For det første … For det andre …",
+          "ar": "أولاً… ثانياً…"
+        },
+        {
+          "no": "å få igjen for noe",
+          "ar": "يحصل على مقابل لـ"
+        }
+      ],
+      "exercises": [
+        {
+          "type": "mcq",
+          "q": "Hva er Marek redd for?",
+          "q_ar": "مما يخاف ماريك؟",
+          "options": [
+            "At sjefen ikke liker det",
+            "At han mister jobben",
+            "At han må flytte",
+            "At kollegaene blir sinte"
+          ],
+          "answer": "At sjefen ikke liker det",
+          "explain_ar": "«Arbeidsgiveren liker vel ikke…».",
+          "tag": "reading"
+        },
+        {
+          "type": "mcq",
+          "q": "Hva er IKKE en fordel ved fagforeningen, ifølge teksten?",
+          "q_ar": "أي مما يلي ليس ميزة حسب النص؟",
+          "options": [
+            "Gratis ferie",
+            "Høyere lønn",
+            "Hjelp av advokat",
+            "Billigere forsikring"
+          ],
+          "answer": "Gratis ferie",
+          "explain_ar": "لم يُذكر ذلك.",
+          "tag": "reading"
+        },
+        {
+          "type": "mcq",
+          "q": "For det første ___ fagforeningen om lønn.",
+          "q_ar": "الترتيب",
+          "options": [
+            "forhandler",
+            "den forhandler",
+            "fagforeningen forhandler",
+            "forhandle"
+          ],
+          "answer": "forhandler",
+          "explain_ar": "For det første (1) + فعل (2) + فاعل.",
+          "tag": "word_order"
+        },
+        {
+          "type": "mcq",
+          "q": "Det blir ___ regn i kveld – jeg har hørt det på værmeldingen.",
+          "q_ar": "حسب ما سمعت",
+          "options": [
+            "visst",
+            "faktisk",
+            "jo",
+            "heller"
+          ],
+          "answer": "visst",
+          "explain_ar": "visst = حسب ما سمعت.",
+          "tag": "adverbs"
+        },
+        {
+          "type": "fill",
+          "q": "Jeg vil melde meg ___ i fagforeningen.",
+          "q_ar": "الجسيم",
+          "answer": "inn",
+          "explain_ar": "å melde seg inn i.",
+          "tag": "adverbs"
+        },
+        {
+          "type": "open",
+          "q": "Skriv tre argumenter for å være fagorganisert. Bruk «for det første», «for det andre» og «dessuten».",
+          "q_ar": "اكتب ثلاث حجج للانضمام إلى النقابة.",
+          "answer": "",
+          "reference": "For det første får man hjelp hvis man får problemer på jobben. For det andre forhandler fagforeningen om lønn. Dessuten er det viktig med solidaritet.",
+          "keywords": [
+            "for det første",
+            "for det andre",
+            "dessuten"
+          ],
+          "explain_ar": "انتبه للقلب: For det første får man…",
+          "tag": "connectors"
+        }
+      ],
+      "speaking": [
+        {
+          "no": "Er det vanlig å være medlem i en fagforening i hjemlandet ditt?",
+          "ar": "هل من الشائع الانضمام إلى نقابة في بلدك؟"
+        },
+        {
+          "no": "Hvilke ulemper kan det være med å være fagorganisert?",
+          "ar": "ما عيوب الانضمام إلى نقابة؟"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "id": "comparison", "order": 14, "tag": "comparison", "level": "A2–B1", "chapter": 6, "bookPages": [81, 237],
+  "title": "Gradbøying av adjektiv – komparativ og superlativ", "title_ar": "درجات الصفة: المقارنة والتفضيل",
+  "intro_ar": "للمقارنة نضيف ‎-ere‎ (أكبر من) وللتفضيل ‎-est‎ (الأكبر). الصفات الطويلة تستخدم mer/mest. وهناك صفات شاذة مهمة جداً: god – bedre – best.",
+  "sections": [
+    {
+      "title": "Regelmessig gradbøying", "explain_ar": "positiv (العادية) ← komparativ (-ere + enn) ← superlativ (-est). مع التعريف: den største / det billigste. بعد er بدون تعريف: Han er størst.",
+      "alt_ar": "‎-ere‎ = «أفعل من» بالعربية، و‎-est‎ = «الأفعل». enn = «من» في المقارنة: Oslo er større enn Bergen.",
+      "diagram": { "type": "table", "headers": ["positiv", "komparativ", "superlativ", "bestemt superlativ"], "rows": [
+        ["billig", "billig*ere*", "billig*st*", "den billigste"], ["lang", "lengre", "lengst", "den lengste"], ["vanskelig", "vanskelig*ere*", "vanskelig*st*", "den vanskeligste"], ["interessant", "*mer* interessant", "*mest* interessant", "den mest interessante"]
+      ], "caption_ar": "-ig تأخذ -st (بدون e). الصفات الطويلة والمشتقة (-isk, -ert) تأخذ mer/mest." },
+      "examples": [
+        { "no": "Skolen er *strengere* nå enn før.", "ar": "المدرسة أكثر صرامة الآن من قبل." },
+        { "no": "Det var den *morsomste* turen jeg har vært på.", "ar": "كانت أمتع رحلة قمت بها." }
+      ]
+    },
+    {
+      "title": "Uregelmessige adjektiv", "explain_ar": "احفظ هذه الصفات لأنها تتكرر كثيراً جداً في الكتابة وفي الامتحان.",
+      "alt_ar": "اصنع لها بطاقات: god/bedre/best — mange/flere/flest — mye/mer/mest.",
+      "diagram": { "type": "table", "headers": ["positiv", "komparativ", "superlativ"], "rows": [
+        ["god / bra", "bedre", "best"], ["dårlig / ille", "verre", "verst"], ["stor", "større", "størst"], ["liten", "mindre", "minst"], ["gammel", "eldre", "eldst"], ["ung", "yngre", "yngst"], ["mange", "flere", "flest"], ["mye", "mer", "mest"], ["få", "færre", "færrest"], ["lang", "lengre", "lengst"], ["tung", "tyngre", "tyngst"]
+      ] },
+      "examples": [{ "no": "Det er *bedre* å leie enn å eie når man er ung.", "ar": "من الأفضل أن تستأجر بدلاً من أن تملك عندما تكون شاباً." }]
+    },
+    {
+      "title": "Like – så … som, ikke så … som", "explain_ar": "للمساواة: like + صفة + som (Han er like høy som meg) أو så + صفة + som. للنفي: ikke så + صفة + som.",
+      "alt_ar": "like … som = «بنفس قدر».",
+      "examples": [{ "no": "Skolen i dag er ikke *så streng som* før.", "ar": "مدرسة اليوم ليست صارمة كما كانت من قبل." }]
+    }
+  ],
+  "common_errors": [
+    { "wrong": "mer billig", "right": "billigere", "why_ar": "الصفات القصيرة تأخذ -ere وليس mer." },
+    { "wrong": "Han er eldre enn jeg er gammel / godere", "right": "Han er eldre enn meg. / bedre", "why_ar": "gammel و god شاذتان." },
+    { "wrong": "større som", "right": "større enn", "why_ar": "مع المقارنة نستخدم enn، ومع like/så نستخدم som." },
+    { "wrong": "den mest billig", "right": "den billigste", "why_ar": "تعريف + -este." }
+  ],
+  "exercises": [
+    { "type": "fill", "q": "Det er ___ (billig) å bo på landet enn i byen.", "q_ar": "أرخص", "answer": "billigere", "explain_ar": "billig + ere.", "tag": "comparison" },
+    { "type": "mcq", "q": "Hun snakker norsk ___ enn meg.", "q_ar": "أفضل", "options": ["bedre", "godere", "mer god", "best"], "answer": "bedre", "explain_ar": "god/bra ← bedre.", "tag": "comparison" },
+    { "type": "mcq", "q": "Oslo er den ___ byen i Norge.", "q_ar": "الأكبر", "options": ["største", "størst", "store", "mest stor"], "answer": "største", "explain_ar": "مع den ← største.", "tag": "comparison" },
+    { "type": "mcq", "q": "Denne boka er ___ enn den andre.", "q_ar": "أكثر إثارة", "options": ["mer interessant", "interessantere", "mest interessant", "interessantest"], "answer": "mer interessant", "explain_ar": "interessant طويلة ← mer.", "tag": "comparison" },
+    { "type": "fill", "q": "Det kommer ___ (mange) turister nå enn før.", "q_ar": "أكثر (عدداً)", "answer": "flere", "explain_ar": "mange ← flere (للمعدود).", "tag": "comparison" },
+    { "type": "mcq", "q": "Broren min er like høy ___ meg.", "q_ar": "اختر", "options": ["som", "enn", "så", "at"], "answer": "som", "explain_ar": "like … som.", "tag": "comparison" },
+    { "type": "fill", "q": "Situasjonen ble ___ (dårlig) etter krisen.", "q_ar": "أسوأ", "answer": "verre", "accept": ["dårligere"], "explain_ar": "dårlig ← verre (أو dårligere).", "tag": "comparison" },
+    { "type": "translate", "q": "Oversett til norsk", "q_ar": "أخي الأكبر يسكن في بيرغن.", "answer": "Min eldste bror bor i Bergen", "accept": ["Broren min som er eldst bor i Bergen", "Den eldste broren min bor i Bergen", "Min eldre bror bor i Bergen", "Storebroren min bor i Bergen", "Storebroren min bor i Bergen."], "explain_ar": "gammel ← eldre/eldst. أو storebror.", "tag": "comparison" }
+  ]
+}

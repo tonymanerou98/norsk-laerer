@@ -1,0 +1,48 @@
+{
+  "id": "subordinate", "order": 13, "tag": "subordinate_clause", "level": "B1–B2", "chapter": 5, "bookPages": [73, 239, 241],
+  "title": "Leddsetninger og subjunksjoner", "title_ar": "الجمل التابعة وأدوات الربط التابعة",
+  "intro_ar": "الجملة التابعة لا تستطيع أن تقف وحدها، وتبدأ بأداة ربط تابعة (subjunksjon) مثل at, fordi, hvis, når, som, selv om. داخل الجملة التابعة: الفاعل يأتي مباشرة بعد الأداة، و ikke (والظروف القصيرة) تأتي قبل الفعل!",
+  "sections": [
+    {
+      "title": "Vanlige subjunksjoner", "explain_ar": "at = أنّ. fordi = لأنّ. hvis = إذا (شرط). når = عندما (حاضر/مستقبل أو عادة في الماضي). da = عندما (مرة واحدة في الماضي). selv om = على الرغم من أنّ. mens = بينما. før = قبل أن. etter at = بعد أن. om = هل/إذا (سؤال غير مباشر). som = الذي/التي.",
+      "alt_ar": "قارن بالعربية: «أعرفُ أنّكَ لا تعمل» — بعد «أنّ» يأتي الاسم أولاً. نفس الشيء: «Jeg vet at du ikke jobber».",
+      "diagram": { "type": "table", "headers": ["subjunksjon", "العربية", "eksempel"], "rows": [
+        ["at", "أنّ", "Jeg vet *at* hun har rett."], ["fordi", "لأنّ", "Han mistet jobben *fordi* kaféen gikk konkurs."], ["hvis", "إذا", "*Hvis* jeg følger budsjettet, er gjelda betalt om to år."], ["når", "عندما", "*Når* jeg kommer hjem, lager jeg middag."], ["da", "عندما (مرة في الماضي)", "*Da* jeg var 39 år, ble jeg skilt."], ["selv om", "رغم أنّ", "*Selv om* jeg har jobbet i flere år, har jeg mye å lære."], ["som", "الذي", "Jeg har en venn *som* bor i Bergen."]
+      ] },
+      "examples": [{ "no": "Det er godt å komme på skolen *fordi jeg treffer* andre i samme situasjon.", "ar": "من الجميل أن آتي إلى المدرسة لأنني ألتقي بآخرين في نفس الوضع." }]
+    },
+    {
+      "title": "Ordstilling: subjunksjon – subjekt – ikke – verb", "explain_ar": "في الجملة التابعة لا توجد قاعدة V2. الترتيب: أداة الربط ← الفاعل ← (ikke/aldri/alltid/også/ofte) ← الفعل ← الباقي.",
+      "alt_ar": "حفّظ الجملة النموذجية: «..., fordi jeg ikke har tid» (لأنّي لا أملك الوقت). إذا قلتها صحيحة مرة، ستتذكر الترتيب دائماً.",
+      "diagram": { "type": "slots", "headers": ["subjunksjon", "subjekt", "adverb", "verbal", "resten"], "rows": [
+        ["fordi", "jeg", "ikke", "har", "tid."], ["at", "hun", "alltid", "kommer", "for sent."], ["hvis", "du", "ikke", "forstår", ", må du spørre."], ["selv om", "vi", "ofte", "krangler", "."]
+      ], "caption_ar": "قارن: Jeg har ikke tid (رئيسية: ikke بعد الفعل) ↔ fordi jeg ikke har tid (تابعة: ikke قبل الفعل)." },
+      "examples": [
+        { "no": "Jeg føler at jeg *ikke er* god nok.", "ar": "أشعر أنني لست جيداً بما يكفي." },
+        { "no": "Det er ikke lett *hvis man ikke kan* språket.", "ar": "ليس الأمر سهلاً إذا لم يكن المرء يعرف اللغة." }
+      ]
+    },
+    {
+      "title": "Leddsetning først", "explain_ar": "إذا بدأت الجملة بجملة تابعة، فهي كلها تُحسب «المكان الأول»، ثم يأتي فعل الجملة الرئيسية مباشرة (V2): «Hvis det regner, blir vi hjemme».",
+      "alt_ar": "فاصلة ثم فعل! «Når jeg kommer hjem, ← lager ← jeg middag».",
+      "examples": [{ "no": "*Hvis du gjør en god jobb, har du* større sjanse til å få jobb.", "ar": "إذا قمت بعمل جيد، فلديك فرصة أكبر للحصول على وظيفة." }]
+    }
+  ],
+  "common_errors": [
+    { "wrong": "fordi jeg har ikke tid", "right": "fordi jeg ikke har tid", "why_ar": "في الجملة التابعة ikke قبل الفعل." },
+    { "wrong": "Hvis det regner, vi blir hjemme.", "right": "Hvis det regner, blir vi hjemme.", "why_ar": "بعد جملة تابعة في البداية ← الفعل ثم الفاعل." },
+    { "wrong": "Når jeg var barn, bodde jeg i Aleppo.", "right": "Da jeg var barn, bodde jeg i Aleppo.", "why_ar": "فترة واحدة في الماضي ← da." }
+  ],
+  "exercises": [
+    { "type": "mcq", "q": "Han kom for sent fordi ___.", "q_ar": "اختر الترتيب الصحيح", "options": ["bussen ikke kom", "bussen kom ikke", "ikke bussen kom", "kom ikke bussen"], "answer": "bussen ikke kom", "explain_ar": "جملة تابعة: فاعل + ikke + فعل.", "tag": "subordinate_clause" },
+    { "type": "mcq", "q": "Hvis du har spørsmål, ___ meg.", "q_ar": "اختر", "options": ["kan du ringe", "du kan ringe", "ringe du kan", "du ringe kan"], "answer": "kan du ringe", "explain_ar": "الجملة التابعة في البداية ← فعل + فاعل.", "tag": "subordinate_clause" },
+    { "type": "mcq", "q": "___ jeg var 39 år, ble jeg skilt.", "q_ar": "عندما (مرة في الماضي)", "options": ["Da", "Når", "Hvis", "Om"], "answer": "Da", "explain_ar": "مرة واحدة في الماضي ← da.", "tag": "subordinate_clause" },
+    { "type": "mcq", "q": "Jeg tror ___ hun har rett.", "q_ar": "أنّ", "options": ["at", "som", "om", "hvis"], "answer": "at", "explain_ar": "أعتقد أنّ ← at.", "tag": "subordinate_clause" },
+    { "type": "mcq", "q": "___ jeg har jobbet i mange år, har jeg mye å lære.", "q_ar": "رغم أنّ", "options": ["Selv om", "Fordi", "Hvis", "Derfor"], "answer": "Selv om", "explain_ar": "تناقض مع الجملة الرئيسية ← selv om.", "tag": "subordinate_clause" },
+    { "type": "order", "q": "Lag en riktig setning", "q_ar": "رتّب الكلمات", "options": ["Jeg", "er glad", "at", "jeg", "ikke", "bor", "alene"], "answer": "Jeg er glad at jeg ikke bor alene", "explain_ar": "بعد at: فاعل + ikke + فعل.", "tag": "subordinate_clause" },
+    { "type": "fill", "q": "Han sier at han ___ (ikke, ha) tid i dag.", "q_ar": "اكتب ikke والفعل بالترتيب الصحيح", "answer": "ikke har", "explain_ar": "جملة تابعة ← ikke har.", "tag": "subordinate_clause" },
+    { "type": "tf", "q": "«Selv om jeg er trøtt, jeg går på kurs» er riktig.", "q_ar": "صح أم خطأ؟", "options": ["Riktig", "Galt"], "answer": "Galt", "explain_ar": "الصحيح: Selv om jeg er trøtt, går jeg på kurs.", "tag": "subordinate_clause" },
+    { "type": "translate", "q": "Oversett til norsk", "q_ar": "أتعلم النرويجية لأنني أريد أن أعمل كمهندس.", "answer": "Jeg lærer norsk fordi jeg vil jobbe som ingeniør", "accept": ["Jeg lærer norsk fordi jeg ønsker å jobbe som ingeniør", "Jeg lærer norsk, fordi jeg vil jobbe som ingeniør", "Jeg lærer norsk fordi jeg vil arbeide som ingeniør"], "explain_ar": "fordi + فاعل + فعل. vil + مصدر بدون å.", "tag": "subordinate_clause" },
+    { "type": "translate", "q": "Oversett til norsk", "q_ar": "إذا لم يكن لديك وقت، يمكننا أن نلتقي غداً.", "answer": "Hvis du ikke har tid, kan vi møtes i morgen", "accept": ["Hvis du ikke har tid, kan vi treffes i morgen", "Hvis du ikke har tid kan vi møtes i morgen", "Hvis du ikke har tid, kan vi treffe hverandre i morgen"], "explain_ar": "hvis du ikke har (ikke قبل الفعل) + فاصلة + kan vi (قلب).", "tag": "subordinate_clause" }
+  ]
+}

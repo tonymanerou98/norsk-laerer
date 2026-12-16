@@ -1,0 +1,39 @@
+{
+  "id": "det", "order": 17, "tag": "det_sentence", "level": "B1–B2", "chapter": 9, "bookPages": [119, 240],
+  "title": "Det-setninger: formelt subjekt, presentering og utbrytning", "title_ar": "الجمل التي تبدأ بـ det",
+  "intro_ar": "النرويجية تحتاج دائماً فاعلاً. عندما لا يوجد فاعل حقيقي (الطقس، الوقت، det er viktig å…) نستخدم det. ونستخدم det er/det var لتقديم شيء جديد (Det står en mann der) أو لإبراز جزء من الجملة (Det var Ali som ringte).",
+  "sections": [
+    {
+      "title": "Formelt subjekt", "explain_ar": "Det regner. Det er kaldt. Det er viktig å trene. Det tar to timer. في العربية نقول «تُمطر» بدون فاعل ظاهر، لكن النرويجية تحتاج det.",
+      "alt_ar": "إذا كانت جملتك تبدأ بـ «من المهم أن…» أو «من الصعب…» ← Det er viktig å… / Det er vanskelig å…",
+      "examples": [
+        { "no": "*Det er* viktig å ta vare på helsa.", "ar": "من المهم الاعتناء بالصحة." },
+        { "no": "*Det* blir mer og mer vanlig å trene.", "ar": "يصبح التمرين أكثر فأكثر شيوعاً." }
+      ]
+    },
+    {
+      "title": "Presenteringssetning", "explain_ar": "عندما نقدّم فاعلاً غير معرّف (جديداً): بدلاً من «En mann står der» نقول «Det står en mann der». الأفعال الشائعة: være, finnes, bo, sitte, stå, ligge, komme, skje.",
+      "alt_ar": "تشبه «يوجد…/هناك…» بالعربية. Det finnes mange treningssentre = توجد مراكز تدريب كثيرة.",
+      "diagram": { "type": "transform", "rows": [["Mange mennesker bor i Oslo.", "*Det bor* mange mennesker i Oslo."], ["En ulykke skjedde i går.", "*Det skjedde* en ulykke i går."], ["Mange livsstilssykdommer finnes.", "*Det finnes* mange livsstilssykdommer."]] },
+      "examples": [{ "no": "*Det er* mange som sliter med psykiske problemer.", "ar": "هناك كثيرون يعانون من مشاكل نفسية." }]
+    },
+    {
+      "title": "Utbrytning: det er/var … som", "explain_ar": "لإبراز جزء معيّن: «Kristin handlet mat» ← «Det var Kristin som handlet mat» (كانت كريستين هي التي…). إذا كان الجزء المبرَز ليس فاعلاً نحذف som غالباً: «Det var i går (at) hun kom».",
+      "alt_ar": "مثل «إنّ… هو الذي…» للتوكيد.",
+      "examples": [{ "no": "*Det er* kostholdet *som* er det største problemet.", "ar": "النظام الغذائي هو المشكلة الأكبر." }]
+    }
+  ],
+  "common_errors": [
+    { "wrong": "Er viktig å sove nok.", "right": "Det er viktig å sove nok.", "why_ar": "الجملة تحتاج فاعلاً ← det." },
+    { "wrong": "Det er mange mennesker bor i byen.", "right": "Det er mange mennesker som bor i byen.", "why_ar": "نحتاج som لربط الجملة الثانية." },
+    { "wrong": "Det er en restaurant? / Har en restaurant her.", "right": "Det er en restaurant her.", "why_ar": "«يوجد» ← det er / det finnes، وليس har." }
+  ],
+  "exercises": [
+    { "type": "mcq", "q": "___ mange som trener på treningssenter.", "q_ar": "هناك كثيرون", "options": ["Det er", "Der er", "Er det", "Det har"], "answer": "Det er", "explain_ar": "تقديم ← Det er.", "tag": "det_sentence" },
+    { "type": "fill", "q": "___ er viktig å spise sunt.", "q_ar": "من المهم", "answer": "Det", "explain_ar": "فاعل شكلي ← Det.", "tag": "det_sentence" },
+    { "type": "mcq", "q": "Det ___ mange typer psykiske lidelser.", "q_ar": "توجد", "options": ["finnes", "har", "finner", "gir"], "answer": "finnes", "explain_ar": "det finnes = توجد.", "tag": "det_sentence" },
+    { "type": "mcq", "q": "Det var mora mi ___ lærte meg å lage mat.", "q_ar": "التي", "options": ["som", "at", "hvem", "der"], "answer": "som", "explain_ar": "إبراز الفاعل ← det var … som.", "tag": "det_sentence" },
+    { "type": "order", "q": "Lag en presenteringssetning", "q_ar": "رتّب: يجلس رجل على المقعد", "options": ["Det", "sitter", "en mann", "på benken"], "answer": "Det sitter en mann på benken", "explain_ar": "Det + فعل + فاعل غير معرّف.", "tag": "det_sentence" },
+    { "type": "translate", "q": "Oversett til norsk", "q_ar": "من الصعب أن تغيّر عاداتك.", "answer": "Det er vanskelig å endre vanene sine", "accept": ["Det er vanskelig å forandre vanene sine", "Det er vanskelig å endre vanene dine", "Det er vanskelig å endre vaner"], "explain_ar": "Det er vanskelig å + مصدر.", "tag": "det_sentence" }
+  ]
+}

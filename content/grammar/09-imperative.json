@@ -1,0 +1,37 @@
+{
+  "id": "imperative", "order": 9, "tag": "imperative", "level": "A2–B1", "chapter": 3, "bookPages": [43, 47],
+  "title": "Imperativ og «jo»", "title_ar": "فعل الأمر والجواب بـ jo",
+  "intro_ar": "فعل الأمر في النرويجية سهل: احذف حرف e من آخر المصدر. والكلمة jo تُستخدم بدل ja عندما يكون السؤال منفياً.",
+  "sections": [
+    {
+      "title": "Imperativ = infinitiv minus -e", "explain_ar": "å kjøre ← Kjør! / å lese ← Les! / å legge ← Legg! إذا كان المصدر لا ينتهي بـ e (å gå, å bo) يبقى كما هو: Gå! Bo!",
+      "alt_ar": "فعل الأمر = جذر الفعل. لا يتغير مع المفرد أو الجمع. للتلطيف أضف: «vær så snill» أو «er du snill».",
+      "diagram": { "type": "transform", "rows": [["å legge", "Legg bort mobilen!"], ["å huske", "Husk foreldremøtet!"], ["å ta", "Ta opp boka!"], ["å være", "Vær en god modell!"], ["å skynde seg", "Skynd deg!"]] },
+      "examples": [
+        { "no": "*Sett* grenser for barna!", "ar": "ضع حدوداً للأطفال!" },
+        { "no": "*Gi* barna ros og skryt.", "ar": "امدح الأطفال وشجّعهم." }
+      ]
+    },
+    {
+      "title": "Ja eller jo?", "explain_ar": "إذا كان السؤال يحتوي على ikke وجوابك إيجابي ← jo (مثل «بلى» في العربية). إذا كان السؤال بدون ikke ← ja.",
+      "alt_ar": "jo = بلى. «ألا تساعدني؟ – بلى!» = «Kan du ikke hjelpe meg? – Jo!»",
+      "diagram": { "type": "table", "headers": ["spørsmål", "positivt svar", "negativt svar"], "rows": [
+        ["Har vi lekser?", "*Ja*, vi har fem oppgaver.", "Nei, vi har ikke lekser."], ["Har vi *ikke* lekser?", "*Jo*, vi har fem oppgaver.", "Nei, vi har ikke lekser."]
+      ] },
+      "examples": [{ "no": "Kan du ikke hjelpe meg? – *Jo*, det er klart jeg kan hjelpe deg.", "ar": "ألا تستطيع مساعدتي؟ – بلى، طبعاً أستطيع." }]
+    }
+  ],
+  "common_errors": [
+    { "wrong": "Kjøre forsiktig!", "right": "Kjør forsiktig!", "why_ar": "الأمر = المصدر بدون e." },
+    { "wrong": "Skal du ikke komme? – Ja.", "right": "– Jo.", "why_ar": "سؤال منفي + جواب إيجابي ← jo." }
+  ],
+  "exercises": [
+    { "type": "fill", "q": "(å legge) ___ bort mobilen hvis jeg skal hjelpe deg!", "q_ar": "اكتب فعل الأمر", "answer": "Legg", "explain_ar": "legge – e = Legg.", "tag": "imperative" },
+    { "type": "mcq", "q": "___ deg, bussen kommer!", "q_ar": "استعجل!", "options": ["Skynd", "Skynde", "Skynder", "Skyndet"], "answer": "Skynd", "explain_ar": "å skynde seg ← Skynd deg!", "tag": "imperative" },
+    { "type": "fill", "q": "(å være) ___ konsekvent!", "q_ar": "اكتب فعل الأمر", "answer": "Vær", "explain_ar": "være ← Vær.", "tag": "imperative" },
+    { "type": "mcq", "q": "Har du ikke spist? – ___, jeg spiste for en time siden.", "q_ar": "اختر", "options": ["Jo", "Ja", "Nei", "Jaså"], "answer": "Jo", "explain_ar": "سؤال منفي + جواب إيجابي ← Jo.", "tag": "jo" },
+    { "type": "mcq", "q": "Har du spist? – ___, jeg har spist.", "q_ar": "اختر", "options": ["Ja", "Jo", "Nei", "Ikke"], "answer": "Ja", "explain_ar": "سؤال غير منفي ← Ja.", "tag": "jo" },
+    { "type": "fill", "q": "(å huske) ___ foreldremøtet på mandag!", "q_ar": "اكتب فعل الأمر", "answer": "Husk", "explain_ar": "huske ← Husk.", "tag": "imperative" },
+    { "type": "translate", "q": "Oversett til norsk", "q_ar": "افتح الكتاب على صفحة 23.", "answer": "Ta opp boka på side 23", "accept": ["Åpne boka på side 23", "Åpne boken på side 23", "Ta opp boken på side 23"], "explain_ar": "الأمر: Åpne / Ta opp + boka.", "tag": "imperative" }
+  ]
+}

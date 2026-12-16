@@ -1,0 +1,30 @@
+{
+  "id": "participle", "order": 23, "tag": "participle", "level": "B2", "chapter": 15, "bookPages": [207, 237],
+  "title": "Presens partisipp", "title_ar": "اسم الفاعل (presens partisipp)",
+  "intro_ar": "اسم الفاعل = مصدر + ‎-ende‎: sove ← sovende، gå ← gående. يُستخدم كصفة (et sovende barn = طفل نائم)، كظرف (Han kom løpende = جاء راكضاً)، وفي تعابير مثل ble stående/sittende/liggende (بقي واقفاً/جالساً/مستلقياً).",
+  "sections": [
+    {
+      "title": "Form og bruk", "explain_ar": "الشكل لا يتغير أبداً (لا -t ولا -e إضافية). كصفة: en spennende film, en lovende student. مع bli: Han ble stående og se på = بقي واقفاً ينظر. مع komme: Hunden kom løpende = جاء الكلب راكضاً.",
+      "alt_ar": "‎-ende‎ تشبه «‎-ing‎» الإنجليزية أو وزن «فاعِل» العربي: spennende = مثير، gående = ماشٍ.",
+      "diagram": { "type": "table", "headers": ["verb", "presens partisipp", "eksempel"], "rows": [
+        ["spenne", "spenn*ende*", "en spennende bok"], ["sitte", "sitt*ende*", "Hun ble sittende i timevis."], ["stå", "stå*ende*", "Vi ble stående og vente."], ["ligge", "ligg*ende*", "Boka ble liggende på bordet."], ["løpe", "løp*ende*", "Barna kom løpende."], ["følge", "følg*ende*", "Les følgende tekst."]
+      ] },
+      "examples": [
+        { "no": "Hun *ble stående* og se på utsikten.", "ar": "ظلّت واقفة تنظر إلى المنظر." },
+        { "no": "Folkemusikken er en *levende* tradisjon.", "ar": "الموسيقى الشعبية تقليد حيّ." }
+      ]
+    }
+  ],
+  "common_errors": [
+    { "wrong": "en spennendet film / spennende-e", "right": "en spennende film / et spennende program", "why_ar": "اسم الفاعل لا يتغير." },
+    { "wrong": "Han ble stå og vente.", "right": "Han ble stående og vente.", "why_ar": "bli + اسم الفاعل." }
+  ],
+  "exercises": [
+    { "type": "fill", "q": "Det var en veldig ___ (spenne) fotballkamp.", "q_ar": "مثيرة", "answer": "spennende", "explain_ar": "spenne + nde.", "tag": "participle" },
+    { "type": "mcq", "q": "Etter konserten ble vi ___ og snakke.", "q_ar": "بقينا جالسين", "options": ["sittende", "sitte", "satt", "sittet"], "answer": "sittende", "explain_ar": "bli + اسم الفاعل.", "tag": "participle" },
+    { "type": "mcq", "q": "Barna kom ___ mot oss.", "q_ar": "راكضين", "options": ["løpende", "løpt", "løper", "å løpe"], "answer": "løpende", "explain_ar": "komme + اسم الفاعل.", "tag": "participle" },
+    { "type": "fill", "q": "Svar på ___ (følge) spørsmål.", "q_ar": "الأسئلة التالية", "answer": "følgende", "explain_ar": "følge ← følgende.", "tag": "participle" },
+    { "type": "tf", "q": "«Et sovende barn» er riktig.", "q_ar": "صح أم خطأ؟", "options": ["Riktig", "Galt"], "answer": "Riktig", "explain_ar": "اسم الفاعل لا يتغير مع et.", "tag": "participle" },
+    { "type": "translate", "q": "Oversett til norsk", "q_ar": "بقي الكتاب ملقىً على الطاولة.", "answer": "Boka ble liggende på bordet", "accept": ["Boken ble liggende på bordet"], "explain_ar": "bli liggende.", "tag": "participle" }
+  ]
+}

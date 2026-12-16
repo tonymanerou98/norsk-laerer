@@ -1,0 +1,993 @@
+{
+  "no": 2,
+  "title": "Veien til arbeid i et nytt land",
+  "title_ar": "الطريق إلى العمل في بلد جديد",
+  "pages": [
+    25,
+    35
+  ],
+  "emoji": "💼",
+  "theme_ar": "كيف تجد عملاً في النرويج: التدريب العملي، العمل التطوعي، الشبكة الاجتماعية، نصائح من Nav، ومقابلة مع رائد أعمال.",
+  "grammar": [
+    "infinitive",
+    "verbs",
+    "reflexive",
+    "future",
+    "pronouns"
+  ],
+  "lessons": [
+    {
+      "id": "2.1",
+      "title": "Hva gjør du for å skaffe deg jobb?",
+      "title_ar": "ماذا تفعل لتحصل على عمل؟",
+      "page": 26,
+      "pageEnd": 27,
+      "emoji": "🔎",
+      "summary_ar": "أربعة أشخاص يحكون كيف يحاولون الحصول على عمل: آدم (تدريب في مركز رعاية مسنين ويحتاج شهادة مهنية)، بلال (أرسل 30 طلباً وبنى شبكة معارف بالعمل التطوعي في الصليب الأحمر)، دانييلا (طبيبة أسنان تحتاج B2 وترخيصاً)، وخالد (حلاق يتدرب في صالون).",
+      "goals_ar": [
+        "الحديث عن أهدافك المهنية",
+        "المصدر مع å وبدون å (بعد الأفعال المساعدة)",
+        "مفردات: fagbrev, autorisasjon, nettverk, frivillig arbeid"
+      ],
+      "text": [
+        {
+          "no": "Adam har praksis på et omsorgssenter. Sjefen er fornøyd med ham, og han kan kanskje få sommerjobb.",
+          "ar": "آدم يتدرب في مركز رعاية. المدير راضٍ عنه، وقد يحصل على عمل صيفي."
+        },
+        {
+          "no": "Uten fagbrev får han ikke fast stilling, så han har søkt om å begynne på videregående.",
+          "ar": "بدون شهادة مهنية لن يحصل على وظيفة ثابتة، لذلك قدّم طلباً ليبدأ في المدرسة الثانوية."
+        },
+        {
+          "no": "Belal har søkt på over tretti stillinger, men ingen har svart ham.",
+          "ar": "قدّم بلال على أكثر من ثلاثين وظيفة، لكن لم يردّ عليه أحد."
+        },
+        {
+          "no": "Han gjør frivillig arbeid i Røde Kors. Der får han et nettverk, og nå jobber han litt i en matbutikk.",
+          "ar": "يقوم بعمل تطوعي في الصليب الأحمر. هناك يكوّن شبكة معارف، والآن يعمل قليلاً في متجر أغذية."
+        },
+        {
+          "no": "Daniela er utdannet tannlege, men hun har ikke autorisasjon i Norge ennå. Først må hun bestå B2 på norskprøven.",
+          "ar": "دانييلا طبيبة أسنان، لكنها لم تحصل على الترخيص في النرويج بعد. أولاً يجب أن تنجح في مستوى B2 في امتحان النرويجية."
+        },
+        {
+          "no": "Khalid jobbet som frisør i hjemlandet. Nå er han i en frisørsalong to dager i uka. Han rydder, vasker hår og står i kassa.",
+          "ar": "عمل خالد حلاقاً في بلده. الآن هو في صالون حلاقة يومين في الأسبوع. يرتّب ويغسل الشعر ويقف على الصندوق."
+        },
+        {
+          "no": "Alle fire har et mål, og alle jobber hardt for å nå målet sitt.",
+          "ar": "لكل واحد من الأربعة هدف، وكلهم يعملون بجد لتحقيق هدفهم."
+        }
+      ],
+      "vocab": [
+        {
+          "no": "å skaffe seg",
+          "ar": "يحصل على، يؤمّن لنفسه",
+          "emoji": "🤲",
+          "pos": "verb (refl.)",
+          "forms": "skaffer – skaffet – har skaffet",
+          "ex": "Hvordan skaffet du deg jobb?",
+          "ex_ar": "كيف حصلت على عمل؟",
+          "img": ""
+        },
+        {
+          "no": "et fagbrev",
+          "ar": "شهادة مهنية (حرفة)",
+          "emoji": "📜",
+          "pos": "subst. n",
+          "forms": "et fagbrev – fagbrevet – fagbrev",
+          "ex": "Hun tok fagbrev som helsefagarbeider.",
+          "ex_ar": "حصلت على شهادة مهنية كعاملة صحية.",
+          "img": ""
+        },
+        {
+          "no": "en arbeidserfaring",
+          "ar": "خبرة عملية",
+          "emoji": "🧰",
+          "pos": "subst. m",
+          "forms": "en arbeidserfaring – -en",
+          "ex": "Det er vanskelig å få jobb uten arbeidserfaring.",
+          "ex_ar": "من الصعب الحصول على عمل دون خبرة.",
+          "img": ""
+        },
+        {
+          "no": "frivillig",
+          "ar": "تطوّعي، طوعي",
+          "emoji": "🙋",
+          "pos": "adj.",
+          "forms": "frivillig – frivillig – frivillige",
+          "ex": "Han gjør frivillig arbeid i Røde Kors.",
+          "ex_ar": "يقوم بعمل تطوعي في الصليب الأحمر.",
+          "img": "volunteering"
+        },
+        {
+          "no": "et nettverk",
+          "ar": "شبكة علاقات",
+          "emoji": "🕸️",
+          "pos": "subst. n",
+          "forms": "et nettverk – nettverket – nettverk",
+          "ex": "Et godt nettverk er viktig.",
+          "ex_ar": "شبكة علاقات جيدة مهمة.",
+          "img": ""
+        },
+        {
+          "no": "en tannlege",
+          "ar": "طبيب أسنان",
+          "emoji": "🦷",
+          "pos": "subst. m",
+          "forms": "en tannlege – tannlegen – tannleger",
+          "ex": "Hun er utdannet tannlege.",
+          "ex_ar": "هي طبيبة أسنان (بالدراسة).",
+          "img": "dentist"
+        },
+        {
+          "no": "en autorisasjon",
+          "ar": "ترخيص مزاولة المهنة",
+          "emoji": "🪪",
+          "pos": "subst. m",
+          "forms": "en autorisasjon – -en – -er",
+          "ex": "Leger trenger autorisasjon.",
+          "ex_ar": "يحتاج الأطباء إلى ترخيص.",
+          "img": ""
+        },
+        {
+          "no": "en frisør",
+          "ar": "حلاق، مصفف شعر",
+          "emoji": "💇",
+          "pos": "subst. m",
+          "forms": "en frisør – frisøren – frisører",
+          "ex": "Han drømmer om å jobbe som frisør.",
+          "ex_ar": "يحلم بأن يعمل حلاقاً.",
+          "img": "hairdresser"
+        },
+        {
+          "no": "å bestå",
+          "ar": "ينجح (في امتحان)",
+          "emoji": "✅",
+          "pos": "verb",
+          "forms": "består – besto – har bestått",
+          "ex": "Jeg besto norskprøven.",
+          "ex_ar": "نجحت في امتحان النرويجية.",
+          "img": ""
+        },
+        {
+          "no": "et omsorgssenter",
+          "ar": "مركز رعاية للمسنين",
+          "emoji": "🏥",
+          "pos": "subst. n",
+          "forms": "et omsorgssenter – -senteret – -sentre",
+          "ex": "Hun jobber på et omsorgssenter.",
+          "ex_ar": "تعمل في مركز رعاية.",
+          "img": "nursing home"
+        }
+      ],
+      "expressions": [
+        {
+          "no": "å få en fot innenfor",
+          "ar": "يضع قدماً في الداخل (يدخل المجال)"
+        },
+        {
+          "no": "å få god kontakt med",
+          "ar": "يكوّن علاقة جيدة مع"
+        },
+        {
+          "no": "å bruke tid på",
+          "ar": "يقضي الوقت في"
+        },
+        {
+          "no": "å jobbe hardt",
+          "ar": "يعمل بجد"
+        }
+      ],
+      "exercises": [
+        {
+          "type": "mcq",
+          "q": "Hva trenger Daniela for å jobbe som tannlege i Norge?",
+          "q_ar": "ماذا تحتاج دانييلا لتعمل طبيبة أسنان في النرويج؟",
+          "options": [
+            "B2 og autorisasjon",
+            "Fagbrev",
+            "Et nettverk i Røde Kors",
+            "Sommerjobb"
+          ],
+          "answer": "B2 og autorisasjon",
+          "explain_ar": "تحتاج B2 ثم دورات واختبارات للترخيص.",
+          "tag": "reading"
+        },
+        {
+          "type": "mcq",
+          "q": "Hvordan fikk Belal jobb i matbutikken?",
+          "q_ar": "كيف حصل بلال على عمل في المتجر؟",
+          "options": [
+            "Gjennom kontakter fra Røde Kors",
+            "Han sendte en søknad",
+            "Nav hjalp ham",
+            "Han så annonsen på internett"
+          ],
+          "answer": "Gjennom kontakter fra Røde Kors",
+          "explain_ar": "تعرّف على ابن رجل مسن عبر الصليب الأحمر.",
+          "tag": "reading"
+        },
+        {
+          "type": "mcq",
+          "q": "Jeg drømmer om ___ som frisør.",
+          "q_ar": "أحلم بأن أعمل",
+          "options": [
+            "å jobbe",
+            "jobbe",
+            "jobber",
+            "å jobber"
+          ],
+          "answer": "å jobbe",
+          "explain_ar": "بعد حرف الجر (om) ← å + مصدر.",
+          "tag": "infinitive"
+        },
+        {
+          "type": "mcq",
+          "q": "Jeg kan ___ sommerjobb.",
+          "q_ar": "يمكنني أن أحصل",
+          "options": [
+            "få",
+            "å få",
+            "får",
+            "fått"
+          ],
+          "answer": "få",
+          "explain_ar": "بعد kan ← مصدر بدون å.",
+          "tag": "infinitive"
+        },
+        {
+          "type": "fill",
+          "q": "Belal ___ (sende, perfektum) minst tretti søknader.",
+          "q_ar": "اكتب: لقد أرسل",
+          "answer": "har sendt",
+          "explain_ar": "perfektum = har + sendt.",
+          "tag": "verb_tense"
+        },
+        {
+          "type": "tf",
+          "q": "Khalid har utdanning som frisør fra Norge.",
+          "q_ar": "صح أم خطأ؟",
+          "options": [
+            "Riktig",
+            "Galt"
+          ],
+          "answer": "Galt",
+          "explain_ar": "«han har ikke utdanning som frisør».",
+          "tag": "reading"
+        },
+        {
+          "type": "open",
+          "q": "Hva er målet ditt i Norge, og hva gjør du for å nå det?",
+          "q_ar": "ما هدفك في النرويج وماذا تفعل لتحققه؟",
+          "answer": "",
+          "reference": "Målet mitt er å jobbe som sykepleier. Derfor lærer jeg norsk hver dag, og jeg skal søke på et kurs. Jeg gjør også frivillig arbeid for å skaffe meg et nettverk.",
+          "keywords": [
+            "målet mitt|jeg vil|jeg ønsker",
+            "derfor|for å",
+            "norsk|kurs|utdanning|nettverk"
+          ],
+          "explain_ar": "استخدم: Målet mitt er å… / For å nå målet…",
+          "tag": "reading"
+        }
+      ],
+      "speaking": [
+        {
+          "no": "Hva jobbet du med i hjemlandet?",
+          "ar": "ماذا كان عملك في بلدك؟"
+        },
+        {
+          "no": "Hva slags jobb kan du tenke deg i Norge?",
+          "ar": "ما نوع العمل الذي تتمناه في النرويج؟"
+        },
+        {
+          "no": "Hva gjør du for å nå målene dine?",
+          "ar": "ماذا تفعل لتحقق أهدافك؟"
+        }
+      ]
+    },
+    {
+      "id": "2.2",
+      "title": "Innvandrere lærer norsk av eldre hjelpetrengende",
+      "title_ar": "مهاجرون يتعلمون النرويجية من مسنين محتاجين للمساعدة",
+      "page": 28,
+      "pageEnd": 29,
+      "emoji": "👵",
+      "summary_ar": "مقال عن مشروع يزور فيه المهاجرون كبار السن الذين يحتاجون مساعدة: المهاجر يساعد ويرافق، والمسن يتحدث معه بالنرويجية. الطرفان يستفيدان (vinn-vinn).",
+      "goals_ar": [
+        "فهم مقال صحفي",
+        "preteritum و perfektum",
+        "مفردات الرعاية والتطوع"
+      ],
+      "text": [
+        {
+          "no": "Mange eldre bor alene og føler seg ensomme.",
+          "ar": "كثير من المسنين يعيشون وحدهم ويشعرون بالوحدة."
+        },
+        {
+          "no": "Samtidig ønsker mange innvandrere å snakke mer norsk.",
+          "ar": "في الوقت نفسه يرغب كثير من المهاجرين في التحدث بالنرويجية أكثر."
+        },
+        {
+          "no": "I et prosjekt besøker innvandrere eldre hjelpetrengende én gang i uka.",
+          "ar": "في مشروع ما، يزور المهاجرون المسنين المحتاجين للمساعدة مرة في الأسبوع."
+        },
+        {
+          "no": "De drikker kaffe, går tur, handler og prater sammen.",
+          "ar": "يشربون القهوة ويتمشون ويتسوقون ويتحدثون معاً."
+        },
+        {
+          "no": "De eldre får selskap og hjelp, og innvandrerne får øve på språket og lære om norsk kultur.",
+          "ar": "يحصل المسنون على الرفقة والمساعدة، ويحصل المهاجرون على فرصة التمرن على اللغة والتعرف على الثقافة النرويجية."
+        },
+        {
+          "no": "Noen deltakere har fått jobb i eldreomsorgen etter prosjektet.",
+          "ar": "بعض المشاركين حصلوا على عمل في رعاية المسنين بعد المشروع."
+        },
+        {
+          "no": "Det er en vinn-vinn-situasjon for begge parter.",
+          "ar": "إنه وضع مربح للطرفين."
+        }
+      ],
+      "vocab": [
+        {
+          "no": "hjelpetrengende",
+          "ar": "محتاج للمساعدة",
+          "emoji": "🧓",
+          "pos": "adj.",
+          "forms": "uendret",
+          "ex": "Hun besøker en hjelpetrengende dame.",
+          "ex_ar": "تزور سيدة محتاجة للمساعدة.",
+          "img": ""
+        },
+        {
+          "no": "et selskap",
+          "ar": "رفقة؛ أيضاً: شركة",
+          "emoji": "☕",
+          "pos": "subst. n",
+          "forms": "et selskap – selskapet – selskaper",
+          "ex": "Hun er glad for å få selskap.",
+          "ex_ar": "هي سعيدة بأن يكون لها رفيق.",
+          "img": ""
+        },
+        {
+          "no": "en eldreomsorg",
+          "ar": "رعاية المسنين",
+          "emoji": "🤝",
+          "pos": "subst. m",
+          "forms": "en eldreomsorg – -en",
+          "ex": "Det trengs flere ansatte i eldreomsorgen.",
+          "ex_ar": "هناك حاجة لموظفين أكثر في رعاية المسنين.",
+          "img": "elderly care"
+        },
+        {
+          "no": "å øve",
+          "ar": "يتمرّن",
+          "emoji": "🔁",
+          "pos": "verb",
+          "forms": "øver – øvde – har øvd",
+          "ex": "Jeg øver på uttalen hver dag.",
+          "ex_ar": "أتمرن على النطق كل يوم.",
+          "img": ""
+        },
+        {
+          "no": "en deltaker",
+          "ar": "مشارك",
+          "emoji": "🙋‍♀️",
+          "pos": "subst. m",
+          "forms": "en deltaker – deltakeren – deltakere",
+          "ex": "Kurset har tolv deltakere.",
+          "ex_ar": "في الدورة اثنا عشر مشاركاً.",
+          "img": ""
+        },
+        {
+          "no": "å prate",
+          "ar": "يدردش، يتحدث",
+          "emoji": "💬",
+          "pos": "verb",
+          "forms": "prater – pratet – har pratet",
+          "ex": "Vi pratet i to timer.",
+          "ex_ar": "تحدثنا ساعتين.",
+          "img": ""
+        },
+        {
+          "no": "alene",
+          "ar": "وحده",
+          "emoji": "🧍",
+          "pos": "adv.",
+          "forms": "",
+          "ex": "Hun bor alene.",
+          "ex_ar": "تعيش وحدها.",
+          "img": ""
+        }
+      ],
+      "expressions": [
+        {
+          "no": "en vinn-vinn-situasjon",
+          "ar": "وضع مربح للطرفين"
+        },
+        {
+          "no": "begge parter",
+          "ar": "كلا الطرفين"
+        },
+        {
+          "no": "å gå tur",
+          "ar": "يتمشّى"
+        }
+      ],
+      "exercises": [
+        {
+          "type": "mcq",
+          "q": "Hva får innvandrerne ut av prosjektet?",
+          "q_ar": "ماذا يستفيد المهاجرون من المشروع؟",
+          "options": [
+            "Språkøving og kunnskap om kultur",
+            "Penger",
+            "En leilighet",
+            "Autorisasjon"
+          ],
+          "answer": "Språkøving og kunnskap om kultur",
+          "explain_ar": "«øve på språket og lære om norsk kultur».",
+          "tag": "reading"
+        },
+        {
+          "type": "tf",
+          "q": "Prosjektet hjelper bare innvandrerne.",
+          "q_ar": "صح أم خطأ؟",
+          "options": [
+            "Riktig",
+            "Galt"
+          ],
+          "answer": "Galt",
+          "explain_ar": "إنه vinn-vinn: الطرفان يستفيدان.",
+          "tag": "reading"
+        },
+        {
+          "type": "mcq",
+          "q": "I går ___ jeg på besøk hos en eldre dame.",
+          "q_ar": "الماضي البسيط",
+          "options": [
+            "var",
+            "har vært",
+            "er",
+            "være"
+          ],
+          "answer": "var",
+          "explain_ar": "i går ← preteritum، ولاحظ القلب: I går var jeg.",
+          "tag": "verb_tense"
+        },
+        {
+          "type": "mcq",
+          "q": "Jeg ___ aldri ___ i Bergen.",
+          "q_ar": "لم أكن أبداً (حتى الآن)",
+          "options": [
+            "har … vært",
+            "var … vært",
+            "er … vær",
+            "har … var"
+          ],
+          "answer": "har … vært",
+          "explain_ar": "خبرة حتى الآن ← perfektum.",
+          "tag": "verb_tense"
+        },
+        {
+          "type": "fill",
+          "q": "Vi ___ (prate, preteritum) sammen i to timer.",
+          "q_ar": "اكتب الماضي",
+          "answer": "pratet",
+          "explain_ar": "prate – pratet.",
+          "tag": "verb_form"
+        },
+        {
+          "type": "translate",
+          "q": "Oversett til norsk",
+          "q_ar": "تعيش جدتي وحدها.",
+          "answer": "Bestemoren min bor alene",
+          "accept": [
+            "Bestemora mi bor alene",
+            "Min bestemor bor alene",
+            "Mormoren min bor alene",
+            "Mormora mi bor alene",
+            "Farmoren min bor alene",
+            "Farmora mi bor alene"
+          ],
+          "explain_ar": "bestemor/mormor/farmor + ضمير الملكية.",
+          "tag": "vocabulary"
+        }
+      ],
+      "speaking": [
+        {
+          "no": "Hvordan kan man øve på norsk utenfor klasserommet?",
+          "ar": "كيف يمكن التمرن على النرويجية خارج الصف؟"
+        },
+        {
+          "no": "Hvordan blir eldre tatt vare på i hjemlandet ditt?",
+          "ar": "كيف يُعتنى بالمسنين في بلدك؟"
+        }
+      ]
+    },
+    {
+      "id": "2.3",
+      "title": "Gode råd fra Nav",
+      "title_ar": "نصائح جيدة من Nav",
+      "page": 30,
+      "pageEnd": 31,
+      "emoji": "🏢",
+      "summary_ar": "موظفتان في Nav تنصحان المهاجرين: اللغة ليست كل شيء؛ استثمر في التعليم (المهني خاصة)، ابنِ شبكة علاقات لأن أغلب الوظائف لا تُعلن، كن واقعياً ومستعداً للانتقال وتكيّف مع ثقافة العمل.",
+      "goals_ar": [
+        "فهم نص نصائح",
+        "صيغة الأمر (Sats på…)",
+        "مفردات سوق العمل"
+      ],
+      "text": [
+        {
+          "no": "Åshild og Marianne er rådgivere i Nav og hjelper flyktninger og innvandrere.",
+          "ar": "أوشيلد وماريانه مستشارتان في «ناف» وتساعدان اللاجئين والمهاجرين."
+        },
+        {
+          "no": "Ifølge dem er norsken viktig, men den alene gir ikke jobb. Du må også kjenne kulturen og vise deg fra din beste side.",
+          "ar": "بحسب رأيهما النرويجية مهمة، لكنها وحدها لا تعطيك عملاً. يجب أيضاً أن تعرف الثقافة وأن تُظهر أفضل ما لديك."
+        },
+        {
+          "no": "I Norge krever nesten alle jobber utdanning eller spesielle ferdigheter, og det er mange som søker.",
+          "ar": "في النرويج تتطلب كل الوظائف تقريباً تعليماً أو مهارات خاصة، وهناك كثيرون يتقدّمون إليها."
+        },
+        {
+          "no": "Transport, bygg og helse er bransjer som mangler folk.",
+          "ar": "النقل والبناء والصحة قطاعات تنقصها اليد العاملة."
+        },
+        {
+          "no": "Mange stillinger blir aldri lyst ut på nettet; de går til noen man kjenner. Et godt nettverk åpner altså dører.",
+          "ar": "كثير من الوظائف لا يُعلن عنها على الإنترنت أبداً، بل تذهب لأشخاص معروفين. إذن شبكة العلاقات الجيدة تفتح الأبواب."
+        },
+        {
+          "no": "Noen må begynne på nytt eller flytte for å få fast jobb.",
+          "ar": "بعضهم مضطر للبدء من جديد أو الانتقال للحصول على عمل دائم."
+        },
+        {
+          "no": "På jobben må man kunne gjøre alle oppgavene og skille mellom jobb og privatliv.",
+          "ar": "في العمل يجب أن يستطيع المرء القيام بكل المهام والفصل بين العمل والحياة الخاصة."
+        }
+      ],
+      "vocab": [
+        {
+          "no": "en kompetanse",
+          "ar": "كفاءة، مؤهلات",
+          "emoji": "🧠",
+          "pos": "subst. m",
+          "forms": "en kompetanse – kompetansen",
+          "ex": "Hun har riktig kompetanse.",
+          "ex_ar": "لديها الكفاءة المناسبة.",
+          "img": ""
+        },
+        {
+          "no": "en konkurranse",
+          "ar": "منافسة",
+          "emoji": "🏁",
+          "pos": "subst. m",
+          "forms": "en konkurranse – -n – -r",
+          "ex": "Det er hard konkurranse om jobbene.",
+          "ex_ar": "هناك منافسة شديدة على الوظائف.",
+          "img": ""
+        },
+        {
+          "no": "ufaglært",
+          "ar": "غير مؤهَّل مهنياً",
+          "emoji": "🧹",
+          "pos": "adj.",
+          "forms": "ufaglært – ufaglært – ufaglærte",
+          "ex": "Ufaglærte har ofte vanskeligere for å få jobb.",
+          "ex_ar": "غير المؤهلين يجدون صعوبة أكبر غالباً في الحصول على عمل.",
+          "img": ""
+        },
+        {
+          "no": "en bekjent",
+          "ar": "معارف، شخص تعرفه",
+          "emoji": "👥",
+          "pos": "subst. m",
+          "forms": "en bekjent – bekjenten – bekjente",
+          "ex": "Jeg fikk jobben gjennom en bekjent.",
+          "ex_ar": "حصلت على العمل عن طريق أحد المعارف.",
+          "img": ""
+        },
+        {
+          "no": "et inntrykk",
+          "ar": "انطباع",
+          "emoji": "✨",
+          "pos": "subst. n",
+          "forms": "et inntrykk – inntrykket – inntrykk",
+          "ex": "Han gjorde et godt inntrykk på intervjuet.",
+          "ex_ar": "ترك انطباعاً جيداً في المقابلة.",
+          "img": ""
+        },
+        {
+          "no": "å kreve",
+          "ar": "يتطلب",
+          "emoji": "📋",
+          "pos": "verb",
+          "forms": "krever – krevde – har krevd",
+          "ex": "Jobben krever førerkort.",
+          "ex_ar": "الوظيفة تتطلب رخصة قيادة.",
+          "img": ""
+        },
+        {
+          "no": "yrkesfaglig",
+          "ar": "مهني (تعليم مهني)",
+          "emoji": "🔧",
+          "pos": "adj.",
+          "forms": "yrkesfaglig – yrkesfaglige",
+          "ex": "Han tar en yrkesfaglig utdanning.",
+          "ex_ar": "يدرس تخصصاً مهنياً.",
+          "img": "vocational education"
+        },
+        {
+          "no": "å tilpasse seg",
+          "ar": "يتكيّف",
+          "emoji": "🦎",
+          "pos": "verb (refl.)",
+          "forms": "tilpasser – tilpasset – har tilpasset",
+          "ex": "Vi må tilpasse oss nye regler.",
+          "ex_ar": "يجب أن نتكيف مع القواعد الجديدة.",
+          "img": ""
+        }
+      ],
+      "expressions": [
+        {
+          "no": "å gjøre et godt inntrykk",
+          "ar": "يترك انطباعاً جيداً"
+        },
+        {
+          "no": "å satse på",
+          "ar": "يراهن على، يستثمر في"
+        },
+        {
+          "no": "å være en døråpner",
+          "ar": "يفتح الأبواب (يسهّل الطريق)"
+        },
+        {
+          "no": "å skille mellom",
+          "ar": "يفرّق/يفصل بين"
+        }
+      ],
+      "exercises": [
+        {
+          "type": "mcq",
+          "q": "Hvor finner man de fleste ledige jobbene, ifølge Nav?",
+          "q_ar": "أين توجد معظم الوظائف الشاغرة حسب Nav؟",
+          "options": [
+            "Gjennom bekjente",
+            "På internett",
+            "I avisa",
+            "På Nav-kontoret"
+          ],
+          "answer": "Gjennom bekjente",
+          "explain_ar": "«gjennom bekjente».",
+          "tag": "reading"
+        },
+        {
+          "type": "tf",
+          "q": "Ifølge Åshild er språket det eneste som er viktig for å få jobb.",
+          "q_ar": "صح أم خطأ؟",
+          "options": [
+            "Riktig",
+            "Galt"
+          ],
+          "answer": "Galt",
+          "explain_ar": "اللغة جزء فقط.",
+          "tag": "reading"
+        },
+        {
+          "type": "mcq",
+          "q": "Det er lurt å ___ på utdanning.",
+          "q_ar": "يستثمر في",
+          "options": [
+            "satse",
+            "skille",
+            "kreve",
+            "bekjente"
+          ],
+          "answer": "satse",
+          "explain_ar": "å satse på.",
+          "tag": "expressions"
+        },
+        {
+          "type": "mcq",
+          "q": "Du må tilpasse ___ arbeidsplassen.",
+          "q_ar": "الضمير الانعكاسي لـ du",
+          "options": [
+            "deg til",
+            "seg til",
+            "deg på",
+            "du til"
+          ],
+          "answer": "deg til",
+          "explain_ar": "du ← deg. å tilpasse seg til.",
+          "tag": "reflexive"
+        },
+        {
+          "type": "match",
+          "q": "Koble",
+          "q_ar": "صِل",
+          "pairs": [
+            {
+              "no": "ufaglært",
+              "ar": "بدون تعليم مهني"
+            },
+            {
+              "no": "en bekjent",
+              "ar": "شخص تعرفه"
+            },
+            {
+              "no": "å kreve",
+              "ar": "يتطلب"
+            },
+            {
+              "no": "en konkurranse",
+              "ar": "منافسة"
+            }
+          ],
+          "answer": "",
+          "explain_ar": "راجع المفردات.",
+          "tag": "vocabulary"
+        },
+        {
+          "type": "open",
+          "q": "Hvilket råd fra Nav synes du er viktigst? Begrunn svaret.",
+          "q_ar": "أي نصيحة تراها الأهم؟ علّل.",
+          "answer": "",
+          "reference": "Jeg synes det viktigste rådet er å skaffe seg et nettverk, fordi de fleste jobber finnes gjennom bekjente.",
+          "keywords": [
+            "jeg synes|jeg mener",
+            "fordi|derfor",
+            "nettverk|utdanning|kultur|inntrykk"
+          ],
+          "explain_ar": "اذكر الرأي + السبب (fordi).",
+          "tag": "reading"
+        }
+      ],
+      "speaking": [
+        {
+          "no": "Er det vanlig å skifte yrke i hjemlandet ditt?",
+          "ar": "هل من المعتاد تغيير المهنة في بلدك؟"
+        },
+        {
+          "no": "Er du enig i at nettverk er viktigere enn språk?",
+          "ar": "هل توافق أن العلاقات أهم من اللغة؟"
+        }
+      ]
+    },
+    {
+      "id": "2.4",
+      "title": "«Det handler ikke om å få, men om å få til»",
+      "title_ar": "«الأمر ليس أن تأخذ، بل أن تنجز»",
+      "page": 32,
+      "pageEnd": 35,
+      "emoji": "🚀",
+      "summary_ar": "مقابلة مع أيمن شقورة الذي جاء من فلسطين عام 1991 وهو في التاسعة، وأسس خمس شركات، ويقود منظمة «Give a job» التي تنظم معارض عمل يلتقي فيها المهاجرون بأصحاب العمل وجهاً لوجه.",
+      "goals_ar": [
+        "فهم مقابلة",
+        "الضمائر الشخصية (han/ham, de/dem)",
+        "تعابير: å bygge relasjoner, å få tillit til"
+      ],
+      "text": [
+        {
+          "no": "Aiman Shaqura kom til Norge fra Palestina i 1991, da han var ni år gammel.",
+          "ar": "جاء أيمن شقورة إلى النرويج من فلسطين عام 1991 عندما كان في التاسعة."
+        },
+        {
+          "no": "Han har startet fem selskaper, og nå leder han organisasjonen «Give a job».",
+          "ar": "أسس خمس شركات، والآن يقود منظمة «Give a job»."
+        },
+        {
+          "no": "Organisasjonen arrangerer jobbmesser der innvandrere møter arbeidsgivere ansikt til ansikt.",
+          "ar": "تنظم المنظمة معارض عمل يلتقي فيها المهاجرون بأصحاب العمل وجهاً لوجه."
+        },
+        {
+          "no": "Etter hans mening er hovedproblemet at mange innvandrere mangler norske kontakter.",
+          "ar": "في رأيه المشكلة الأساسية أن كثيراً من المهاجرين لا يعرفون نرويجيين."
+        },
+        {
+          "no": "Rådet hans er å bli medlem i en forening, for eksempel et idrettslag, et kor eller en turforening.",
+          "ar": "نصيحته أن تصبح عضواً في جمعية، مثلاً نادٍ رياضي أو جوقة أو جمعية للمشي."
+        },
+        {
+          "no": "Man må følge med på nyhetene og vise interesse for andre. Da får de tillit til deg.",
+          "ar": "يجب متابعة الأخبار وإظهار الاهتمام بالآخرين. عندها يثقون بك."
+        },
+        {
+          "no": "Moren hans sa ofte: «Det handler ikke om å få, men om å få til!»",
+          "ar": "كانت أمه تقول كثيراً: «المهم ليس أن تحصل على الأشياء، بل أن تنجزها!»"
+        }
+      ],
+      "vocab": [
+        {
+          "no": "en jobbmesse",
+          "ar": "معرض توظيف",
+          "emoji": "🎪",
+          "pos": "subst. m",
+          "forms": "en jobbmesse – -messa/-messen – -messer",
+          "ex": "Jeg møtte sjefen min på en jobbmesse.",
+          "ex_ar": "التقيت مديري في معرض توظيف.",
+          "img": "job fair"
+        },
+        {
+          "no": "en arbeidsgiver",
+          "ar": "صاحب العمل",
+          "emoji": "👔",
+          "pos": "subst. m",
+          "forms": "en arbeidsgiver – -en – -e",
+          "ex": "Arbeidsgiveren betaler lønn.",
+          "ex_ar": "صاحب العمل يدفع الراتب.",
+          "img": ""
+        },
+        {
+          "no": "en forening",
+          "ar": "جمعية، نادٍ",
+          "emoji": "🏸",
+          "pos": "subst. m",
+          "forms": "en forening – foreningen – foreninger",
+          "ex": "Hun er medlem i en turforening.",
+          "ex_ar": "هي عضو في جمعية للمشي.",
+          "img": ""
+        },
+        {
+          "no": "et kor",
+          "ar": "جوقة، كورال",
+          "emoji": "🎶",
+          "pos": "subst. n",
+          "forms": "et kor – koret – kor",
+          "ex": "Han synger i kor.",
+          "ex_ar": "يغني في جوقة.",
+          "img": "choir"
+        },
+        {
+          "no": "en tillit",
+          "ar": "ثقة",
+          "emoji": "🤝",
+          "pos": "subst. m",
+          "forms": "en tillit – tilliten",
+          "ex": "Det tar tid å bygge tillit.",
+          "ex_ar": "بناء الثقة يحتاج وقتاً.",
+          "img": ""
+        },
+        {
+          "no": "å få til",
+          "ar": "يُنجز، ينجح في",
+          "emoji": "🏆",
+          "pos": "verb",
+          "forms": "får til – fikk til – har fått til",
+          "ex": "Jeg fikk det til!",
+          "ex_ar": "نجحت في ذلك!",
+          "img": ""
+        },
+        {
+          "no": "en relasjon",
+          "ar": "علاقة",
+          "emoji": "🔗",
+          "pos": "subst. m",
+          "forms": "en relasjon – -en – -er",
+          "ex": "Å finne jobb handler om å bygge relasjoner.",
+          "ex_ar": "إيجاد عمل يتعلق ببناء العلاقات.",
+          "img": ""
+        },
+        {
+          "no": "en selvtillit",
+          "ar": "ثقة بالنفس",
+          "emoji": "💪",
+          "pos": "subst. m/n",
+          "forms": "selvtillit/selvtilliten",
+          "ex": "Du får bedre selvtillit.",
+          "ex_ar": "تحصل على ثقة أكبر بالنفس.",
+          "img": ""
+        }
+      ],
+      "expressions": [
+        {
+          "no": "ansikt til ansikt",
+          "ar": "وجهاً لوجه"
+        },
+        {
+          "no": "å bygge relasjoner",
+          "ar": "يبني علاقات"
+        },
+        {
+          "no": "å følge med på",
+          "ar": "يتابع"
+        },
+        {
+          "no": "å få tillit til",
+          "ar": "يثق بـ"
+        }
+      ],
+      "exercises": [
+        {
+          "type": "mcq",
+          "q": "Hva er «Give a job»?",
+          "q_ar": "ما هي «Give a job»؟",
+          "options": [
+            "En organisasjon som arrangerer jobbmesser",
+            "Et firma som selger mat",
+            "Et norskkurs",
+            "En del av Nav"
+          ],
+          "answer": "En organisasjon som arrangerer jobbmesser",
+          "explain_ar": "منظمة تنظم معارض توظيف.",
+          "tag": "reading"
+        },
+        {
+          "type": "mcq",
+          "q": "Hva er Aimans beste råd?",
+          "q_ar": "ما أفضل نصيحة لأيمن؟",
+          "options": [
+            "Å oppsøke miljøer med nordmenn",
+            "Å skrive mange søknader",
+            "Å bruke sosiale medier",
+            "Å bli i hjemlandets grupper"
+          ],
+          "answer": "Å oppsøke miljøer med nordmenn",
+          "explain_ar": "«oppsøker miljøer med nordmenn».",
+          "tag": "reading"
+        },
+        {
+          "type": "mcq",
+          "q": "Moren til Aiman lærte ___ et godt uttrykk.",
+          "q_ar": "علّمته (ضمير المفعول لـ han)",
+          "options": [
+            "ham",
+            "han",
+            "hans",
+            "seg"
+          ],
+          "answer": "ham",
+          "explain_ar": "مفعول به ← ham.",
+          "tag": "pronoun"
+        },
+        {
+          "type": "mcq",
+          "q": "Hvis du er interessert i folk, får de tillit til ___.",
+          "q_ar": "بك",
+          "options": [
+            "deg",
+            "du",
+            "din",
+            "seg"
+          ],
+          "answer": "deg",
+          "explain_ar": "بعد حرف الجر ← deg.",
+          "tag": "pronoun"
+        },
+        {
+          "type": "fill",
+          "q": "Det er viktig å møte arbeidsgivere ansikt til ___.",
+          "q_ar": "وجهاً لوجه",
+          "answer": "ansikt",
+          "explain_ar": "ansikt til ansikt.",
+          "tag": "expressions"
+        },
+        {
+          "type": "open",
+          "q": "Hva betyr «Det handler ikke om å få, men om å få til»? Forklar med egne ord.",
+          "q_ar": "اشرح معنى المقولة بكلماتك.",
+          "answer": "",
+          "reference": "Det betyr at man ikke skal vente på at andre gir deg noe. Man må jobbe selv og klare ting selv.",
+          "keywords": [
+            "selv|jobbe",
+            "ikke vente|ikke bare få|klare"
+          ],
+          "explain_ar": "الفكرة: الاعتماد على النفس والعمل.",
+          "tag": "reading"
+        }
+      ],
+      "speaking": [
+        {
+          "no": "Hvilke foreninger har du lyst til å bli medlem av?",
+          "ar": "في أي جمعيات ترغب أن تكون عضواً؟"
+        },
+        {
+          "no": "Hva er du flink til?",
+          "ar": "ما الذي تجيده؟"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1332 @@
+{
+  "no": 12,
+  "title": "Menneskerettigheter",
+  "title_ar": "حقوق الإنسان",
+  "pages": [
+    157,
+    172
+  ],
+  "emoji": "⚖️",
+  "theme_ar": "الديمقراطية وحرية التعبير والدين، آراء حول الدين، المساواة والتمييز، يوم المرأة، حملة #metoo، وملالا.",
+  "grammar": [
+    "quantifiers"
+  ],
+  "lessons": [
+    {
+      "id": "12.1",
+      "title": "Demokrati og menneskerettigheter",
+      "title_ar": "الديمقراطية وحقوق الإنسان",
+      "page": 158,
+      "pageEnd": 159,
+      "emoji": "🗳️",
+      "summary_ar": "الديمقراطية تعني حكم الشعب. من الحقوق الأساسية: حرية التعبير وحرية الصحافة، حرية الدين (من سن 15 يمكن الانضمام أو الخروج من جماعة دينية)، حرية التنظيم، والأمن القانوني (لا عقوبة دون محاكمة).",
+      "goals_ar": [
+        "مفردات الحقوق والحريات",
+        "noen/noe و alle/alt",
+        "فهم نص مجرد"
+      ],
+      "text": [
+        {
+          "no": "Demokrati betyr folkestyre: folket bestemmer gjennom valg.",
+          "ar": "الديمقراطية تعني حكم الشعب: الشعب يقرر عبر الانتخابات."
+        },
+        {
+          "no": "Ytringsfrihet vil si at alle fritt kan si og skrive hva de mener.",
+          "ar": "حرية التعبير تعني أن كل شخص يستطيع أن يقول ويكتب رأيه بحرية."
+        },
+        {
+          "no": "I land uten demokrati er det ofte sensur, og den som kritiserer makthaverne, kan bli straffet.",
+          "ar": "في البلدان غير الديمقراطية توجد رقابة غالباً، ومن ينتقد أصحاب السلطة قد يُعاقَب."
+        },
+        {
+          "no": "Religionsfrihet betyr at alle kan velge hva de vil tro på – eller å ikke tro.",
+          "ar": "حرية الدين تعني أن كل شخص يختار ما يؤمن به، أو ألا يؤمن."
+        },
+        {
+          "no": "Når du har fylt 15, bestemmer du selv om du vil være medlem av et trossamfunn.",
+          "ar": "عندما تبلغ 15 سنة تقرّر بنفسك إن كنت تريد أن تكون عضواً في جماعة دينية."
+        },
+        {
+          "no": "Organisasjonsfrihet betyr at man kan bli medlem av for eksempel et parti eller en fagforening.",
+          "ar": "حرية التنظيم تعني أنه يمكن الانضمام مثلاً إلى حزب أو نقابة."
+        },
+        {
+          "no": "Rettssikkerhet betyr at ingen kan få fengselsstraff uten en rettssak, og at alle skal behandles rettferdig.",
+          "ar": "الأمن القانوني يعني أنه لا يمكن سجن أحد دون محاكمة، وأن الجميع يُعاملون بعدل."
+        }
+      ],
+      "vocab": [
+        {
+          "no": "et demokrati",
+          "ar": "ديمقراطية",
+          "emoji": "🗳️",
+          "pos": "subst. n",
+          "forms": "et demokrati – -et – -er",
+          "ex": "Norge er et demokrati.",
+          "ex_ar": "النرويج دولة ديمقراطية.",
+          "img": "voting"
+        },
+        {
+          "no": "ei ytringsfrihet",
+          "ar": "حرية التعبير",
+          "emoji": "🗣️",
+          "pos": "subst. f/m",
+          "forms": "ytringsfrihet – ytringsfriheten",
+          "ex": "Ytringsfrihet er en menneskerett.",
+          "ex_ar": "حرية التعبير حق إنساني.",
+          "img": ""
+        },
+        {
+          "no": "en sensur",
+          "ar": "رقابة",
+          "emoji": "🚫",
+          "pos": "subst. m",
+          "forms": "sensur – sensuren",
+          "ex": "Det var streng sensur.",
+          "ex_ar": "كانت هناك رقابة صارمة.",
+          "img": ""
+        },
+        {
+          "no": "å straffe",
+          "ar": "يعاقب",
+          "emoji": "⛓️",
+          "pos": "verb",
+          "forms": "straffer – straffet",
+          "ex": "Han ble straffet for det.",
+          "ex_ar": "عوقب على ذلك.",
+          "img": ""
+        },
+        {
+          "no": "ei religionsfrihet",
+          "ar": "حرية الدين",
+          "emoji": "🕊️",
+          "pos": "subst. f/m",
+          "forms": "religionsfrihet – -en",
+          "ex": "Vi har religionsfrihet.",
+          "ex_ar": "لدينا حرية دينية.",
+          "img": ""
+        },
+        {
+          "no": "en rettssak",
+          "ar": "محاكمة",
+          "emoji": "👩‍⚖️",
+          "pos": "subst. m",
+          "forms": "en rettssak – -en – -er",
+          "ex": "Rettssaken varte i en uke.",
+          "ex_ar": "استمرت المحاكمة أسبوعاً.",
+          "img": "courtroom"
+        },
+        {
+          "no": "rettferdig",
+          "ar": "عادل",
+          "emoji": "⚖️",
+          "pos": "adj.",
+          "forms": "rettferdig – rettferdige",
+          "ex": "Alle skal behandles rettferdig.",
+          "ex_ar": "يجب معاملة الجميع بعدل.",
+          "img": ""
+        },
+        {
+          "no": "en myndighet",
+          "ar": "سلطة (السلطات)",
+          "emoji": "🏢",
+          "pos": "subst. m",
+          "forms": "myndighetene (pl.)",
+          "ex": "Avisen kritiserer myndighetene.",
+          "ex_ar": "الصحيفة تنتقد السلطات.",
+          "img": ""
+        }
+      ],
+      "expressions": [
+        {
+          "no": "å ha rett til",
+          "ar": "له الحق في"
+        },
+        {
+          "no": "å ta hensyn til",
+          "ar": "يراعي"
+        },
+        {
+          "no": "å melde seg inn/ut",
+          "ar": "ينضم/ينسحب"
+        }
+      ],
+      "exercises": [
+        {
+          "type": "mcq",
+          "q": "Hvor gammel må man være for å melde seg ut av et trossamfunn selv?",
+          "q_ar": "كم يجب أن يكون العمر للخروج من جماعة دينية بنفسك؟",
+          "options": [
+            "15 år",
+            "18 år",
+            "12 år",
+            "16 år"
+          ],
+          "answer": "15 år",
+          "explain_ar": "Fra man er 15 år.",
+          "tag": "reading"
+        },
+        {
+          "type": "fill",
+          "q": "___ har rett til å si sin mening. (الجميع)",
+          "q_ar": "للجميع الحق في قول رأيهم.",
+          "answer": "Alle",
+          "explain_ar": "alle = الجميع (أشخاص، جمع).",
+          "tag": "quantifiers"
+        },
+        {
+          "type": "tf",
+          "q": "I Norge kan man få fengselsstraff uten rettssak.",
+          "q_ar": "في النرويج يمكن السجن دون محاكمة.",
+          "answer": "Galt",
+          "explain_ar": "الأمن القانوني يمنع ذلك.",
+          "tag": "reading"
+        },
+        {
+          "type": "match",
+          "q": "Koble begrepene.",
+          "q_ar": "صِل المفاهيم.",
+          "pairs": [
+            {
+              "no": "ytringsfrihet",
+              "ar": "حرية التعبير"
+            },
+            {
+              "no": "religionsfrihet",
+              "ar": "حرية الدين"
+            },
+            {
+              "no": "rettssikkerhet",
+              "ar": "الأمن القانوني"
+            },
+            {
+              "no": "organisasjonsfrihet",
+              "ar": "حرية التنظيم"
+            }
+          ],
+          "answer": "",
+          "explain_ar": "الحقوق الأساسية.",
+          "tag": "vocabulary"
+        },
+        {
+          "type": "fill",
+          "q": "Han ble straffet ___ å kritisere lederen.",
+          "q_ar": "عوقب على انتقاد الحاكم.",
+          "answer": "for",
+          "explain_ar": "straffe for = يعاقب على.",
+          "tag": "preposition"
+        },
+        {
+          "type": "open",
+          "q": "Hvilken menneskerettighet er viktigst for deg? Hvorfor?",
+          "q_ar": "أي حق إنساني هو الأهم لك؟ لماذا؟",
+          "answer": "",
+          "reference": "For meg er ytringsfrihet viktigst, fordi alle skal kunne si sin mening uten å bli straffet. I hjemlandet mitt var det sensur.",
+          "keywords": [
+            "viktigst|viktig",
+            "fordi",
+            "frihet|rett"
+          ],
+          "explain_ar": "For meg er … viktigst, fordi …",
+          "tag": "comparison"
+        }
+      ],
+      "speaking": [
+        {
+          "no": "Med ytringsfrihet kan alle si hva de mener.",
+          "ar": "حرية التعبير تعني أن للجميع الحق في قول رأيهم."
+        },
+        {
+          "no": "Ingen kan få fengselsstraff uten en rettssak.",
+          "ar": "لا يمكن سجن أحد دون محاكمة."
+        }
+      ]
+    },
+    {
+      "id": "12.2",
+      "title": "Meninger om religion",
+      "title_ar": "آراء حول الدين",
+      "page": 160,
+      "pageEnd": 161,
+      "emoji": "🕌",
+      "summary_ar": "آراء في منتدى: أب منزعج من أنشطة عيد الميلاد في المدرسة، شخص يريد أن يتزوج أبناؤه من نفس الدين، وآخر يرى أن الدين يسبب المشاكل. والقاعدة: noen/noe، ingen/ingenting.",
+      "goals_ar": [
+        "مناقشة آراء مختلفة باحترام",
+        "noen / noe / ingen / ingenting",
+        "التعبير عن الاتفاق والاعتراض"
+      ],
+      "text": [
+        {
+          "no": "En far skriver at han blir irritert når skolen markerer jul med kirkebesøk.",
+          "ar": "أب يكتب أنه ينزعج عندما تحتفل المدرسة بعيد الميلاد بزيارة الكنيسة."
+        },
+        {
+          "no": "Han mener skolen bør ta hensyn til at noen elever har en annen tro.",
+          "ar": "يرى أن المدرسة يجب أن تراعي أن بعض التلاميذ لديهم دين آخر."
+        },
+        {
+          "no": "En annen svarer at vi må beholde noen tradisjoner, og at et kirkebesøk ikke skader noen.",
+          "ar": "يرد آخر بأنه يجب الحفاظ على بعض التقاليد، وأن زيارة الكنيسة لا تضر أحداً."
+        },
+        {
+          "no": "En tredje person sier at det er viktig at barna gifter seg med en som har samme religion.",
+          "ar": "شخص ثالث يقول إنه من المهم أن يتزوج أبناؤه بمن له نفس الدين."
+        },
+        {
+          "no": "En anonym skribent mener at religion bare skaper problemer.",
+          "ar": "كاتب مجهول يرى أن الدين يسبب المشاكل فقط."
+        },
+        {
+          "no": "For noen er det ikke lett å utøve troen sin når de kommer til et nytt land.",
+          "ar": "بالنسبة لبعض الناس ليس سهلاً أن يمارسوا دينهم عندما يأتون إلى بلد جديد."
+        },
+        {
+          "no": "Det er vel og bra å ha egne meninger, men vi må respektere hverandre.",
+          "ar": "لا بأس أن يكون للمرء آراؤه الخاصة، لكن يجب أن نحترم بعضنا."
+        }
+      ],
+      "vocab": [
+        {
+          "no": "en tro",
+          "ar": "إيمان، عقيدة",
+          "emoji": "🙏",
+          "pos": "subst. m",
+          "forms": "tro – troen",
+          "ex": "Hun har en sterk tro.",
+          "ex_ar": "لديها إيمان قوي.",
+          "img": ""
+        },
+        {
+          "no": "en tradisjon",
+          "ar": "تقليد",
+          "emoji": "🎄",
+          "pos": "subst. m",
+          "forms": "en tradisjon – -en – -er",
+          "ex": "Julen er en tradisjon.",
+          "ex_ar": "عيد الميلاد تقليد.",
+          "img": "christmas tradition"
+        },
+        {
+          "no": "et livssyn",
+          "ar": "رؤية للحياة، عقيدة فكرية",
+          "emoji": "🔭",
+          "pos": "subst. n",
+          "forms": "et livssyn – -et",
+          "ex": "Alle livssyn skal respekteres.",
+          "ex_ar": "يجب احترام كل الرؤى الفكرية.",
+          "img": ""
+        },
+        {
+          "no": "å akseptere",
+          "ar": "يقبل",
+          "emoji": "👌",
+          "pos": "verb",
+          "forms": "aksepterer – aksepterte",
+          "ex": "Jeg aksepterer det ikke.",
+          "ex_ar": "لا أقبل ذلك.",
+          "img": ""
+        },
+        {
+          "no": "å praktisere",
+          "ar": "يمارس",
+          "emoji": "📿",
+          "pos": "verb",
+          "forms": "praktiserer – praktiserte",
+          "ex": "Han praktiserer religionen sin.",
+          "ex_ar": "يمارس دينه.",
+          "img": ""
+        },
+        {
+          "no": "en menighet",
+          "ar": "جماعة دينية (أبرشية)",
+          "emoji": "⛪",
+          "pos": "subst. m",
+          "forms": "en menighet – -en – -er",
+          "ex": "Menigheten møtes på søndag.",
+          "ex_ar": "تجتمع الجماعة يوم الأحد.",
+          "img": ""
+        },
+        {
+          "no": "å blande seg inn",
+          "ar": "يتدخل",
+          "emoji": "👃",
+          "pos": "verb refl.",
+          "forms": "blander – blandet seg inn",
+          "ex": "Staten skal ikke blande seg inn.",
+          "ex_ar": "يجب ألا تتدخل الدولة.",
+          "img": ""
+        },
+        {
+          "no": "vanvittig",
+          "ar": "جنوني، سخيف",
+          "emoji": "🤪",
+          "pos": "adj.",
+          "forms": "vanvittig – vanvittige",
+          "ex": "Det er helt vanvittig!",
+          "ex_ar": "هذا جنون تماماً!",
+          "img": ""
+        }
+      ],
+      "expressions": [
+        {
+          "no": "Det er vel og bra, men …",
+          "ar": "هذا جيد وحسن، لكن …"
+        },
+        {
+          "no": "Det provoserer meg!",
+          "ar": "هذا يستفزني!"
+        },
+        {
+          "no": "Like barn leker best.",
+          "ar": "الطيور على أشكالها تقع."
+        },
+        {
+          "no": "Det bør bli en slutt på det.",
+          "ar": "يجب أن ينتهي هذا."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "fill",
+          "q": "Vi må beholde ___ tradisjoner. (بعض – جمع)",
+          "q_ar": "يجب أن نحافظ على بعض التقاليد.",
+          "answer": "noen",
+          "explain_ar": "noen مع الجمع المعدود والأشخاص.",
+          "tag": "quantifiers"
+        },
+        {
+          "type": "fill",
+          "q": "Har du ___ å spise? (شيء)",
+          "q_ar": "هل لديك شيء تأكله؟",
+          "answer": "noe",
+          "explain_ar": "noe مع غير المعدود والأشياء المفردة.",
+          "tag": "quantifiers"
+        },
+        {
+          "type": "mcq",
+          "q": "Velg riktig: «Det er ___ hjemme. Huset er tomt.»",
+          "q_ar": "لا أحد في البيت.",
+          "options": [
+            "ingen",
+            "ingenting",
+            "noe",
+            "alt"
+          ],
+          "answer": "ingen",
+          "explain_ar": "ingen = لا أحد (أشخاص). ingenting = لا شيء.",
+          "tag": "quantifiers"
+        },
+        {
+          "type": "tf",
+          "q": "Faren mener at skolen bør ta hensyn til elever med en annen tro.",
+          "q_ar": "يرى الأب أن المدرسة يجب أن تراعي التلاميذ من دين آخر.",
+          "answer": "Riktig",
+          "explain_ar": "ta hensyn til = يراعي.",
+          "tag": "reading"
+        },
+        {
+          "type": "mcq",
+          "q": "Hva betyr «Like barn leker best»?",
+          "q_ar": "معنى المثل؟",
+          "options": [
+            "Mennesker som ligner hverandre, går godt sammen",
+            "Barn bør leke ute",
+            "Barn liker leker",
+            "Alle barn er like"
+          ],
+          "answer": "Mennesker som ligner hverandre, går godt sammen",
+          "explain_ar": "يعادل «الطيور على أشكالها تقع».",
+          "tag": "expressions"
+        },
+        {
+          "type": "open",
+          "q": "Bør skolen markere religiøse høytider? Skriv din mening (3 setninger).",
+          "q_ar": "هل ينبغي للمدرسة الاحتفال بالأعياد الدينية؟",
+          "answer": "",
+          "reference": "Jeg mener at skolen kan markere høytider fra flere religioner. Da lærer barna om hverandre. Men ingen skal tvinges til å delta.",
+          "keywords": [
+            "mener|synes",
+            "skole|barn|elever",
+            "religion|høytid|jul|tradisjon"
+          ],
+          "explain_ar": "اعرض رأيك وسبباً ومثالاً.",
+          "tag": "subordinate_clause"
+        }
+      ],
+      "speaking": [
+        {
+          "no": "Det er vel og bra, men vi må respektere hverandre.",
+          "ar": "هذا جيد، لكن يجب أن نحترم بعضنا."
+        },
+        {
+          "no": "For noen er det ikke lett å utøve troen sin i et nytt land.",
+          "ar": "بعض الناس يجدون صعوبة في ممارسة دينهم."
+        }
+      ]
+    },
+    {
+      "id": "12.3",
+      "title": "Likestilling og diskriminering",
+      "title_ar": "المساواة والتمييز",
+      "page": 162,
+      "pageEnd": 163,
+      "emoji": "⚧️",
+      "summary_ar": "المساواة تعني نفس الحقوق والفرص. النرويج من أكثر البلدان مساواة. أول طالبة جامعية 1882، حق التصويت للنساء 1913، قانون المساواة 1978. اليوم يساعد «أمين المساواة ومكافحة التمييز» ضحايا التمييز.",
+      "goals_ar": [
+        "الأعوام والتواريخ",
+        "مفردات التمييز",
+        "المبني للمجهول في الماضي: ble vedtatt"
+      ],
+      "text": [
+        {
+          "no": "Likestilling vil si at kvinner og menn – og alle andre – har de samme rettighetene og sjansene.",
+          "ar": "المساواة تعني أن النساء والرجال – والجميع – لديهم الحقوق والفرص نفسها."
+        },
+        {
+          "no": "Norge regnes som et av landene i verden med mest likestilling.",
+          "ar": "تُعدّ النرويج من أكثر بلدان العالم مساواةً."
+        },
+        {
+          "no": "I dag tar flere kvinner enn menn høyere utdanning.",
+          "ar": "اليوم تلتحق نساء بالتعليم العالي أكثر من الرجال."
+        },
+        {
+          "no": "Den første kvinnelige studenten kom i 1882, og i 1913 fikk kvinnene stemmerett.",
+          "ar": "أول طالبة جامعية كانت في 1882، وفي 1913 حصلت النساء على حق التصويت."
+        },
+        {
+          "no": "Likestillingsloven ble vedtatt i 1978, etter mange års kamp.",
+          "ar": "أُقر قانون المساواة عام 1978 بعد نضال سنوات طويلة."
+        },
+        {
+          "no": "Diskriminering på grunn av kjønn, etnisitet, religion, funksjonsevne eller legning er forbudt.",
+          "ar": "التمييز بسبب الجنس أو الأصل أو الدين أو الإعاقة أو الميول ممنوع."
+        },
+        {
+          "no": "Ombudet hjelper alle som opplever diskriminering.",
+          "ar": "يساعد أمين المظالم كل من يتعرض للتمييز."
+        }
+      ],
+      "vocab": [
+        {
+          "no": "ei likestilling",
+          "ar": "مساواة (بين الجنسين)",
+          "emoji": "🟰",
+          "pos": "subst. f",
+          "forms": "likestilling – likestillinga",
+          "ex": "Likestilling er viktig.",
+          "ex_ar": "المساواة مهمة.",
+          "img": ""
+        },
+        {
+          "no": "et likeverd",
+          "ar": "تساوي القيمة الإنسانية",
+          "emoji": "🤝",
+          "pos": "subst. n",
+          "forms": "likeverd – likeverdet",
+          "ex": "Alle mennesker har likeverd.",
+          "ex_ar": "لكل البشر قيمة متساوية.",
+          "img": ""
+        },
+        {
+          "no": "ei diskriminering",
+          "ar": "تمييز",
+          "emoji": "🚷",
+          "pos": "subst. f",
+          "forms": "diskriminering – -a",
+          "ex": "Diskriminering er forbudt.",
+          "ex_ar": "التمييز ممنوع.",
+          "img": ""
+        },
+        {
+          "no": "en stemmerett",
+          "ar": "حق التصويت",
+          "emoji": "🗳️",
+          "pos": "subst. m",
+          "forms": "stemmerett – -en",
+          "ex": "Kvinner fikk stemmerett i 1913.",
+          "ex_ar": "حصلت النساء على حق التصويت عام 1913.",
+          "img": "suffragette"
+        },
+        {
+          "no": "å vedta",
+          "ar": "يُقرّ (قانوناً)",
+          "emoji": "📜",
+          "pos": "verb",
+          "forms": "vedtar – vedtok – har vedtatt",
+          "ex": "Loven ble vedtatt.",
+          "ex_ar": "أُقر القانون.",
+          "img": ""
+        },
+        {
+          "no": "en etnisitet",
+          "ar": "عرق، أصل إثني",
+          "emoji": "🌐",
+          "pos": "subst. m",
+          "forms": "etnisitet – -en",
+          "ex": "uansett etnisitet",
+          "ex_ar": "بغض النظر عن الأصل",
+          "img": ""
+        },
+        {
+          "no": "et ombud",
+          "ar": "أمين مظالم",
+          "emoji": "🛎️",
+          "pos": "subst. n",
+          "forms": "et ombud – ombudet",
+          "ex": "Kontakt ombudet.",
+          "ex_ar": "تواصل مع أمين المظالم.",
+          "img": ""
+        },
+        {
+          "no": "å forby",
+          "ar": "يمنع، يحظر",
+          "emoji": "⛔",
+          "pos": "verb",
+          "forms": "forbyr – forbød – har forbudt",
+          "ex": "Det er forbudt å røyke her.",
+          "ex_ar": "التدخين ممنوع هنا.",
+          "img": ""
+        }
+      ],
+      "expressions": [
+        {
+          "no": "på lik linje med",
+          "ar": "على قدم المساواة مع"
+        },
+        {
+          "no": "av seg selv",
+          "ar": "من تلقاء نفسه"
+        },
+        {
+          "no": "blant annet",
+          "ar": "من بين أمور أخرى"
+        }
+      ],
+      "exercises": [
+        {
+          "type": "mcq",
+          "q": "Når fikk kvinner stemmerett i Norge?",
+          "q_ar": "متى حصلت النساء على حق التصويت؟",
+          "options": [
+            "1913",
+            "1882",
+            "1978",
+            "1945"
+          ],
+          "answer": "1913",
+          "explain_ar": "1882 أول طالبة، 1978 قانون المساواة.",
+          "tag": "reading"
+        },
+        {
+          "type": "fill",
+          "q": "Loven ble ___ i 1978. (vedta)",
+          "q_ar": "أُقر القانون عام 1978.",
+          "answer": "vedtatt",
+          "explain_ar": "vedta – vedtok – har vedtatt.",
+          "tag": "passive"
+        },
+        {
+          "type": "tf",
+          "q": "Flere menn enn kvinner tar høyere utdanning i Norge i dag.",
+          "q_ar": "رجال أكثر من النساء في التعليم العالي.",
+          "answer": "Galt",
+          "explain_ar": "العكس: نساء أكثر.",
+          "tag": "reading"
+        },
+        {
+          "type": "fill",
+          "q": "___ mennesker har samme verdi. (كل)",
+          "q_ar": "كل البشر لهم نفس القيمة.",
+          "answer": "Alle",
+          "explain_ar": "alle + جمع.",
+          "tag": "quantifiers"
+        },
+        {
+          "type": "translate",
+          "q": "التمييز ممنوع.",
+          "q_ar": "ترجم.",
+          "answer": "Diskriminering er forbudt",
+          "explain_ar": "forbudt = ممنوع.",
+          "tag": "vocabulary"
+        },
+        {
+          "type": "mcq",
+          "q": "Hva gjør ombudet?",
+          "q_ar": "ماذا يفعل أمين المظالم؟",
+          "options": [
+            "hjelper folk som opplever diskriminering",
+            "lager nye lover",
+            "dømmer i rettssaker",
+            "betaler erstatning"
+          ],
+          "answer": "hjelper folk som opplever diskriminering",
+          "explain_ar": "ombudet hjelper mennesker.",
+          "tag": "reading"
+        }
+      ],
+      "speaking": [
+        {
+          "no": "Likestilling har ikke kommet av seg selv.",
+          "ar": "المساواة لم تأتِ من تلقاء نفسها."
+        },
+        {
+          "no": "I 1913 fikk kvinner stemmerett på lik linje med menn.",
+          "ar": "عام 1913 حصلت النساء على حق التصويت على قدم المساواة مع الرجال."
+        }
+      ]
+    },
+    {
+      "id": "12.4",
+      "title": "Noe å kjempe for",
+      "title_ar": "شيء يستحق النضال",
+      "page": 164,
+      "pageEnd": 165,
+      "emoji": "✊",
+      "summary_ar": "صوفي تريد المشاركة في مسيرة يوم المرأة 8 مارس، وإنغريد ترى أن الحل هو العمل الجاد وليس المسيرات. النساء يكسبن أقل في المتوسط (359 ألف كرونة عام 2016) وقلة منهن في المناصب القيادية.",
+      "goals_ar": [
+        "الحوار الجدلي",
+        "dessuten, likevel",
+        "مفردات سوق العمل والمساواة"
+      ],
+      "text": [
+        {
+          "no": "Sofie vil gå i tog på kvinnedagen 8. mars, men Ingrid synes det er gammeldags.",
+          "ar": "تريد صوفي المشاركة في مسيرة يوم المرأة 8 مارس، لكن إنغريد ترى ذلك قديماً."
+        },
+        {
+          "no": "Sofie peker på at kvinner i gjennomsnitt tjener mindre enn menn.",
+          "ar": "تشير صوفي إلى أن النساء يكسبن في المتوسط أقل من الرجال."
+        },
+        {
+          "no": "Dessuten er det færre kvinner i topplederstillinger.",
+          "ar": "علاوة على ذلك هناك نساء أقل في المناصب القيادية العليا."
+        },
+        {
+          "no": "Ingrid har en lederjobb og har jobbet dobbelt så hardt som de mannlige kollegaene.",
+          "ar": "إنغريد لديها وظيفة قيادية وعملت ضعف ما عمل زملاؤها الرجال."
+        },
+        {
+          "no": "Hun mener likevel at løsningen er å brette opp ermene, ikke å gå i tog.",
+          "ar": "ومع ذلك ترى أن الحل هو التشمير عن السواعد، لا المشي في المسيرات."
+        },
+        {
+          "no": "Sofie markerer dagen i solidaritet med kvinner i land som ikke har de samme rettighetene.",
+          "ar": "تحيي صوفي اليوم تضامناً مع النساء في البلدان التي ليس لديها نفس الحقوق."
+        },
+        {
+          "no": "«Rettighetene våre kom ikke av seg selv», sier hun.",
+          "ar": "«حقوقنا لم تأتِ من تلقاء نفسها»، تقول."
+        }
+      ],
+      "vocab": [
+        {
+          "no": "et tog (demonstrasjonstog)",
+          "ar": "مسيرة، موكب",
+          "emoji": "🚶‍♀️",
+          "pos": "subst. n",
+          "forms": "et tog – toget – tog",
+          "ex": "Vi gikk i tog 8. mars.",
+          "ex_ar": "مشينا في المسيرة يوم 8 مارس.",
+          "img": "women march"
+        },
+        {
+          "no": "en kvinnedag",
+          "ar": "يوم المرأة",
+          "emoji": "👩",
+          "pos": "subst. m",
+          "forms": "kvinnedagen",
+          "ex": "God kvinnedag!",
+          "ex_ar": "يوم مرأة سعيد!",
+          "img": ""
+        },
+        {
+          "no": "å markere",
+          "ar": "يحيي (مناسبة)، يبرز",
+          "emoji": "📍",
+          "pos": "verb",
+          "forms": "markerer – markerte",
+          "ex": "Vi markerer dagen.",
+          "ex_ar": "نحيي اليوم.",
+          "img": ""
+        },
+        {
+          "no": "en topplederstilling",
+          "ar": "منصب قيادي أعلى",
+          "emoji": "👔",
+          "pos": "subst. m",
+          "forms": "-stilling – -en – -er",
+          "ex": "Få kvinner har toppstillinger.",
+          "ex_ar": "قلة من النساء في المناصب العليا.",
+          "img": ""
+        },
+        {
+          "no": "en løsning",
+          "ar": "حل",
+          "emoji": "💡",
+          "pos": "subst. m",
+          "forms": "en løsning – -en – -er",
+          "ex": "Det finnes en løsning.",
+          "ex_ar": "يوجد حل.",
+          "img": ""
+        },
+        {
+          "no": "å overtale",
+          "ar": "يقنع",
+          "emoji": "🗨️",
+          "pos": "verb",
+          "forms": "overtaler – overtalte",
+          "ex": "Du får ikke overtalt meg.",
+          "ex_ar": "لن تقنعني.",
+          "img": ""
+        },
+        {
+          "no": "en selvfølge",
+          "ar": "أمر بديهي",
+          "emoji": "✔️",
+          "pos": "subst. m",
+          "forms": "en selvfølge",
+          "ex": "Det er ingen selvfølge.",
+          "ex_ar": "ليس أمراً بديهياً.",
+          "img": ""
+        },
+        {
+          "no": "mannsdominert",
+          "ar": "يهيمن عليه الرجال",
+          "emoji": "👨‍🔧",
+          "pos": "adj.",
+          "forms": "mannsdominert – -e",
+          "ex": "Bygg er et mannsdominert yrke.",
+          "ex_ar": "البناء مهنة يهيمن عليها الرجال.",
+          "img": ""
+        }
+      ],
+      "expressions": [
+        {
+          "no": "å brette opp ermene",
+          "ar": "يشمّر عن ساعديه"
+        },
+        {
+          "no": "å stå på",
+          "ar": "يجتهد، يثابر"
+        },
+        {
+          "no": "Der ser du!",
+          "ar": "ها أنت ترى!"
+        },
+        {
+          "no": "Det er jeg enig i.",
+          "ar": "أتفق في هذا."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "mcq",
+          "q": "Hvorfor vil Ingrid ikke gå i tog?",
+          "q_ar": "لماذا لا تريد إنغريد المشاركة؟",
+          "options": [
+            "Hun mener man må jobbe hardt selv",
+            "Hun er syk",
+            "Hun har ikke tid",
+            "Hun er mot likestilling"
+          ],
+          "answer": "Hun mener man må jobbe hardt selv",
+          "explain_ar": "brette opp ermene og stå på selv.",
+          "tag": "reading"
+        },
+        {
+          "type": "fill",
+          "q": "Kvinner tjener mindre. ___ er det færre kvinnelige ledere. (علاوة على ذلك)",
+          "q_ar": "علاوة على ذلك...",
+          "answer": "Dessuten",
+          "explain_ar": "dessuten = علاوة على ذلك، يليه الفعل (V2).",
+          "tag": "connectors"
+        },
+        {
+          "type": "fill",
+          "q": "Hun har rett, men jeg mener ___ at det ikke hjelper. (ومع ذلك)",
+          "q_ar": "ومع ذلك أرى...",
+          "answer": "likevel",
+          "explain_ar": "likevel = ومع ذلك.",
+          "tag": "connectors"
+        },
+        {
+          "type": "tf",
+          "q": "Sofie markerer dagen i solidaritet med kvinner i andre land.",
+          "q_ar": "صوفي تتضامن مع نساء بلدان أخرى.",
+          "answer": "Riktig",
+          "explain_ar": "i solidaritet med.",
+          "tag": "reading"
+        },
+        {
+          "type": "translate",
+          "q": "ليس من البديهي أن لدينا هذه الحقوق.",
+          "q_ar": "ترجم.",
+          "answer": "Det er ingen selvfølge at vi har disse rettighetene",
+          "accept": [
+            "Det er ikke en selvfølge at vi har disse rettighetene"
+          ],
+          "explain_ar": "ingen selvfølge = ليس أمراً بديهياً.",
+          "tag": "expressions"
+        },
+        {
+          "type": "open",
+          "q": "Er du mest enig med Sofie eller Ingrid? Bruk «dessuten» eller «likevel».",
+          "q_ar": "مع من تتفق؟ استعمل dessuten أو likevel.",
+          "answer": "",
+          "reference": "Jeg er mest enig med Sofie. Kvinner tjener fortsatt mindre enn menn. Dessuten er det viktig å vise solidaritet med kvinner i andre land.",
+          "keywords": [
+            "enig",
+            "dessuten|likevel",
+            "kvinner|likestilling|rettigheter"
+          ],
+          "explain_ar": "بعد dessuten/likevel في أول الجملة يأتي الفعل.",
+          "tag": "connectors"
+        }
+      ],
+      "speaking": [
+        {
+          "no": "Rettighetene våre kom ikke av seg selv.",
+          "ar": "ليس من البديهي أن نملك الحقوق التي لدينا."
+        },
+        {
+          "no": "Vi får heller brette opp ermene og stå på.",
+          "ar": "علينا بالأحرى أن نشمّر عن سواعدنا ونجتهد."
+        }
+      ]
+    },
+    {
+      "id": "12.5",
+      "title": "#metoo",
+      "title_ar": "حملة #أنا_أيضاً",
+      "page": 166,
+      "pageEnd": 167,
+      "emoji": "#️⃣",
+      "summary_ar": "في أكتوبر 2017 دعت الممثلة أليسا ميلانو النساء اللواتي تعرضن للتحرش إلى كتابة #metoo. انتشرت الحملة عالمياً. التحرش الجنسي ممنوع قانوناً وعلى أصحاب العمل منعه. بعض الناس ينتقدون الحملة لأن أشخاصاً قد يُتهمون دون فرصة للدفاع.",
+      "goals_ar": [
+        "مفردات حساسة بدقة",
+        "عرض الإيجابيات والانتقادات",
+        "المبني للمجهول: bli hengt ut"
+      ],
+      "text": [
+        {
+          "no": "I oktober 2017 oppfordret skuespilleren Alyssa Milano kvinner til å skrive #metoo hvis de hadde opplevd seksuell trakassering.",
+          "ar": "في أكتوبر 2017 دعت الممثلة أليسا ميلانو النساء لكتابة #metoo إن تعرّضن للتحرش الجنسي."
+        },
+        {
+          "no": "Emneknaggen spredte seg raskt over hele verden.",
+          "ar": "انتشر الوسم بسرعة في كل أنحاء العالم."
+        },
+        {
+          "no": "Mange kvinner – og noen menn – fortalte om uønsket oppmerksomhet på jobb.",
+          "ar": "تحدثت نساء كثيرات – وبعض الرجال – عن اهتمام غير مرغوب فيه في العمل."
+        },
+        {
+          "no": "Loven forbyr seksuell trakassering, og arbeidsgiveren må sørge for at det ikke skjer.",
+          "ar": "القانون يمنع التحرش الجنسي، ويجب على صاحب العمل أن يحرص على ألا يحدث."
+        },
+        {
+          "no": "Mange mener at kampanjen har endret holdninger og ført til mer likestilling.",
+          "ar": "يرى كثيرون أن الحملة غيّرت المواقف وأدت إلى مزيد من المساواة."
+        },
+        {
+          "no": "Men ikke alle er positive. Noen frykter at enkeltpersoner blir offentlig anklaget før de får sagt sin versjon.",
+          "ar": "لكن ليس الجميع إيجابيين. يخشى بعضهم أن يُتّهم أفراد علناً قبل أن يتمكنوا من رواية روايتهم."
+        },
+        {
+          "no": "Det er viktig å varsle hvis man opplever trakassering på arbeidsplassen.",
+          "ar": "من المهم الإبلاغ إذا تعرض المرء للتحرش في مكان العمل."
+        }
+      ],
+      "vocab": [
+        {
+          "no": "å oppfordre til",
+          "ar": "يدعو إلى، يحث على",
+          "emoji": "📣",
+          "pos": "verb",
+          "forms": "oppfordrer – oppfordret",
+          "ex": "Hun oppfordret alle til å delta.",
+          "ex_ar": "دعت الجميع للمشاركة.",
+          "img": ""
+        },
+        {
+          "no": "en trakassering",
+          "ar": "تحرش، مضايقة",
+          "emoji": "🚨",
+          "pos": "subst. m/f",
+          "forms": "trakassering – -en",
+          "ex": "Trakassering er ulovlig.",
+          "ex_ar": "التحرش غير قانوني.",
+          "img": ""
+        },
+        {
+          "no": "en emneknagg",
+          "ar": "وسم (هاشتاغ)",
+          "emoji": "#️⃣",
+          "pos": "subst. m",
+          "forms": "en emneknagg – -en – -er",
+          "ex": "Bruk emneknaggen #norsk.",
+          "ex_ar": "استعمل الوسم #norsk.",
+          "img": ""
+        },
+        {
+          "no": "å spre seg",
+          "ar": "ينتشر",
+          "emoji": "📡",
+          "pos": "verb refl.",
+          "forms": "sprer – spredte seg",
+          "ex": "Nyheten spredte seg raskt.",
+          "ex_ar": "انتشر الخبر بسرعة.",
+          "img": ""
+        },
+        {
+          "no": "å varsle",
+          "ar": "يبلّغ (عن مخالفة)",
+          "emoji": "🔔",
+          "pos": "verb",
+          "forms": "varsler – varslet",
+          "ex": "Hun varslet sjefen.",
+          "ex_ar": "أبلغت المدير.",
+          "img": ""
+        },
+        {
+          "no": "en holdning",
+          "ar": "موقف، توجه",
+          "emoji": "🧭",
+          "pos": "subst. m",
+          "forms": "en holdning – -en – -er",
+          "ex": "Vi må endre holdninger.",
+          "ex_ar": "يجب تغيير المواقف.",
+          "img": ""
+        },
+        {
+          "no": "å anklage",
+          "ar": "يتهم",
+          "emoji": "👉",
+          "pos": "verb",
+          "forms": "anklager – anklaget",
+          "ex": "Han ble anklaget for svindel.",
+          "ex_ar": "اتُّهم بالاحتيال.",
+          "img": ""
+        },
+        {
+          "no": "å forhindre",
+          "ar": "يمنع، يحول دون",
+          "emoji": "🛑",
+          "pos": "verb",
+          "forms": "forhindrer – forhindret",
+          "ex": "Vi må forhindre ulykker.",
+          "ex_ar": "يجب منع الحوادث.",
+          "img": ""
+        }
+      ],
+      "expressions": [
+        {
+          "no": "å bli hengt ut",
+          "ar": "يُشهَّر به علناً"
+        },
+        {
+          "no": "å endre holdninger",
+          "ar": "يغيّر المواقف"
+        },
+        {
+          "no": "ifølge loven",
+          "ar": "حسب القانون"
+        }
+      ],
+      "exercises": [
+        {
+          "type": "mcq",
+          "q": "Når startet #metoo-kampanjen?",
+          "q_ar": "متى بدأت الحملة؟",
+          "options": [
+            "oktober 2017",
+            "mars 2015",
+            "januar 2019",
+            "mai 2012"
+          ],
+          "answer": "oktober 2017",
+          "explain_ar": "I oktober 2017.",
+          "tag": "reading"
+        },
+        {
+          "type": "tf",
+          "q": "Arbeidsgivere har plikt til å forhindre trakassering.",
+          "q_ar": "على أصحاب العمل منع التحرش.",
+          "answer": "Riktig",
+          "explain_ar": "ifølge loven.",
+          "tag": "reading"
+        },
+        {
+          "type": "fill",
+          "q": "Hun oppfordret kvinner ___ å skrive #metoo.",
+          "q_ar": "دعت النساء إلى الكتابة.",
+          "answer": "til",
+          "explain_ar": "oppfordre noen til å = يدعو شخصاً إلى.",
+          "tag": "preposition"
+        },
+        {
+          "type": "mcq",
+          "q": "Hva er kritikken mot kampanjen?",
+          "q_ar": "ما الانتقاد للحملة؟",
+          "options": [
+            "Personer kan bli hengt ut uten å forklare seg",
+            "Den var for kort",
+            "Ingen deltok",
+            "Den handlet om klima"
+          ],
+          "answer": "Personer kan bli hengt ut uten å forklare seg",
+          "explain_ar": "قد يُشهّر بأشخاص دون دفاع.",
+          "tag": "reading"
+        },
+        {
+          "type": "fill",
+          "q": "Han ble ___ for noe han ikke hadde gjort. (anklage)",
+          "q_ar": "اتُّهم بشيء لم يفعله.",
+          "answer": "anklaget",
+          "explain_ar": "ble + اسم المفعول.",
+          "tag": "passive"
+        },
+        {
+          "type": "translate",
+          "q": "انتشر الخبر بسرعة.",
+          "q_ar": "ترجم.",
+          "answer": "Nyheten spredte seg raskt",
+          "accept": [
+            "Nyheten spredte seg fort"
+          ],
+          "explain_ar": "spre seg – spredte seg.",
+          "tag": "reflexive"
+        }
+      ],
+      "speaking": [
+        {
+          "no": "Kampanjen har ført til endrede holdninger.",
+          "ar": "أدت الحملة إلى تغيير المواقف."
+        },
+        {
+          "no": "Det er viktig å varsle om trakassering.",
+          "ar": "من المهم الإبلاغ عن التحرش."
+        }
+      ]
+    },
+    {
+      "id": "12.6",
+      "title": "Malala",
+      "title_ar": "ملالا",
+      "page": 168,
+      "pageEnd": 172,
+      "emoji": "📚",
+      "summary_ar": "ملالا يوسفزاي وُلدت عام 1997 في باكستان وكتبت عن حق الفتيات في التعليم. في أكتوبر 2012 أطلقت طالبان النار عليها، لكنها نجت وفازت بجائزة نوبل للسلام. والأمم المتحدة تأسست في 24 أكتوبر 1945، وكان أول أمين عام لها نرويجياً (تريغفي لي).",
+      "goals_ar": [
+        "قراءة سيرة ذاتية بالماضي",
+        "الأرقام والتواريخ",
+        "التعبير عن الإعجاب والرأي"
+      ],
+      "text": [
+        {
+          "no": "Malala Yousafzai ble født i Pakistan i 1997.",
+          "ar": "وُلدت ملالا يوسفزاي في باكستان عام 1997."
+        },
+        {
+          "no": "Da hun var liten, skrev hun en blogg om jenters rett til å gå på skole.",
+          "ar": "عندما كانت صغيرة كتبت مدونة عن حق الفتيات في الذهاب إلى المدرسة."
+        },
+        {
+          "no": "I oktober 2012 ble hun skutt av Taliban på vei hjem fra skolen.",
+          "ar": "في أكتوبر 2012 أطلقت عليها طالبان النار وهي في طريق العودة من المدرسة."
+        },
+        {
+          "no": "Hun overlevde og fortsatte kampen for utdanning for alle barn.",
+          "ar": "نجت وواصلت النضال من أجل تعليم كل الأطفال."
+        },
+        {
+          "no": "I 2014 fikk hun Nobels fredspris som den yngste noensinne.",
+          "ar": "في 2014 حصلت على جائزة نوبل للسلام كأصغر فائزة على الإطلاق."
+        },
+        {
+          "no": "FN ble opprettet 24. oktober 1945, og den første generalsekretæren var nordmannen Trygve Lie.",
+          "ar": "تأسست الأمم المتحدة في 24 أكتوبر 1945، وكان أول أمين عام لها النرويجي تريغفي لي."
+        },
+        {
+          "no": "FNs verdenserklæring om menneskerettighetene ble vedtatt i 1948.",
+          "ar": "أُقر الإعلان العالمي لحقوق الإنسان عام 1948."
+        }
+      ],
+      "vocab": [
+        {
+          "no": "å bli født",
+          "ar": "يولد",
+          "emoji": "👶",
+          "pos": "verb (passiv)",
+          "forms": "blir – ble – har blitt født",
+          "ex": "Jeg ble født i 1990.",
+          "ex_ar": "وُلدت عام 1990.",
+          "img": ""
+        },
+        {
+          "no": "en blogg",
+          "ar": "مدونة",
+          "emoji": "💻",
+          "pos": "subst. m",
+          "forms": "en blogg – -en – -er",
+          "ex": "Hun skriver en blogg.",
+          "ex_ar": "تكتب مدونة.",
+          "img": ""
+        },
+        {
+          "no": "å skyte",
+          "ar": "يطلق النار",
+          "emoji": "🔫",
+          "pos": "verb",
+          "forms": "skyter – skjøt – har skutt",
+          "ex": "Hun ble skutt i hodet.",
+          "ex_ar": "أُطلق النار على رأسها.",
+          "img": ""
+        },
+        {
+          "no": "å overleve",
+          "ar": "ينجو",
+          "emoji": "💓",
+          "pos": "verb",
+          "forms": "overlever – overlevde",
+          "ex": "Hun overlevde angrepet.",
+          "ex_ar": "نجت من الهجوم.",
+          "img": ""
+        },
+        {
+          "no": "Nobels fredspris",
+          "ar": "جائزة نوبل للسلام",
+          "emoji": "🏅",
+          "pos": "egennavn",
+          "forms": "fredsprisen",
+          "ex": "Fredsprisen deles ut i Oslo.",
+          "ex_ar": "تُمنح جائزة السلام في أوسلو.",
+          "img": "Nobel Peace Prize"
+        },
+        {
+          "no": "en kamp",
+          "ar": "نضال، كفاح",
+          "emoji": "✊",
+          "pos": "subst. m",
+          "forms": "en kamp – -en – -er",
+          "ex": "Kampen for utdanning.",
+          "ex_ar": "النضال من أجل التعليم.",
+          "img": ""
+        },
+        {
+          "no": "FN",
+          "ar": "الأمم المتحدة",
+          "emoji": "🇺🇳",
+          "pos": "forkortelse",
+          "forms": "De forente nasjoner",
+          "ex": "Norge er medlem av FN.",
+          "ex_ar": "النرويج عضو في الأمم المتحدة.",
+          "img": "United Nations"
+        },
+        {
+          "no": "noensinne",
+          "ar": "على الإطلاق، في أي وقت",
+          "emoji": "🔝",
+          "pos": "adv.",
+          "forms": "noensinne",
+          "ex": "den yngste noensinne",
+          "ex_ar": "الأصغر على الإطلاق",
+          "img": ""
+        }
+      ],
+      "expressions": [
+        {
+          "no": "på vei hjem",
+          "ar": "في الطريق إلى البيت"
+        },
+        {
+          "no": "den yngste noensinne",
+          "ar": "الأصغر على الإطلاق"
+        },
+        {
+          "no": "Én bok, én penn og én lærer kan forandre verden.",
+          "ar": "كتاب واحد وقلم واحد ومعلم واحد يمكن أن يغيروا العالم."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "mcq",
+          "q": "Hva kjempet Malala for?",
+          "q_ar": "من أجل ماذا ناضلت ملالا؟",
+          "options": [
+            "jenters rett til utdanning",
+            "miljøvern",
+            "ytringsfrihet i media",
+            "likestilling på jobb"
+          ],
+          "answer": "jenters rett til utdanning",
+          "explain_ar": "حق الفتيات في التعليم.",
+          "tag": "reading"
+        },
+        {
+          "type": "mcq",
+          "q": "Når ble FN opprettet?",
+          "q_ar": "متى تأسست الأمم المتحدة؟",
+          "options": [
+            "24. oktober 1945",
+            "8. mai 1945",
+            "17. mai 1814",
+            "10. desember 1948"
+          ],
+          "answer": "24. oktober 1945",
+          "explain_ar": "1948 = الإعلان العالمي لحقوق الإنسان.",
+          "tag": "reading"
+        },
+        {
+          "type": "fill",
+          "q": "Malala ble ___ i 1997. (føde)",
+          "q_ar": "وُلدت ملالا عام 1997.",
+          "answer": "født",
+          "explain_ar": "å bli født = يولد (مبني للمجهول دائماً).",
+          "tag": "passive"
+        },
+        {
+          "type": "tf",
+          "q": "Den første generalsekretæren i FN var norsk.",
+          "q_ar": "أول أمين عام كان نرويجياً.",
+          "answer": "Riktig",
+          "explain_ar": "Trygve Lie.",
+          "tag": "reading"
+        },
+        {
+          "type": "fill",
+          "q": "___ barn har rett til utdanning. (كل)",
+          "q_ar": "كل الأطفال لهم حق التعليم.",
+          "answer": "Alle",
+          "explain_ar": "alle + جمع.",
+          "tag": "quantifiers"
+        },
+        {
+          "type": "open",
+          "q": "Skriv 3–4 setninger om en person du beundrer.",
+          "q_ar": "اكتب عن شخص تُعجب به.",
+          "answer": "",
+          "reference": "Jeg beundrer Malala. Hun ble skutt fordi hun ville gå på skole, men hun ga ikke opp. Hun kjemper for at alle barn skal få utdanning.",
+          "keywords": [
+            "beundrer|liker|inspirerer",
+            "fordi|for",
+            "ble|var|har"
+          ],
+          "explain_ar": "استعمل الماضي البسيط (ble, var, kjempet) لسرد الأحداث.",
+          "tag": "verb_tense"
+        }
+      ],
+      "speaking": [
+        {
+          "no": "Malala ble født i Pakistan i 1997.",
+          "ar": "وُلدت ملالا في باكستان عام 1997."
+        },
+        {
+          "no": "Én bok, én penn og én lærer kan forandre verden.",
+          "ar": "كتاب واحد وقلم واحد ومعلم واحد يمكن أن يغيروا العالم."
+        }
+      ]
+    }
+  ]
+}

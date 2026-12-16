@@ -1,0 +1,1284 @@
+{
+  "no": 14,
+  "title": "Norges historie",
+  "title_ar": "تاريخ النرويج",
+  "pages": [
+    187,
+    205
+  ],
+  "emoji": "🏰",
+  "theme_ar": "من عصر الفايكنغ والأساطير إلى الموت الأسود والاتحاد مع الدنمارك والسويد، 17 مايو، الحرب العالمية الثانية، عصر النفط، ورواية «جدتي رقصت تحت المطر».",
+  "grammar": [
+    "tenses"
+  ],
+  "lessons": [
+    {
+      "id": "14.1",
+      "title": "Vikingtida og norrøn mytologi",
+      "title_ar": "عصر الفايكنغ والأساطير الإسكندنافية",
+      "page": 188,
+      "pageEnd": 189,
+      "emoji": "⚔️",
+      "summary_ar": "الفايكنغ أبحروا وتاجروا ونهبوا بين 800 و1050 تقريباً. هارالد هورفاغره وحّد النرويج نحو عام 880. في الأساطير: أسغارد للآلهة، ميدغارد للبشر، أوتغارد للعمالقة.",
+      "goals_ar": [
+        "الماضي البسيط في السرد التاريخي",
+        "مفردات التاريخ",
+        "التعبير عن التواريخ: rundt år 880"
+      ],
+      "text": [
+        {
+          "no": "Vikingtida varte fra omtrent år 800 til 1050.",
+          "ar": "استمر عصر الفايكنغ من نحو عام 800 إلى 1050."
+        },
+        {
+          "no": "Vikingene seilte langt av sted. De handlet, men de plyndret også.",
+          "ar": "أبحر الفايكنغ بعيداً. تاجروا، لكنهم نهبوا أيضاً."
+        },
+        {
+          "no": "Rundt år 880 samlet Harald Hårfagre Norge til ett rike.",
+          "ar": "نحو عام 880 وحّد هارالد هورفاغره النرويج في مملكة واحدة."
+        },
+        {
+          "no": "Før kristendommen kom, trodde folk på de norrøne gudene, som Odin og Tor.",
+          "ar": "قبل وصول المسيحية آمن الناس بالآلهة الإسكندنافية مثل أودين وثور."
+        },
+        {
+          "no": "Gudene bodde i Åsgard, menneskene i Midgard og jotnene i Utgard.",
+          "ar": "سكنت الآلهة في أسغارد، والبشر في ميدغارد، والعمالقة في أوتغارد."
+        },
+        {
+          "no": "Ukedagene tirsdag, onsdag, torsdag og fredag har navn etter gamle guder.",
+          "ar": "أيام الثلاثاء والأربعاء والخميس والجمعة مسماة بأسماء آلهة قديمة."
+        },
+        {
+          "no": "Rundt år 1030 ble Norge et kristent land.",
+          "ar": "نحو عام 1030 صارت النرويج بلداً مسيحياً."
+        }
+      ],
+      "vocab": [
+        {
+          "no": "en viking",
+          "ar": "فايكنغ",
+          "emoji": "🛶",
+          "pos": "subst. m",
+          "forms": "en viking – -en – -er",
+          "ex": "Vikingene seilte til England.",
+          "ex_ar": "أبحر الفايكنغ إلى إنجلترا.",
+          "img": "viking ship"
+        },
+        {
+          "no": "å seile",
+          "ar": "يبحر",
+          "emoji": "⛵",
+          "pos": "verb",
+          "forms": "seiler – seilte",
+          "ex": "De seilte over havet.",
+          "ex_ar": "أبحروا عبر البحر.",
+          "img": ""
+        },
+        {
+          "no": "å plyndre",
+          "ar": "ينهب",
+          "emoji": "💰",
+          "pos": "verb",
+          "forms": "plyndrer – plyndret",
+          "ex": "De plyndret klosteret.",
+          "ex_ar": "نهبوا الدير.",
+          "img": ""
+        },
+        {
+          "no": "et rike",
+          "ar": "مملكة",
+          "emoji": "👑",
+          "pos": "subst. n",
+          "forms": "et rike – riket – riker",
+          "ex": "Norge ble ett rike.",
+          "ex_ar": "صارت النرويج مملكة واحدة.",
+          "img": ""
+        },
+        {
+          "no": "en gud",
+          "ar": "إله",
+          "emoji": "⚡",
+          "pos": "subst. m",
+          "forms": "en gud – -en – -er",
+          "ex": "Tor var tordenguden.",
+          "ex_ar": "كان ثور إله الرعد.",
+          "img": "Thor"
+        },
+        {
+          "no": "en mytologi",
+          "ar": "أساطير",
+          "emoji": "📜",
+          "pos": "subst. m",
+          "forms": "mytologi – -en",
+          "ex": "norrøn mytologi",
+          "ex_ar": "الأساطير الإسكندنافية",
+          "img": ""
+        },
+        {
+          "no": "en kristendom",
+          "ar": "المسيحية",
+          "emoji": "✝️",
+          "pos": "subst. m",
+          "forms": "kristendommen",
+          "ex": "Kristendommen kom til Norge.",
+          "ex_ar": "وصلت المسيحية إلى النرويج.",
+          "img": ""
+        },
+        {
+          "no": "å vare",
+          "ar": "يستمر، يدوم",
+          "emoji": "⏳",
+          "pos": "verb",
+          "forms": "varer – varte – har vart",
+          "ex": "Krigen varte i fem år.",
+          "ex_ar": "دامت الحرب خمس سنوات.",
+          "img": ""
+        }
+      ],
+      "expressions": [
+        {
+          "no": "langt av sted",
+          "ar": "بعيداً"
+        },
+        {
+          "no": "rundt år 880",
+          "ar": "نحو عام 880"
+        },
+        {
+          "no": "å ha navn etter",
+          "ar": "مسمّى باسم"
+        }
+      ],
+      "exercises": [
+        {
+          "type": "mcq",
+          "q": "Hvem samlet Norge til ett rike?",
+          "q_ar": "من وحّد النرويج؟",
+          "options": [
+            "Harald Hårfagre",
+            "Olav den hellige",
+            "Odin",
+            "Haakon VII"
+          ],
+          "answer": "Harald Hårfagre",
+          "explain_ar": "نحو عام 880.",
+          "tag": "reading"
+        },
+        {
+          "type": "match",
+          "q": "Hvem bodde hvor?",
+          "q_ar": "من سكن أين؟",
+          "pairs": [
+            {
+              "no": "Åsgard",
+              "ar": "الآلهة"
+            },
+            {
+              "no": "Midgard",
+              "ar": "البشر"
+            },
+            {
+              "no": "Utgard",
+              "ar": "العمالقة"
+            }
+          ],
+          "answer": "",
+          "explain_ar": "العوالم في الأساطير.",
+          "tag": "reading"
+        },
+        {
+          "type": "fill",
+          "q": "Vikingtida ___ fra 800 til 1050. (vare – preteritum)",
+          "q_ar": "استمر عصر الفايكنغ...",
+          "answer": "varte",
+          "explain_ar": "vare – varte – har vart. الماضي لحدث منتهٍ.",
+          "tag": "tense_system"
+        },
+        {
+          "type": "fill",
+          "q": "Vikingene ___ langt av sted. (seile – preteritum)",
+          "q_ar": "أبحر الفايكنغ بعيداً.",
+          "answer": "seilte",
+          "explain_ar": "فعل ضعيف: seile – seilte.",
+          "tag": "verb_tense"
+        },
+        {
+          "type": "tf",
+          "q": "Torsdag har navn etter guden Tor.",
+          "q_ar": "الخميس مسمى باسم الإله ثور.",
+          "answer": "Riktig",
+          "explain_ar": "Torsdag = Tors dag.",
+          "tag": "reading"
+        },
+        {
+          "type": "translate",
+          "q": "دامت الحرب خمس سنوات.",
+          "q_ar": "ترجم.",
+          "answer": "Krigen varte i fem år",
+          "explain_ar": "i + مدة.",
+          "tag": "tense_system"
+        }
+      ],
+      "speaking": [
+        {
+          "no": "Rundt år 880 samlet Harald Hårfagre Norge.",
+          "ar": "نحو عام 880 وحّد هارالد هورفاغره النرويج."
+        },
+        {
+          "no": "Torsdag har navn etter guden Tor.",
+          "ar": "الخميس مسمّى باسم الإله ثور."
+        }
+      ]
+    },
+    {
+      "id": "14.2",
+      "title": "Svartedauden og unionstida",
+      "title_ar": "الموت الأسود وعصر الاتحاد",
+      "page": 190,
+      "pageEnd": 191,
+      "emoji": "🦠",
+      "summary_ar": "وصل الطاعون (الموت الأسود) عام 1349، وبحلول 1400 مات نحو نصف السكان. من 1380 دخلت النرويج اتحاداً مع الدنمارك. بعد حروب نابليون انتهى الاتحاد عام 1814، وكُتب الدستور في إيدسفول.",
+      "goals_ar": [
+        "الماضي التام (pluskvamperfektum)",
+        "السبب والنتيجة في التاريخ",
+        "الأعوام الرئيسية"
+      ],
+      "text": [
+        {
+          "no": "I 1349 kom pesten, som vi kaller svartedauden, til Norge med et skip.",
+          "ar": "في 1349 وصل الطاعون، الذي نسميه الموت الأسود، إلى النرويج على متن سفينة."
+        },
+        {
+          "no": "Rundt år 1400 hadde omtrent halvparten av befolkningen dødd.",
+          "ar": "نحو عام 1400 كان قد مات حوالي نصف السكان."
+        },
+        {
+          "no": "Mange gårder ble forlatt, og landet ble fattig og svakt.",
+          "ar": "هُجرت مزارع كثيرة، وأصبح البلد فقيراً وضعيفاً."
+        },
+        {
+          "no": "Fra 1380 og i over fire hundre år var Norge og Danmark forent under samme konge.",
+          "ar": "منذ عام 1380 ولأكثر من أربعمئة سنة كانت النرويج والدنمارك متحدتين تحت ملك واحد."
+        },
+        {
+          "no": "Danmark tapte i Napoleonskrigene og måtte gi Norge til Sverige i 1814.",
+          "ar": "خسرت الدنمارك في حروب نابليون واضطرت للتنازل عن النرويج للسويد عام 1814."
+        },
+        {
+          "no": "Før det hadde nordmenn samlet seg på Eidsvoll og skrevet sin egen grunnlov.",
+          "ar": "قبل ذلك كان النرويجيون قد اجتمعوا في إيدسفول وكتبوا دستورهم الخاص."
+        },
+        {
+          "no": "Grunnloven ble underskrevet 17. mai 1814.",
+          "ar": "وُقّع الدستور في 17 مايو 1814."
+        }
+      ],
+      "vocab": [
+        {
+          "no": "en pest",
+          "ar": "طاعون",
+          "emoji": "🐀",
+          "pos": "subst. m",
+          "forms": "pest – pesten",
+          "ex": "Pesten drepte mange.",
+          "ex_ar": "قتل الطاعون كثيرين.",
+          "img": "black death"
+        },
+        {
+          "no": "en befolkning",
+          "ar": "السكان",
+          "emoji": "👥",
+          "pos": "subst. m",
+          "forms": "befolkning – -en",
+          "ex": "Befolkningen vokser.",
+          "ex_ar": "السكان يزدادون.",
+          "img": ""
+        },
+        {
+          "no": "en gård",
+          "ar": "مزرعة",
+          "emoji": "🚜",
+          "pos": "subst. m",
+          "forms": "en gård – -en – -er",
+          "ex": "Han vokste opp på en gård.",
+          "ex_ar": "نشأ في مزرعة.",
+          "img": "farm"
+        },
+        {
+          "no": "å forlate",
+          "ar": "يترك، يهجر",
+          "emoji": "🚪",
+          "pos": "verb",
+          "forms": "forlater – forlot – har forlatt",
+          "ex": "De forlot landet.",
+          "ex_ar": "تركوا البلد.",
+          "img": ""
+        },
+        {
+          "no": "en union",
+          "ar": "اتحاد",
+          "emoji": "🔗",
+          "pos": "subst. m",
+          "forms": "en union – -en – -er",
+          "ex": "unionen med Danmark",
+          "ex_ar": "الاتحاد مع الدنمارك",
+          "img": ""
+        },
+        {
+          "no": "ei grunnlov",
+          "ar": "دستور",
+          "emoji": "📜",
+          "pos": "subst. f/m",
+          "forms": "grunnlov – grunnloven",
+          "ex": "Grunnloven er fra 1814.",
+          "ex_ar": "الدستور من 1814.",
+          "img": "Eidsvoll"
+        },
+        {
+          "no": "å tape",
+          "ar": "يخسر",
+          "emoji": "👎",
+          "pos": "verb",
+          "forms": "taper – tapte",
+          "ex": "Danmark tapte krigen.",
+          "ex_ar": "خسرت الدنمارك الحرب.",
+          "img": ""
+        },
+        {
+          "no": "halvparten",
+          "ar": "النصف",
+          "emoji": "½",
+          "pos": "subst.",
+          "forms": "en halvpart – halvparten",
+          "ex": "Halvparten døde.",
+          "ex_ar": "مات النصف.",
+          "img": ""
+        }
+      ],
+      "expressions": [
+        {
+          "no": "i over 400 år",
+          "ar": "لأكثر من 400 سنة"
+        },
+        {
+          "no": "før det",
+          "ar": "قبل ذلك"
+        },
+        {
+          "no": "rundt år 1400",
+          "ar": "نحو عام 1400"
+        }
+      ],
+      "exercises": [
+        {
+          "type": "mcq",
+          "q": "Når kom svartedauden til Norge?",
+          "q_ar": "متى وصل الموت الأسود؟",
+          "options": [
+            "1349",
+            "1380",
+            "1814",
+            "1400"
+          ],
+          "answer": "1349",
+          "explain_ar": "1380 = بداية الاتحاد مع الدنمارك.",
+          "tag": "reading"
+        },
+        {
+          "type": "fill",
+          "q": "Rundt 1400 ___ halvparten av befolkningen dødd. (pluskvamperfektum)",
+          "q_ar": "كان قد مات النصف.",
+          "answer": "hadde",
+          "explain_ar": "الماضي التام: hadde + اسم المفعول — حدث قبل نقطة في الماضي.",
+          "tag": "tense_system"
+        },
+        {
+          "type": "tf",
+          "q": "Norge var i union med Danmark i over 400 år.",
+          "q_ar": "كانت النرويج في اتحاد مع الدنمارك أكثر من 400 سنة.",
+          "answer": "Riktig",
+          "explain_ar": "1380–1814.",
+          "tag": "reading"
+        },
+        {
+          "type": "fill",
+          "q": "Mange gårder ble ___. (forlate)",
+          "q_ar": "هُجرت مزارع كثيرة.",
+          "answer": "forlatt",
+          "explain_ar": "forlate – forlot – har forlatt.",
+          "tag": "passive"
+        },
+        {
+          "type": "mcq",
+          "q": "Hvilken setning bruker pluskvamperfektum?",
+          "q_ar": "أي جملة فيها الماضي التام؟",
+          "options": [
+            "De hadde skrevet grunnloven før krigen.",
+            "De skrev grunnloven.",
+            "De har skrevet grunnloven.",
+            "De skriver grunnloven."
+          ],
+          "answer": "De hadde skrevet grunnloven før krigen.",
+          "explain_ar": "hadde + skrevet.",
+          "tag": "tense_system"
+        },
+        {
+          "type": "translate",
+          "q": "خسرت الدنمارك الحرب.",
+          "q_ar": "ترجم.",
+          "answer": "Danmark tapte krigen",
+          "explain_ar": "tape – tapte.",
+          "tag": "verb_tense"
+        }
+      ],
+      "speaking": [
+        {
+          "no": "Grunnloven ble underskrevet 17. mai 1814.",
+          "ar": "وُقّع الدستور في 17 مايو 1814."
+        },
+        {
+          "no": "Halvparten av befolkningen hadde dødd.",
+          "ar": "كان نصف السكان قد مات."
+        }
+      ]
+    },
+    {
+      "id": "14.3",
+      "title": "17. mai",
+      "title_ar": "17 مايو (العيد الوطني)",
+      "page": 192,
+      "pageEnd": 194,
+      "emoji": "🇳🇴",
+      "summary_ar": "حوار بين روزالين وكارين عن العيد الوطني: أول احتفال 1836 بدعم فيرغلاند، وأول موكب أطفال 1870 بفكرة بيورنسون. الاتحاد مع السويد انتهى 1905 وأصبحت النرويج مستقلة تماماً.",
+      "goals_ar": [
+        "السؤال عن التقاليد",
+        "الأفعال الماضية الشاذة",
+        "مفردات الاحتفال"
+      ],
+      "text": [
+        {
+          "no": "Rosalyn er ny i Norge og spør Karin hvorfor alle feirer 17. mai.",
+          "ar": "روزالين جديدة في النرويج وتسأل كارين لماذا يحتفل الجميع بـ17 مايو."
+        },
+        {
+          "no": "Karin forklarer at grunnloven ble underskrevet den dagen i 1814.",
+          "ar": "تشرح كارين أن الدستور وُقّع في ذلك اليوم عام 1814."
+        },
+        {
+          "no": "Den første feiringen var i 1836, og dikteren Henrik Wergeland kjempet for dagen.",
+          "ar": "كان أول احتفال عام 1836، وناضل الشاعر هنريك فيرغلاند من أجل هذا اليوم."
+        },
+        {
+          "no": "Det første barnetoget gikk i 1870, etter en idé fra Bjørnstjerne Bjørnson.",
+          "ar": "أول موكب للأطفال سار عام 1870 بفكرة من بيورنستيرنه بيورنسون."
+        },
+        {
+          "no": "Bjørnson skrev også nasjonalsangen «Ja, vi elsker».",
+          "ar": "كتب بيورنسون أيضاً النشيد الوطني «نعم، نحن نحب»."
+        },
+        {
+          "no": "Etter 1814 var Norge i union med Sverige, men i 1905 ble Norge helt selvstendig.",
+          "ar": "بعد 1814 كانت النرويج في اتحاد مع السويد، لكن عام 1905 أصبحت مستقلة تماماً."
+        },
+        {
+          "no": "I dag går barna i tog, folk har på seg bunad, og alle spiser is og pølser.",
+          "ar": "اليوم يسير الأطفال في المواكب، ويرتدي الناس الزي الشعبي، ويأكل الجميع الآيس كريم والنقانق."
+        }
+      ],
+      "vocab": [
+        {
+          "no": "å feire",
+          "ar": "يحتفل",
+          "emoji": "🎉",
+          "pos": "verb",
+          "forms": "feirer – feiret",
+          "ex": "Vi feirer 17. mai.",
+          "ex_ar": "نحتفل بـ17 مايو.",
+          "img": ""
+        },
+        {
+          "no": "et barnetog",
+          "ar": "موكب الأطفال",
+          "emoji": "🚸",
+          "pos": "subst. n",
+          "forms": "et barnetog – -et",
+          "ex": "Barnetoget går forbi slottet.",
+          "ex_ar": "يمر موكب الأطفال أمام القصر.",
+          "img": "17 May parade"
+        },
+        {
+          "no": "en bunad",
+          "ar": "الزي الشعبي النرويجي",
+          "emoji": "👗",
+          "pos": "subst. m",
+          "forms": "en bunad – -en – -er",
+          "ex": "Hun har på seg bunad.",
+          "ex_ar": "ترتدي الزي الشعبي.",
+          "img": "bunad"
+        },
+        {
+          "no": "en nasjonalsang",
+          "ar": "نشيد وطني",
+          "emoji": "🎶",
+          "pos": "subst. m",
+          "forms": "nasjonalsang – -en",
+          "ex": "Vi synger nasjonalsangen.",
+          "ex_ar": "ننشد النشيد الوطني.",
+          "img": ""
+        },
+        {
+          "no": "selvstendig",
+          "ar": "مستقل",
+          "emoji": "🗽",
+          "pos": "adj.",
+          "forms": "selvstendig – selvstendige",
+          "ex": "Norge ble selvstendig i 1905.",
+          "ex_ar": "استقلت النرويج عام 1905.",
+          "img": ""
+        },
+        {
+          "no": "et flagg",
+          "ar": "علم",
+          "emoji": "🇳🇴",
+          "pos": "subst. n",
+          "forms": "et flagg – flagget – flagg",
+          "ex": "Barna vifter med flagg.",
+          "ex_ar": "يلوّح الأطفال بالأعلام.",
+          "img": "Norwegian flag"
+        },
+        {
+          "no": "en talsmann",
+          "ar": "متحدث، مدافع",
+          "emoji": "📣",
+          "pos": "subst. m",
+          "forms": "talsmann – talsmenn",
+          "ex": "Han var en talsmann for frihet.",
+          "ex_ar": "كان مدافعاً عن الحرية.",
+          "img": ""
+        }
+      ],
+      "expressions": [
+        {
+          "no": "Gratulerer med dagen!",
+          "ar": "كل عام وأنت بخير! (تهنئة العيد)"
+        },
+        {
+          "no": "for første gang",
+          "ar": "لأول مرة"
+        },
+        {
+          "no": "å ha på seg",
+          "ar": "يرتدي"
+        }
+      ],
+      "exercises": [
+        {
+          "type": "mcq",
+          "q": "Når gikk det første barnetoget?",
+          "q_ar": "متى سار أول موكب أطفال؟",
+          "options": [
+            "1870",
+            "1836",
+            "1814",
+            "1905"
+          ],
+          "answer": "1870",
+          "explain_ar": "1836 أول احتفال، 1905 الاستقلال.",
+          "tag": "reading"
+        },
+        {
+          "type": "mcq",
+          "q": "Hvem skrev «Ja, vi elsker»?",
+          "q_ar": "من كتب النشيد الوطني؟",
+          "options": [
+            "Bjørnstjerne Bjørnson",
+            "Henrik Wergeland",
+            "Henrik Ibsen",
+            "Edvard Grieg"
+          ],
+          "answer": "Bjørnstjerne Bjørnson",
+          "explain_ar": "بيورنسون.",
+          "tag": "reading"
+        },
+        {
+          "type": "fill",
+          "q": "Dagen ble ___ første gang i 1836. (feire)",
+          "q_ar": "احتُفل باليوم أول مرة...",
+          "answer": "feiret",
+          "explain_ar": "ble + feiret.",
+          "tag": "passive"
+        },
+        {
+          "type": "fill",
+          "q": "Bjørnson ___ nasjonalsangen. (skrive – preteritum)",
+          "q_ar": "كتب بيورنسون النشيد.",
+          "answer": "skrev",
+          "explain_ar": "فعل قوي: skrive – skrev – har skrevet.",
+          "tag": "verb_tense"
+        },
+        {
+          "type": "tf",
+          "q": "Norge ble helt selvstendig i 1814.",
+          "q_ar": "استقلت النرويج تماماً عام 1814.",
+          "answer": "Galt",
+          "explain_ar": "الاستقلال الكامل 1905.",
+          "tag": "reading"
+        },
+        {
+          "type": "open",
+          "q": "Beskriv en nasjonaldag eller høytid fra hjemlandet ditt (4 setninger, preteritum).",
+          "q_ar": "صف عيداً وطنياً من بلدك (بالماضي).",
+          "answer": "",
+          "reference": "I fjor feiret vi nasjonaldagen i hjemlandet mitt. Vi gikk i parade og så på fyrverkeri. Etterpå spiste vi middag med hele familien. Det var en fin dag.",
+          "keywords": [
+            "feiret|gikk|spiste|så|var",
+            "dag|høytid|fest",
+            "familie|venner|by"
+          ],
+          "explain_ar": "استعمل الماضي: feiret, gikk, spiste, var.",
+          "tag": "verb_tense"
+        }
+      ],
+      "speaking": [
+        {
+          "no": "Gratulerer med dagen!",
+          "ar": "كل عام وأنت بخير!"
+        },
+        {
+          "no": "I 1905 ble Norge helt selvstendig.",
+          "ar": "عام 1905 أصبحت النرويج مستقلة تماماً."
+        }
+      ]
+    },
+    {
+      "id": "14.4",
+      "title": "Krigen 1940–1945",
+      "title_ar": "الحرب 1940–1945",
+      "page": 195,
+      "pageEnd": 197,
+      "emoji": "🕊️",
+      "summary_ar": "في 9 أبريل 1940 هاجمت ألمانيا النرويج. هرب الملك والحكومة إلى لندن. حكم حزب NS المتعاون، وفُرضت رقابة ومُنعت أجهزة الراديو. التحرير في 8 مايو 1945. قصيدة نوردال غريغ «إلى الشباب». وذكرى 22 يوليو 2011.",
+      "goals_ar": [
+        "السرد التاريخي بالأزمنة الصحيحة",
+        "مفردات الحرب والمقاومة",
+        "فهم قصيدة بسيطة"
+      ],
+      "text": [
+        {
+          "no": "Natt til 9. april 1940 angrep Tyskland Norge.",
+          "ar": "ليلة 9 أبريل 1940 هاجمت ألمانيا النرويج."
+        },
+        {
+          "no": "Kongen og regjeringen flyktet til London og fortsatte kampen derfra.",
+          "ar": "فرّ الملك والحكومة إلى لندن وواصلوا النضال من هناك."
+        },
+        {
+          "no": "I Norge styrte det nazistiske partiet NS sammen med tyskerne.",
+          "ar": "في النرويج حكم الحزب النازي NS مع الألمان."
+        },
+        {
+          "no": "Det var streng sensur, og det var forbudt å ha radio.",
+          "ar": "كانت هناك رقابة صارمة، وكان امتلاك الراديو ممنوعاً."
+        },
+        {
+          "no": "Mange deltok i motstandsbevegelsen, og noen ble arrestert eller drept.",
+          "ar": "شارك كثيرون في حركة المقاومة، واعتُقل بعضهم أو قُتلوا."
+        },
+        {
+          "no": "8. mai 1945 ble Norge frigjort, og kongen kom hjem samme sommer.",
+          "ar": "في 8 مايو 1945 تحررت النرويج، وعاد الملك في الصيف نفسه."
+        },
+        {
+          "no": "Diktet «Til ungdommen» av Nordahl Grieg fra 1936 ble sunget mye etter terrorangrepet 22. juli 2011.",
+          "ar": "قصيدة «إلى الشباب» لنوردال غريغ من 1936 أُنشدت كثيراً بعد الهجوم الإرهابي في 22 يوليو 2011."
+        }
+      ],
+      "vocab": [
+        {
+          "no": "å angripe",
+          "ar": "يهاجم",
+          "emoji": "💥",
+          "pos": "verb",
+          "forms": "angriper – angrep – har angrepet",
+          "ex": "Tyskland angrep Norge.",
+          "ex_ar": "هاجمت ألمانيا النرويج.",
+          "img": ""
+        },
+        {
+          "no": "å flykte",
+          "ar": "يفرّ، يهرب",
+          "emoji": "🏃",
+          "pos": "verb",
+          "forms": "flykter – flyktet",
+          "ex": "De flyktet fra krigen.",
+          "ex_ar": "فرّوا من الحرب.",
+          "img": ""
+        },
+        {
+          "no": "en okkupasjon",
+          "ar": "احتلال",
+          "emoji": "🪖",
+          "pos": "subst. m",
+          "forms": "okkupasjon – -en",
+          "ex": "Okkupasjonen varte i fem år.",
+          "ex_ar": "دام الاحتلال خمس سنوات.",
+          "img": ""
+        },
+        {
+          "no": "en motstandsbevegelse",
+          "ar": "حركة المقاومة",
+          "emoji": "✊",
+          "pos": "subst. m",
+          "forms": "-bevegelse – -n",
+          "ex": "Han var med i motstandsbevegelsen.",
+          "ex_ar": "كان في حركة المقاومة.",
+          "img": ""
+        },
+        {
+          "no": "å arrestere",
+          "ar": "يعتقل",
+          "emoji": "🚔",
+          "pos": "verb",
+          "forms": "arresterer – arresterte",
+          "ex": "Han ble arrestert.",
+          "ex_ar": "اعتُقل.",
+          "img": ""
+        },
+        {
+          "no": "å frigjøre",
+          "ar": "يحرّر",
+          "emoji": "🕊️",
+          "pos": "verb",
+          "forms": "frigjør – frigjorde – har frigjort",
+          "ex": "Norge ble frigjort i 1945.",
+          "ex_ar": "تحررت النرويج عام 1945.",
+          "img": ""
+        },
+        {
+          "no": "et dikt",
+          "ar": "قصيدة",
+          "emoji": "📝",
+          "pos": "subst. n",
+          "forms": "et dikt – diktet – dikt",
+          "ex": "Hun leste et dikt.",
+          "ex_ar": "قرأت قصيدة.",
+          "img": ""
+        },
+        {
+          "no": "et terrorangrep",
+          "ar": "هجوم إرهابي",
+          "emoji": "🕯️",
+          "pos": "subst. n",
+          "forms": "et terrorangrep – -et",
+          "ex": "Vi minnes ofrene for terrorangrepet.",
+          "ex_ar": "نتذكر ضحايا الهجوم الإرهابي.",
+          "img": ""
+        }
+      ],
+      "expressions": [
+        {
+          "no": "natt til 9. april",
+          "ar": "ليلة 9 أبريل"
+        },
+        {
+          "no": "samme sommer",
+          "ar": "في الصيف نفسه"
+        },
+        {
+          "no": "Du skal ikke tåle så inderlig vel den urett som ikke rammer deg selv.",
+          "ar": "لا تتسامح بسهولة مع الظلم لمجرد أنه لا يصيبك أنت. (أرنولف أوفرلاند)"
+        }
+      ],
+      "exercises": [
+        {
+          "type": "mcq",
+          "q": "Når ble Norge frigjort?",
+          "q_ar": "متى تحررت النرويج؟",
+          "options": [
+            "8. mai 1945",
+            "9. april 1940",
+            "17. mai 1945",
+            "22. juli 1945"
+          ],
+          "answer": "8. mai 1945",
+          "explain_ar": "9 أبريل 1940 = بداية الاحتلال.",
+          "tag": "reading"
+        },
+        {
+          "type": "tf",
+          "q": "Kongen ble i Norge under hele krigen.",
+          "q_ar": "بقي الملك في النرويج طوال الحرب.",
+          "answer": "Galt",
+          "explain_ar": "فرّ إلى لندن.",
+          "tag": "reading"
+        },
+        {
+          "type": "fill",
+          "q": "Tyskland ___ Norge i 1940. (angripe – preteritum)",
+          "q_ar": "هاجمت ألمانيا النرويج.",
+          "answer": "angrep",
+          "explain_ar": "فعل قوي: angripe – angrep – har angrepet.",
+          "tag": "verb_tense"
+        },
+        {
+          "type": "fill",
+          "q": "Mange ble ___ under krigen. (arrestere)",
+          "q_ar": "اعتُقل كثيرون.",
+          "answer": "arrestert",
+          "explain_ar": "ble + arrestert.",
+          "tag": "passive"
+        },
+        {
+          "type": "mcq",
+          "q": "Velg riktig tid: «Under krigen ___ det forbudt å ha radio.»",
+          "q_ar": "اختر الزمن الصحيح.",
+          "options": [
+            "var",
+            "er",
+            "har vært",
+            "blir"
+          ],
+          "answer": "var",
+          "explain_ar": "حدث منتهٍ في زمن محدد في الماضي → preteritum.",
+          "tag": "tense_system"
+        },
+        {
+          "type": "translate",
+          "q": "فرّ الملك إلى لندن.",
+          "q_ar": "ترجم.",
+          "answer": "Kongen flyktet til London",
+          "explain_ar": "flykte – flyktet.",
+          "tag": "verb_tense"
+        }
+      ],
+      "speaking": [
+        {
+          "no": "Natt til 9. april 1940 angrep Tyskland Norge.",
+          "ar": "ليلة 9 أبريل 1940 هاجمت ألمانيا النرويج."
+        },
+        {
+          "no": "Den 8. mai 1945 ble Norge frigjort.",
+          "ar": "في 8 مايو 1945 تحررت النرويج."
+        }
+      ]
+    },
+    {
+      "id": "14.5",
+      "title": "Fra bondesamfunn til oljealder",
+      "title_ar": "من المجتمع الزراعي إلى عصر النفط",
+      "page": 198,
+      "pageEnd": 199,
+      "emoji": "🛢️",
+      "summary_ar": "كانت النرويج مجتمعاً زراعياً فقيراً. بعد الحرب ساعدت خطة مارشال في إعادة البناء، وفي الخمسينيات نمت الصناعة. في 1969 اكتُشف النفط فأصبحت النرويج من أغنى البلدان. ورفض الشعب الانضمام إلى الاتحاد الأوروبي في استفتاءين (1972 و1994).",
+      "goals_ar": [
+        "الحاضر التام مقابل الماضي البسيط",
+        "مفردات الاقتصاد والمجتمع",
+        "وصف التغيرات"
+      ],
+      "text": [
+        {
+          "no": "For hundre år siden bodde de fleste nordmenn på landet og levde av jordbruk og fiske.",
+          "ar": "قبل مئة عام عاش معظم النرويجيين في الريف واعتاشوا من الزراعة والصيد."
+        },
+        {
+          "no": "Mange var fattige, og rundt 800 000 utvandret til Amerika.",
+          "ar": "كان كثيرون فقراء، وهاجر نحو 800 ألف إلى أمريكا."
+        },
+        {
+          "no": "Etter krigen fikk Norge hjelp gjennom Marshallplanen til å bygge landet opp igjen.",
+          "ar": "بعد الحرب حصلت النرويج على مساعدة عبر خطة مارشال لإعادة بناء البلد."
+        },
+        {
+          "no": "I 1950- og 60-åra vokste industrien, og flere flyttet til byene.",
+          "ar": "في الخمسينيات والستينيات نمت الصناعة، وانتقل كثيرون إلى المدن."
+        },
+        {
+          "no": "I 1969 fant man olje i Nordsjøen, og siden da har Norge blitt et av verdens rikeste land.",
+          "ar": "في 1969 اكتُشف النفط في بحر الشمال، ومنذ ذلك الحين أصبحت النرويج من أغنى بلدان العالم."
+        },
+        {
+          "no": "Nordmenn har to ganger stemt nei til medlemskap i EU, i 1972 og 1994.",
+          "ar": "صوّت النرويجيون مرتين بالرفض لعضوية الاتحاد الأوروبي، في 1972 و1994."
+        },
+        {
+          "no": "I dag jobber de fleste i servicenæringer, og bare noen få prosent jobber i jordbruket.",
+          "ar": "اليوم يعمل معظم الناس في قطاع الخدمات، وفقط نسبة قليلة في الزراعة."
+        }
+      ],
+      "vocab": [
+        {
+          "no": "et jordbruk",
+          "ar": "زراعة",
+          "emoji": "🌾",
+          "pos": "subst. n",
+          "forms": "jordbruk – jordbruket",
+          "ex": "De levde av jordbruk.",
+          "ex_ar": "عاشوا من الزراعة.",
+          "img": "farming"
+        },
+        {
+          "no": "å utvandre",
+          "ar": "يهاجر (من بلده)",
+          "emoji": "🚢",
+          "pos": "verb",
+          "forms": "utvandrer – utvandret",
+          "ex": "Mange utvandret til Amerika.",
+          "ex_ar": "هاجر كثيرون إلى أمريكا.",
+          "img": ""
+        },
+        {
+          "no": "en industri",
+          "ar": "صناعة",
+          "emoji": "🏭",
+          "pos": "subst. m",
+          "forms": "industri – industrien",
+          "ex": "Industrien vokste.",
+          "ex_ar": "نمت الصناعة.",
+          "img": ""
+        },
+        {
+          "no": "Nordsjøen",
+          "ar": "بحر الشمال",
+          "emoji": "🌊",
+          "pos": "egennavn",
+          "forms": "",
+          "ex": "Oljen ligger i Nordsjøen.",
+          "ex_ar": "النفط في بحر الشمال.",
+          "img": "North Sea oil platform"
+        },
+        {
+          "no": "et medlemskap",
+          "ar": "عضوية",
+          "emoji": "🪪",
+          "pos": "subst. n",
+          "forms": "medlemskap – -et",
+          "ex": "medlemskap i EU",
+          "ex_ar": "العضوية في الاتحاد الأوروبي",
+          "img": ""
+        },
+        {
+          "no": "en folkeavstemning",
+          "ar": "استفتاء شعبي",
+          "emoji": "🗳️",
+          "pos": "subst. m",
+          "forms": "-avstemning – -en – -er",
+          "ex": "Det var to folkeavstemninger.",
+          "ex_ar": "كان هناك استفتاءان.",
+          "img": ""
+        },
+        {
+          "no": "rik",
+          "ar": "غني",
+          "emoji": "💰",
+          "pos": "adj.",
+          "forms": "rik – rikt – rike; rikere – rikest",
+          "ex": "Norge er et rikt land.",
+          "ex_ar": "النرويج بلد غني.",
+          "img": ""
+        }
+      ],
+      "expressions": [
+        {
+          "no": "siden da",
+          "ar": "منذ ذلك الحين"
+        },
+        {
+          "no": "å leve av",
+          "ar": "يعتاش من"
+        },
+        {
+          "no": "å bygge opp igjen",
+          "ar": "يعيد البناء"
+        }
+      ],
+      "exercises": [
+        {
+          "type": "mcq",
+          "q": "Når fant man olje i Nordsjøen?",
+          "q_ar": "متى اكتُشف النفط؟",
+          "options": [
+            "1969",
+            "1945",
+            "1972",
+            "1994"
+          ],
+          "answer": "1969",
+          "explain_ar": "1972 و1994 = استفتاءا الاتحاد الأوروبي.",
+          "tag": "reading"
+        },
+        {
+          "type": "fill",
+          "q": "Siden 1969 ___ Norge blitt et rikt land. (presens perfektum)",
+          "q_ar": "منذ 1969 أصبحت النرويج...",
+          "answer": "har",
+          "explain_ar": "siden + فترة مستمرة حتى الآن → har + اسم المفعول.",
+          "tag": "tense_system"
+        },
+        {
+          "type": "mcq",
+          "q": "Velg riktig: «I 1969 ___ man olje.»",
+          "q_ar": "اختر الزمن.",
+          "options": [
+            "fant",
+            "har funnet",
+            "finner",
+            "hadde funnet"
+          ],
+          "answer": "fant",
+          "explain_ar": "سنة محددة في الماضي → preteritum.",
+          "tag": "tense_system"
+        },
+        {
+          "type": "tf",
+          "q": "Norge er medlem av EU.",
+          "q_ar": "النرويج عضو في الاتحاد الأوروبي.",
+          "answer": "Galt",
+          "explain_ar": "صوّتوا بالرفض مرتين.",
+          "tag": "reading"
+        },
+        {
+          "type": "fill",
+          "q": "Mange ___ til Amerika. (utvandre – preteritum)",
+          "q_ar": "هاجر كثيرون...",
+          "answer": "utvandret",
+          "explain_ar": "utvandre – utvandret.",
+          "tag": "verb_tense"
+        },
+        {
+          "type": "open",
+          "q": "Hvordan har hjemlandet ditt forandret seg de siste 50 årene? (presens perfektum + preteritum)",
+          "q_ar": "كيف تغيّر بلدك في آخر 50 سنة؟",
+          "answer": "",
+          "reference": "For femti år siden bodde de fleste på landet. Siden da har mange flyttet til byene. Landet har fått flere skoler og veier, men det har også blitt mer forurensning.",
+          "keywords": [
+            "for .* siden|før",
+            "har (blitt|fått|flyttet|forandret)",
+            "siden|i dag"
+          ],
+          "explain_ar": "الماضي لنقطة محددة (for 50 år siden bodde)، والحاضر التام للتغير حتى الآن (har blitt).",
+          "tag": "tense_system"
+        }
+      ],
+      "speaking": [
+        {
+          "no": "Siden 1969 har Norge blitt et rikt land.",
+          "ar": "منذ 1969 أصبحت النرويج بلداً غنياً."
+        },
+        {
+          "no": "Mange utvandret til Amerika fordi de var fattige.",
+          "ar": "هاجر كثيرون إلى أمريكا لأنهم كانوا فقراء."
+        }
+      ]
+    },
+    {
+      "id": "14.6",
+      "title": "Mormor danset i regnet",
+      "title_ar": "جدتي رقصت تحت المطر",
+      "page": 200,
+      "pageEnd": 205,
+      "emoji": "💃",
+      "summary_ar": "مقتطف من رواية تروده تايغه: تيكلا وقعت في حب جندي ألماني أثناء الحرب. بعد الحرب غضبت عائلتها والقرية منها، وعوقبت «فتيات الألمان» بقسوة. القصة تُروى عبر أجيال: الحفيدة تكتشف سر الجدة.",
+      "goals_ar": [
+        "قراءة أدبية",
+        "تنوع الأزمنة في السرد",
+        "مفردات المشاعر"
+      ],
+      "text": [
+        {
+          "no": "Romanen handler om Tekla, som forelsket seg i en tysk soldat under krigen.",
+          "ar": "تدور الرواية حول تيكلا التي وقعت في حب جندي ألماني أثناء الحرب."
+        },
+        {
+          "no": "Familien hennes ble rasende da de fikk vite det.",
+          "ar": "غضبت عائلتها بشدة عندما علمت بذلك."
+        },
+        {
+          "no": "Etter krigen ble mange «tyskerjenter» straffet og utstøtt av samfunnet.",
+          "ar": "بعد الحرب عوقبت كثيرات من «فتيات الألمان» ونُبذن من المجتمع."
+        },
+        {
+          "no": "Tekla bar på en hemmelighet hele livet.",
+          "ar": "حملت تيكلا سراً طوال حياتها."
+        },
+        {
+          "no": "Mange år senere finner barnebarnet hennes gamle brev og bilder.",
+          "ar": "بعد سنوات طويلة تجد حفيدتها رسائل وصوراً قديمة."
+        },
+        {
+          "no": "Hun forstår at mormoren hadde hatt et vanskelig liv som ingen snakket om.",
+          "ar": "تفهم أن جدتها عاشت حياة صعبة لم يتحدث عنها أحد."
+        },
+        {
+          "no": "Boka viser hvordan krigen påvirket flere generasjoner.",
+          "ar": "يُظهر الكتاب كيف أثرت الحرب في عدة أجيال."
+        }
+      ],
+      "vocab": [
+        {
+          "no": "en roman",
+          "ar": "رواية",
+          "emoji": "📖",
+          "pos": "subst. m",
+          "forms": "en roman – -en – -er",
+          "ex": "Jeg leser en roman.",
+          "ex_ar": "أقرأ رواية.",
+          "img": ""
+        },
+        {
+          "no": "å forelske seg",
+          "ar": "يقع في الحب",
+          "emoji": "😍",
+          "pos": "verb refl.",
+          "forms": "forelsker – forelsket seg",
+          "ex": "Hun forelsket seg i ham.",
+          "ex_ar": "وقعت في حبه.",
+          "img": ""
+        },
+        {
+          "no": "rasende",
+          "ar": "غاضب جداً",
+          "emoji": "😡",
+          "pos": "adj.",
+          "forms": "rasende (uendret)",
+          "ex": "Faren ble rasende.",
+          "ex_ar": "غضب الأب بشدة.",
+          "img": ""
+        },
+        {
+          "no": "en hemmelighet",
+          "ar": "سر",
+          "emoji": "🤫",
+          "pos": "subst. m",
+          "forms": "en hemmelighet – -en – -er",
+          "ex": "Kan du holde på en hemmelighet?",
+          "ex_ar": "هل تستطيع حفظ سر؟",
+          "img": ""
+        },
+        {
+          "no": "et barnebarn",
+          "ar": "حفيد",
+          "emoji": "👧",
+          "pos": "subst. n",
+          "forms": "et barnebarn – -et – barnebarn",
+          "ex": "Hun har fem barnebarn.",
+          "ex_ar": "لديها خمسة أحفاد.",
+          "img": ""
+        },
+        {
+          "no": "å utstøte",
+          "ar": "ينبذ، يطرد",
+          "emoji": "🚷",
+          "pos": "verb",
+          "forms": "utstøter – utstøtte",
+          "ex": "Hun ble utstøtt av familien.",
+          "ex_ar": "نبذتها العائلة.",
+          "img": ""
+        },
+        {
+          "no": "ei mormor",
+          "ar": "جدة (أم الأم)",
+          "emoji": "👵",
+          "pos": "subst. f",
+          "forms": "ei mormor – mormora",
+          "ex": "Mormor bor i Bergen.",
+          "ex_ar": "جدتي تسكن في بيرغن.",
+          "img": ""
+        }
+      ],
+      "expressions": [
+        {
+          "no": "å få vite",
+          "ar": "يعلم، يعرف (خبراً)"
+        },
+        {
+          "no": "å bære på en hemmelighet",
+          "ar": "يحمل سراً"
+        },
+        {
+          "no": "mange år senere",
+          "ar": "بعد سنوات طويلة"
+        }
+      ],
+      "exercises": [
+        {
+          "type": "mcq",
+          "q": "Hvorfor ble familien sint på Tekla?",
+          "q_ar": "لماذا غضبت العائلة من تيكلا؟",
+          "options": [
+            "Hun forelsket seg i en tysk soldat",
+            "Hun flyttet til London",
+            "Hun ble med i NS",
+            "Hun sluttet på skolen"
+          ],
+          "answer": "Hun forelsket seg i en tysk soldat",
+          "explain_ar": "الحب مع جندي من الاحتلال.",
+          "tag": "reading"
+        },
+        {
+          "type": "fill",
+          "q": "Hun forstår at mormoren ___ hatt et vanskelig liv. (pluskvamperfektum)",
+          "q_ar": "كانت قد عاشت حياة صعبة.",
+          "answer": "hadde",
+          "explain_ar": "hadde hatt = كان قد عاش (قبل زمن السرد).",
+          "tag": "tense_system"
+        },
+        {
+          "type": "tf",
+          "q": "Barnebarnet finner gamle brev.",
+          "q_ar": "تجد الحفيدة رسائل قديمة.",
+          "answer": "Riktig",
+          "explain_ar": "brev og bilder.",
+          "tag": "reading"
+        },
+        {
+          "type": "fill",
+          "q": "Hun ___ seg i en soldat. (forelske – preteritum)",
+          "q_ar": "وقعت في حب جندي.",
+          "answer": "forelsket",
+          "explain_ar": "فعل انعكاسي: forelske seg.",
+          "tag": "reflexive"
+        },
+        {
+          "type": "mcq",
+          "q": "Hva betyr «utstøtt»?",
+          "q_ar": "معنى utstøtt؟",
+          "options": [
+            "holdt utenfor fellesskapet",
+            "veldig glad",
+            "berømt",
+            "syk"
+          ],
+          "answer": "holdt utenfor fellesskapet",
+          "explain_ar": "منبوذ.",
+          "tag": "vocabulary"
+        },
+        {
+          "type": "open",
+          "q": "Skriv om en historie fra familien din (5 setninger). Bruk preteritum og pluskvamperfektum.",
+          "q_ar": "اكتب قصة من عائلتك بالماضي والماضي التام.",
+          "answer": "",
+          "reference": "Bestefaren min var fisker. Han hadde reist mye før han giftet seg. Da han kom hjem, kjøpte han en liten båt. Han fortalte oss mange historier. Jeg savner ham.",
+          "keywords": [
+            "var|kom|fortalte|bodde|reiste",
+            "hadde",
+            "før|da|etter"
+          ],
+          "explain_ar": "hadde + اسم المفعول للحدث الأسبق.",
+          "tag": "tense_system"
+        }
+      ],
+      "speaking": [
+        {
+          "no": "Boka viser hvordan krigen påvirket flere generasjoner.",
+          "ar": "يُظهر الكتاب كيف أثرت الحرب في عدة أجيال."
+        },
+        {
+          "no": "Hun bar på en hemmelighet hele livet.",
+          "ar": "حملت سراً طوال حياتها."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,985 @@
+{
+  "no": 3,
+  "title": "Barn og ungdom",
+  "title_ar": "الأطفال والشباب",
+  "pages": [
+    36,
+    47
+  ],
+  "emoji": "🧒",
+  "theme_ar": "تربية الأطفال، الحياة اليومية للعائلة، حقوق الأطفال وحدود الأعمار في النرويج، والنشأة بين ثقافتين.",
+  "grammar": [
+    "possessive",
+    "imperative",
+    "pronouns"
+  ],
+  "lessons": [
+    {
+      "id": "3.1",
+      "title": "Fem om barneoppdragelse",
+      "title_ar": "خمسة آراء في تربية الأطفال",
+      "page": 37,
+      "pageEnd": 39,
+      "emoji": "👪",
+      "summary_ar": "خمسة أشخاص يتحدثون عن التربية: غرو (معلمة روضة: الأطفال يحتاجون الوقت والحب)، طارق (يخاف أن ينسى أولاده ثقافتهم، ويرى أن الحرية زائدة)، ليليان (ممرضة مدرسية: الشباب تحت ضغط الكمال)، آرنه (متقاعد: الأهل لا يضعون حدوداً)، وإسبن (15 سنة: راضٍ عن والديه لأنهم يثقون به).",
+      "goals_ar": [
+        "التعبير عن الرأي والموافقة والاعتراض",
+        "ضمائر الملكية: min/din/sin/hans",
+        "صيغة الأمر في النصائح"
+      ],
+      "text": [
+        {
+          "no": "Gro jobber i barnehage. Hun tror at barn lærer masse når de leker med andre barn, og at de trenger all den tiden og kjærligheten de kan få.",
+          "ar": "غرو تعمل في روضة أطفال. تعتقد أن الأطفال يتعلمون كثيراً عندما يلعبون مع أطفال آخرين، وأنهم يحتاجون كل ما يمكن من الوقت والحب."
+        },
+        {
+          "no": "Tareq er redd for at barna hans skal glemme kulturen og språket fra hjemlandet. Han synes norske tenåringer har altfor mye frihet.",
+          "ar": "طارق يخاف أن ينسى أطفاله ثقافة ولغة بلدهم. يرى أن المراهقين النرويجيين لديهم حرية زائدة جداً."
+        },
+        {
+          "no": "Lillian er helsesøster på en ungdomsskole. Mange unge tror at de må være perfekte: ha gode karakterer, en perfekt kropp og mange «likes».",
+          "ar": "ليليان ممرضة في مدرسة إعدادية. كثير من الشباب يظنون أن عليهم أن يكونوا مثاليين: درجات جيدة، جسم مثالي، و«إعجابات» كثيرة."
+        },
+        {
+          "no": "Ifølge henne må de voksne vise ungdommene at de er gode nok akkurat som de er.",
+          "ar": "بحسب رأيها يجب على الكبار أن يُظهروا للشباب أنهم جيدون بما يكفي كما هم تماماً."
+        },
+        {
+          "no": "Arne er pensjonist. Han synes at barn i dag er sjefen i familien, og at foreldrene ikke setter grenser.",
+          "ar": "آرنه متقاعد. يرى أن الأطفال اليوم هم «المدير» في العائلة وأن الأهل لا يضعون حدوداً."
+        },
+        {
+          "no": "Espen er 15. Av og til blir det krangel hjemme, men han kan prate med foreldrene om hva som helst, og de har tillit til ham.",
+          "ar": "إسبن عمره 15 سنة. أحياناً يحدث شجار في البيت، لكنه يستطيع أن يتكلم مع والديه عن أي شيء، وهما يثقان به."
+        }
+      ],
+      "vocab": [
+        {
+          "no": "en oppdragelse",
+          "ar": "تربية",
+          "emoji": "🧸",
+          "pos": "subst. m",
+          "forms": "en oppdragelse – oppdragelsen",
+          "ex": "Barneoppdragelse er ikke lett.",
+          "ex_ar": "تربية الأطفال ليست سهلة.",
+          "img": ""
+        },
+        {
+          "no": "en barnehage",
+          "ar": "روضة أطفال",
+          "emoji": "🏫",
+          "pos": "subst. m",
+          "forms": "en barnehage – barnehagen – barnehager",
+          "ex": "Sønnen min går i barnehage.",
+          "ex_ar": "ابني يذهب إلى الروضة.",
+          "img": "kindergarten"
+        },
+        {
+          "no": "en grense",
+          "ar": "حدّ",
+          "emoji": "🚧",
+          "pos": "subst. m",
+          "forms": "en grense – grensen – grenser",
+          "ex": "Foreldre må sette grenser.",
+          "ex_ar": "يجب على الأهل وضع حدود.",
+          "img": ""
+        },
+        {
+          "no": "en tenåring",
+          "ar": "مراهق",
+          "emoji": "🧑‍🎤",
+          "pos": "subst. m",
+          "forms": "en tenåring – tenåringen – tenåringer",
+          "ex": "Tenåringer trenger frihet og trygghet.",
+          "ex_ar": "المراهقون يحتاجون الحرية والأمان.",
+          "img": "teenager"
+        },
+        {
+          "no": "å krangle",
+          "ar": "يتشاجر",
+          "emoji": "😤",
+          "pos": "verb",
+          "forms": "krangler – kranglet – har kranglet",
+          "ex": "Søsknene krangler hele tida.",
+          "ex_ar": "الإخوة يتشاجرون طوال الوقت.",
+          "img": ""
+        },
+        {
+          "no": "å stole på",
+          "ar": "يثق بـ",
+          "emoji": "🫶",
+          "pos": "verb",
+          "forms": "stoler – stolte – har stolt",
+          "ex": "Jeg stoler på deg.",
+          "ex_ar": "أنا أثق بك.",
+          "img": ""
+        },
+        {
+          "no": "en helsesøster",
+          "ar": "ممرضة صحة (في المدارس)",
+          "emoji": "🩺",
+          "pos": "subst. f/m",
+          "forms": "en helsesøster – -søstera/-søsteren",
+          "ex": "Du kan snakke med helsesøster.",
+          "ex_ar": "يمكنك التحدث مع الممرضة.",
+          "img": "school nurse"
+        },
+        {
+          "no": "en frihet",
+          "ar": "حرية",
+          "emoji": "🕊️",
+          "pos": "subst. m",
+          "forms": "en frihet – friheten",
+          "ex": "Ungdommer ønsker mer frihet.",
+          "ex_ar": "الشباب يريدون حرية أكثر.",
+          "img": ""
+        },
+        {
+          "no": "frekk",
+          "ar": "وقح",
+          "emoji": "😝",
+          "pos": "adj.",
+          "forms": "frekk – frekt – frekke",
+          "ex": "Han svarte frekt.",
+          "ex_ar": "أجاب بوقاحة.",
+          "img": ""
+        },
+        {
+          "no": "en ros",
+          "ar": "مدح، ثناء",
+          "emoji": "👏",
+          "pos": "subst. m",
+          "forms": "en ros – rosen",
+          "ex": "Gi barna ros og skryt!",
+          "ex_ar": "امدحوا الأطفال وأثنوا عليهم!",
+          "img": ""
+        }
+      ],
+      "expressions": [
+        {
+          "no": "å ta seg tid til",
+          "ar": "يخصص وقتاً لـ"
+        },
+        {
+          "no": "å sette grenser",
+          "ar": "يضع حدوداً"
+        },
+        {
+          "no": "å få viljen sin",
+          "ar": "ينال ما يريد"
+        },
+        {
+          "no": "Det er ikke rart at …",
+          "ar": "ليس غريباً أن…"
+        },
+        {
+          "no": "å være bra nok som man er",
+          "ar": "أن يكون جيداً بما يكفي كما هو"
+        }
+      ],
+      "exercises": [
+        {
+          "type": "mcq",
+          "q": "Hvem mener at foreldre ikke setter grenser?",
+          "q_ar": "من يرى أن الأهل لا يضعون حدوداً؟",
+          "options": [
+            "Arne",
+            "Gro",
+            "Espen",
+            "Lillian"
+          ],
+          "answer": "Arne",
+          "explain_ar": "آرنه: «foreldrene setter ingen grenser».",
+          "tag": "reading"
+        },
+        {
+          "type": "mcq",
+          "q": "Hva er Tareq redd for?",
+          "q_ar": "مما يخاف طارق؟",
+          "options": [
+            "At barna glemmer kulturen sin",
+            "At barna får dårlige karakterer",
+            "At barna ikke går i barnehage",
+            "At barna trener for mye"
+          ],
+          "answer": "At barna glemmer kulturen sin",
+          "explain_ar": "يخاف أن ينسوا الثقافة واللغة.",
+          "tag": "reading"
+        },
+        {
+          "type": "mcq",
+          "q": "Tareq vil at barna ___ skal beholde språket.",
+          "q_ar": "أطفاله (هو المتكلم عن نفسه بصيغة الغائب)",
+          "options": [
+            "hans",
+            "sine",
+            "sin",
+            "deres"
+          ],
+          "answer": "hans",
+          "explain_ar": "barna ليس فاعل الجملة الرئيسية «Tareq vil» — المالك هو Tareq والفاعل الحاضر في الجملة التابعة هو barna ← hans.",
+          "tag": "possessive"
+        },
+        {
+          "type": "mcq",
+          "q": "Espen snakker med foreldrene ___ om alt.",
+          "q_ar": "والديه (هو نفسه الفاعل)",
+          "options": [
+            "sine",
+            "hans",
+            "sin",
+            "sitt"
+          ],
+          "answer": "sine",
+          "explain_ar": "المالك = الفاعل (Espen) ← sine (جمع).",
+          "tag": "possessive"
+        },
+        {
+          "type": "fill",
+          "q": "___ (sette) grenser for barna! (imperativ)",
+          "q_ar": "صيغة الأمر",
+          "answer": "Sett",
+          "explain_ar": "sette – e ← sett.",
+          "tag": "imperative"
+        },
+        {
+          "type": "fill",
+          "q": "___ (være) en god modell for barna! (imperativ)",
+          "q_ar": "صيغة الأمر",
+          "answer": "Vær",
+          "explain_ar": "være ← vær.",
+          "tag": "imperative"
+        },
+        {
+          "type": "open",
+          "q": "Hvem er du mest enig med? Hvorfor?",
+          "q_ar": "مع من تتفق أكثر؟ ولماذا؟",
+          "answer": "",
+          "reference": "Jeg er mest enig med Gro, fordi jeg tror at barn trenger tid og kjærlighet. Mange familier stresser for mye.",
+          "keywords": [
+            "enig med",
+            "fordi|siden",
+            "Gro|Tareq|Lillian|Arne|Espen"
+          ],
+          "explain_ar": "Jeg er mest enig med … fordi …",
+          "tag": "reading"
+        }
+      ],
+      "speaking": [
+        {
+          "no": "Hva er viktig i barneoppdragelsen, synes du?",
+          "ar": "ما المهم في التربية برأيك؟"
+        },
+        {
+          "no": "Hvordan er barneoppdragelsen i hjemlandet ditt annerledes enn i Norge?",
+          "ar": "كيف تختلف التربية في بلدك عن النرويج؟"
+        },
+        {
+          "no": "Gi tre råd til nye foreldre. Bruk imperativ.",
+          "ar": "أعطِ ثلاث نصائح للآباء الجدد باستخدام صيغة الأمر."
+        }
+      ]
+    },
+    {
+      "id": "3.2",
+      "title": "Endelig helg?",
+      "title_ar": "أخيراً عطلة نهاية الأسبوع؟",
+      "page": 40,
+      "pageEnd": 41,
+      "emoji": "📅",
+      "summary_ar": "حوار بين إيما وأمها مساء الجمعة: إيما تنجز واجباً، وغداً عندها بطولة كرة قدم، والأب سيعمل «dugnad» في الكشك، والأحد عيد ميلاد الجدة. عطلة مزدحمة!",
+      "goals_ar": [
+        "فهم حوار يومي",
+        "استخدام jo للرد على سؤال منفي",
+        "مفردات الأنشطة: dugnad, cup, kiosk"
+      ],
+      "text": [
+        {
+          "no": "Det er fredagskveld, og Emma gjør lekser. Mamma vil at hun skal hjelpe til med å lage taco.",
+          "ar": "إنه مساء الجمعة، وإيما تنجز الواجبات. أمها تريد أن تساعدها في تحضير التاكو."
+        },
+        {
+          "no": "Emma må gjøre ferdig en innlevering først, fordi hun skal spille fotballcup hele lørdagen.",
+          "ar": "يجب أن تنهي إيما واجباً أولاً، لأنها ستلعب في بطولة كرة القدم طوال يوم السبت."
+        },
+        {
+          "no": "Foreldrene skal på dugnad og selge vafler i kiosken.",
+          "ar": "الوالدان سيشاركان في عمل تطوعي (dugnad) ويبيعان الفطائر في الكشك."
+        },
+        {
+          "no": "Pappa skal kjøre Emma og stå i kiosken, for mamma sto der forrige helg. Det er pappas tur.",
+          "ar": "الأب سيوصل إيما ويقف في الكشك، لأن الأم وقفت هناك في عطلة الأسبوع الماضية. إنه دور الأب."
+        },
+        {
+          "no": "På søndag har mormor bursdag, og mamma har lovet å bake ei kake.",
+          "ar": "يوم الأحد عيد ميلاد الجدة، والأم وعدت بخبز كعكة."
+        },
+        {
+          "no": "Egentlig hadde Emma mest lyst til å slappe av på sofaen med en serie, men hun vil ikke gjøre mormor lei seg.",
+          "ar": "في الحقيقة كانت إيما تريد أن ترتاح على الأريكة مع مسلسل، لكنها لا تريد أن تُحزن جدتها."
+        }
+      ],
+      "vocab": [
+        {
+          "no": "en dugnad",
+          "ar": "عمل تطوعي جماعي",
+          "emoji": "🧹",
+          "pos": "subst. m",
+          "forms": "en dugnad – dugnaden – dugnader",
+          "ex": "Vi har dugnad i borettslaget på lørdag.",
+          "ex_ar": "لدينا عمل تطوعي في الجمعية السكنية يوم السبت.",
+          "img": ""
+        },
+        {
+          "no": "ei innlevering",
+          "ar": "واجب يجب تسليمه",
+          "emoji": "📝",
+          "pos": "subst. f",
+          "forms": "ei innlevering – innleveringa – innleveringer",
+          "ex": "Innleveringa skal være ferdig mandag.",
+          "ex_ar": "يجب أن يكون الواجب جاهزاً يوم الاثنين.",
+          "img": ""
+        },
+        {
+          "no": "en kiosk",
+          "ar": "كشك",
+          "emoji": "🏪",
+          "pos": "subst. m",
+          "forms": "en kiosk – kiosken – kiosker",
+          "ex": "De selger vafler i kiosken.",
+          "ex_ar": "يبيعون الفطائر في الكشك.",
+          "img": "kiosk"
+        },
+        {
+          "no": "ei vaffel",
+          "ar": "فطيرة الوافل",
+          "emoji": "🧇",
+          "pos": "subst. f/m",
+          "forms": "ei vaffel – vaffelen – vafler",
+          "ex": "Vil du ha en vaffel med syltetøy?",
+          "ex_ar": "هل تريد وافل مع المربى؟",
+          "img": "waffle"
+        },
+        {
+          "no": "å skuffe",
+          "ar": "يخيّب الأمل",
+          "emoji": "😞",
+          "pos": "verb",
+          "forms": "skuffer – skuffet – har skuffet",
+          "ex": "Jeg vil ikke skuffe deg.",
+          "ex_ar": "لا أريد أن أخيّب أملك.",
+          "img": ""
+        },
+        {
+          "no": "å love",
+          "ar": "يَعِد",
+          "emoji": "🤞",
+          "pos": "verb",
+          "forms": "lover – lovet – har lovet",
+          "ex": "Jeg lover å komme.",
+          "ex_ar": "أعدك بأن آتي.",
+          "img": ""
+        },
+        {
+          "no": "ei kake",
+          "ar": "كعكة",
+          "emoji": "🎂",
+          "pos": "subst. f",
+          "forms": "ei kake – kaka – kaker",
+          "ex": "Mamma baker ei kake.",
+          "ex_ar": "أمي تخبز كعكة.",
+          "img": "cake"
+        },
+        {
+          "no": "travel",
+          "ar": "مشغول، مزدحم",
+          "emoji": "⏰",
+          "pos": "adj.",
+          "forms": "travel – travelt – travle",
+          "ex": "Det har vært en travel uke.",
+          "ex_ar": "كان أسبوعاً مزدحماً.",
+          "img": ""
+        }
+      ],
+      "expressions": [
+        {
+          "no": "Det er pappas tur.",
+          "ar": "إنه دور الأب."
+        },
+        {
+          "no": "å sitte på (med noen)",
+          "ar": "يركب مع أحد في السيارة"
+        },
+        {
+          "no": "Jo, …",
+          "ar": "بلى، … (رد على سؤال منفي)"
+        }
+      ],
+      "exercises": [
+        {
+          "type": "mcq",
+          "q": "Hva skal Emma gjøre på lørdag?",
+          "q_ar": "ماذا ستفعل إيما يوم السبت؟",
+          "options": [
+            "Spille fotballcup",
+            "Bake kake",
+            "Se på Netflix",
+            "Stå i kiosken"
+          ],
+          "answer": "Spille fotballcup",
+          "explain_ar": "«skal spille kamper hele dagen».",
+          "tag": "reading"
+        },
+        {
+          "type": "tf",
+          "q": "Mamma skal stå i kiosken på lørdag.",
+          "q_ar": "صح أم خطأ؟",
+          "options": [
+            "Riktig",
+            "Galt"
+          ],
+          "answer": "Galt",
+          "explain_ar": "إنه دور الأب.",
+          "tag": "reading"
+        },
+        {
+          "type": "mcq",
+          "q": "– Har du ikke gjort leksene? – ___, jeg gjorde dem i går.",
+          "q_ar": "الرد الإيجابي على سؤال منفي",
+          "options": [
+            "Jo",
+            "Ja",
+            "Nei",
+            "Jaså"
+          ],
+          "answer": "Jo",
+          "explain_ar": "سؤال منفي + جواب إيجابي ← jo.",
+          "tag": "jo"
+        },
+        {
+          "type": "mcq",
+          "q": "– Kommer du ikke i bursdagen? – ___, jeg må jobbe.",
+          "q_ar": "الرد السلبي",
+          "options": [
+            "Nei",
+            "Jo",
+            "Ja",
+            "Joda"
+          ],
+          "answer": "Nei",
+          "explain_ar": "الجواب سلبي ← nei.",
+          "tag": "jo"
+        },
+        {
+          "type": "match",
+          "q": "Koble",
+          "q_ar": "صِل",
+          "pairs": [
+            {
+              "no": "en dugnad",
+              "ar": "عمل تطوعي جماعي"
+            },
+            {
+              "no": "å skuffe",
+              "ar": "يخيّب الأمل"
+            },
+            {
+              "no": "travel",
+              "ar": "مشغول"
+            },
+            {
+              "no": "å love",
+              "ar": "يَعِد"
+            }
+          ],
+          "answer": "",
+          "explain_ar": "راجع المفردات.",
+          "tag": "vocabulary"
+        },
+        {
+          "type": "open",
+          "q": "Hva er en dugnad? Har du vært på dugnad?",
+          "q_ar": "ما هو الـ dugnad؟ هل شاركت في واحد؟",
+          "answer": "",
+          "reference": "En dugnad er frivillig arbeid som folk gjør sammen, for eksempel i borettslaget eller i idrettslaget. Jeg har vært på dugnad i borettslaget mitt.",
+          "keywords": [
+            "frivillig|sammen|gratis",
+            "borettslag|idrettslag|skole|kiosk"
+          ],
+          "explain_ar": "dugnad = عمل تطوعي جماعي بدون أجر.",
+          "tag": "reading"
+        }
+      ],
+      "speaking": [
+        {
+          "no": "Hva gjør du vanligvis i helgene?",
+          "ar": "ماذا تفعل عادةً في عطلات نهاية الأسبوع؟"
+        },
+        {
+          "no": "Hvilke fritidsaktiviteter driver barn med i hjemlandet ditt?",
+          "ar": "ما الأنشطة التي يمارسها الأطفال في بلدك؟"
+        }
+      ]
+    },
+    {
+      "id": "3.3",
+      "title": "Rettigheter for barn og ungdom",
+      "title_ar": "حقوق الأطفال والشباب",
+      "page": 42,
+      "pageEnd": 43,
+      "emoji": "⚖️",
+      "summary_ar": "اتفاقية حقوق الطفل (1989) جزء من القانون النرويجي: حق التعليم والصحة واللعب والحماية من العنف، والحق في التعبير عن الرأي. حدود الأعمار: 13 عمل خفيف، 15 سن المسؤولية الجنائية واختيار الدراسة والدين، 16 سن الرضا الجنسي وتعلم القيادة، 18 سن الرشد والتصويت.",
+      "goals_ar": [
+        "فهم نص معلوماتي",
+        "مفردات القانون والحقوق",
+        "التعبير بـ har rett til / har lov til / det er forbudt"
+      ],
+      "text": [
+        {
+          "no": "I 1989 vedtok FN barnekonvensjonen, en avtale om barns rettigheter. Den er en del av norsk lov.",
+          "ar": "في 1989 أقرّت الأمم المتحدة اتفاقية حقوق الطفل. وهي جزء من القانون النرويجي."
+        },
+        {
+          "no": "Alle barn skal få gå på skole, få helsehjelp og ha tid til lek, og ingen har lov til å slå et barn.",
+          "ar": "يحق لكل طفل أن يذهب إلى المدرسة ويحصل على الرعاية الصحية ويكون لديه وقت للعب، ولا يُسمح لأحد بضرب طفل."
+        },
+        {
+          "no": "Barn har også rett til å si meningen sin og bli hørt. Fra sju år skal de få si sin mening i viktige saker.",
+          "ar": "للأطفال أيضاً الحق في التعبير عن رأيهم وأن يُسمَع. من سن السابعة يجب أن يُسمح لهم بإبداء رأيهم في الأمور المهمة."
+        },
+        {
+          "no": "Når de har fylt 13, kan barn gjøre lettere jobber, så lenge skolen og helsa ikke tar skade.",
+          "ar": "عندما يبلغ الأطفال 13 سنة يمكنهم القيام بأعمال خفيفة، ما دامت المدرسة والصحة لا تتضرران."
+        },
+        {
+          "no": "Den kriminelle lavalderen er 15 år. Da kan man også velge utdanning og religion selv.",
+          "ar": "سن المسؤولية الجنائية 15 سنة. حينها يمكن أيضاً اختيار الدراسة والدين بنفسك."
+        },
+        {
+          "no": "Når man er 16 år, kan man øvelseskjøre bil, og man trenger ikke fortelle foreldrene at man har vært hos lege.",
+          "ar": "في سن 16 يمكن التدرب على قيادة السيارة، ولا يلزم إخبار الوالدين بزيارة الطبيب."
+        },
+        {
+          "no": "Ved 18 år blir man myndig og får stemmerett.",
+          "ar": "في سن 18 يصبح الإنسان راشداً قانونياً ويحصل على حق التصويت."
+        }
+      ],
+      "vocab": [
+        {
+          "no": "en rettighet",
+          "ar": "حق",
+          "emoji": "📘",
+          "pos": "subst. m",
+          "forms": "en rettighet – rettigheten – rettigheter",
+          "ex": "Barn har mange rettigheter.",
+          "ex_ar": "للأطفال حقوق كثيرة.",
+          "img": ""
+        },
+        {
+          "no": "en konvensjon",
+          "ar": "اتفاقية دولية",
+          "emoji": "🌐",
+          "pos": "subst. m",
+          "forms": "en konvensjon – -en – -er",
+          "ex": "Barnekonvensjonen gjelder alle barn.",
+          "ex_ar": "اتفاقية حقوق الطفل تشمل كل الأطفال.",
+          "img": ""
+        },
+        {
+          "no": "forbudt",
+          "ar": "ممنوع",
+          "emoji": "🚫",
+          "pos": "adj.",
+          "forms": "forbudt – forbudt – forbudte",
+          "ex": "Det er forbudt å røyke her.",
+          "ex_ar": "التدخين ممنوع هنا.",
+          "img": ""
+        },
+        {
+          "no": "myndig",
+          "ar": "راشد قانونياً (18+)",
+          "emoji": "🔞",
+          "pos": "adj.",
+          "forms": "myndig – myndig – myndige",
+          "ex": "Man blir myndig når man fyller 18.",
+          "ex_ar": "يصبح المرء راشداً عندما يبلغ 18.",
+          "img": ""
+        },
+        {
+          "no": "å stemme",
+          "ar": "يصوّت",
+          "emoji": "🗳️",
+          "pos": "verb",
+          "forms": "stemmer – stemte – har stemt",
+          "ex": "Jeg skal stemme ved valget.",
+          "ex_ar": "سأصوّت في الانتخابات.",
+          "img": "ballot box"
+        },
+        {
+          "no": "en vold",
+          "ar": "عنف",
+          "emoji": "✋",
+          "pos": "subst. m",
+          "forms": "en vold – volden",
+          "ex": "Barn skal beskyttes mot vold.",
+          "ex_ar": "يجب حماية الأطفال من العنف.",
+          "img": ""
+        },
+        {
+          "no": "et fengsel",
+          "ar": "سجن",
+          "emoji": "🔒",
+          "pos": "subst. n",
+          "forms": "et fengsel – fengselet – fengsler",
+          "ex": "Barn under 15 år kan ikke sendes i fengsel.",
+          "ex_ar": "الأطفال تحت 15 لا يمكن إرسالهم إلى السجن.",
+          "img": ""
+        },
+        {
+          "no": "å øvelseskjøre",
+          "ar": "يتدرب على القيادة",
+          "emoji": "🚗",
+          "pos": "verb",
+          "forms": "øvelseskjører – øvelseskjørte",
+          "ex": "Hun øvelseskjører med faren sin.",
+          "ex_ar": "تتدرب على القيادة مع والدها.",
+          "img": ""
+        }
+      ],
+      "expressions": [
+        {
+          "no": "å ha rett til",
+          "ar": "له الحق في"
+        },
+        {
+          "no": "å gå ut over",
+          "ar": "يضرّ بـ / يأتي على حساب"
+        },
+        {
+          "no": "å bli hørt",
+          "ar": "أن يُسمَع رأيه"
+        },
+        {
+          "no": "å skrive under på",
+          "ar": "يوقّع على"
+        }
+      ],
+      "exercises": [
+        {
+          "type": "mcq",
+          "q": "Når blir man myndig i Norge?",
+          "q_ar": "متى يصبح المرء راشداً في النرويج؟",
+          "options": [
+            "18 år",
+            "15 år",
+            "16 år",
+            "21 år"
+          ],
+          "answer": "18 år",
+          "explain_ar": "18 سنة.",
+          "tag": "reading"
+        },
+        {
+          "type": "mcq",
+          "q": "Hvor gammel må man være for å velge religion selv?",
+          "q_ar": "كم عمر من يختار دينه بنفسه؟",
+          "options": [
+            "15 år",
+            "13 år",
+            "16 år",
+            "18 år"
+          ],
+          "answer": "15 år",
+          "explain_ar": "من 15 سنة.",
+          "tag": "reading"
+        },
+        {
+          "type": "tf",
+          "q": "En 14-åring kan få fengselsstraff i Norge.",
+          "q_ar": "صح أم خطأ؟",
+          "options": [
+            "Riktig",
+            "Galt"
+          ],
+          "answer": "Galt",
+          "explain_ar": "سن المسؤولية الجنائية 15.",
+          "tag": "reading"
+        },
+        {
+          "type": "fill",
+          "q": "Alle barn har rett ___ skole.",
+          "q_ar": "حرف الجر",
+          "answer": "til",
+          "explain_ar": "å ha rett til.",
+          "tag": "preposition"
+        },
+        {
+          "type": "mcq",
+          "q": "Lett arbeid må ikke gå ut ___ skolen.",
+          "q_ar": "يضر بـ",
+          "options": [
+            "over",
+            "på",
+            "til",
+            "av"
+          ],
+          "answer": "over",
+          "explain_ar": "å gå ut over.",
+          "tag": "expressions"
+        },
+        {
+          "type": "open",
+          "q": "Hvilken rettighet for barn synes du er viktigst? Begrunn.",
+          "q_ar": "أي حق من حقوق الطفل تراه الأهم؟ علّل.",
+          "answer": "",
+          "reference": "Jeg synes retten til å bli hørt er viktigst, fordi barn også har meninger om sitt eget liv.",
+          "keywords": [
+            "rett til",
+            "fordi",
+            "skole|hørt|vold|helse|lek"
+          ],
+          "explain_ar": "استخدم: retten til … er viktigst fordi …",
+          "tag": "reading"
+        }
+      ],
+      "speaking": [
+        {
+          "no": "Hvilke aldersgrenser er annerledes i hjemlandet ditt?",
+          "ar": "ما حدود الأعمار المختلفة في بلدك؟"
+        },
+        {
+          "no": "Bør 16-åringer få stemme ved valg?",
+          "ar": "هل يجب أن يُسمح لمن عمره 16 بالتصويت؟"
+        }
+      ]
+    },
+    {
+      "id": "3.4",
+      "title": "Å vokse opp i to kulturer",
+      "title_ar": "النشأة بين ثقافتين",
+      "page": 44,
+      "pageEnd": 47,
+      "emoji": "🎬",
+      "summary_ar": "الممثلة ماريا مُژده لعبت دور «نيشا» في فيلم «Hva vil folk si» (2017) عن فتاة باكستانية تعيش حياة مزدوجة. ماريا نفسها جاءت من أفغانستان في التاسعة، ووالداها أعطياها نفس فرص الأطفال النرويجيين. رأي العائلة: «نأخذ الأفضل من الثقافتين».",
+      "goals_ar": [
+        "فهم مقال عن الهوية",
+        "الضمائر: henne/hennes/sin",
+        "مناقشة موضوع الثقافتين"
+      ],
+      "text": [
+        {
+          "no": "Maria Mozhdah har hovedrollen i filmen «Hva vil folk si». Hun spiller Nisha, en pakistansk jente på 16 som lever to forskjellige liv.",
+          "ar": "ماريا موجده تلعب الدور الرئيسي في فيلم «ماذا سيقول الناس». تؤدي دور نيشا، فتاة باكستانية في السادسة عشرة تعيش حياتين مختلفتين."
+        },
+        {
+          "no": "Inne hos familien lever hun etter foreldrenes skikker, men sammen med venner er hun som en hvilken som helst norsk tenåring.",
+          "ar": "داخل العائلة تعيش حسب عادات والديها، لكن مع أصدقائها هي مثل أي مراهقة نرويجية."
+        },
+        {
+          "no": "Maria var ni år gammel da hun og den afghanske familien hennes flyttet til Norge.",
+          "ar": "كانت ماريا في التاسعة عندما انتقلت مع عائلتها الأفغانية إلى النرويج."
+        },
+        {
+          "no": "Foreldrene hennes ville gi barna de samme mulighetene som andre barn, så de gikk i bursdager og på svømming.",
+          "ar": "أراد والداها أن يعطيا الأطفال نفس فرص الأطفال الآخرين، فكانوا يذهبون إلى أعياد الميلاد والسباحة."
+        },
+        {
+          "no": "Moren mener at det er viktig med god dialog og tillit mellom foreldre og barn.",
+          "ar": "ترى الأم أن الحوار الجيد والثقة بين الأهل والأطفال أمر مهم."
+        },
+        {
+          "no": "Familien har tatt vare på troen sin, begge språkene og mange tradisjoner. «Vi tar med oss det beste fra to verdener», sier de.",
+          "ar": "حافظت العائلة على دينها ولغتيها وكثير من تقاليدها. «نأخذ أفضل ما في العالمين»، يقولون."
+        }
+      ],
+      "vocab": [
+        {
+          "no": "et dobbeltliv",
+          "ar": "حياة مزدوجة",
+          "emoji": "🎭",
+          "pos": "subst. n",
+          "forms": "et dobbeltliv – dobbeltlivet",
+          "ex": "Hun lever et dobbeltliv.",
+          "ex_ar": "تعيش حياة مزدوجة.",
+          "img": ""
+        },
+        {
+          "no": "en hovedrolle",
+          "ar": "دور البطولة",
+          "emoji": "⭐",
+          "pos": "subst. m",
+          "forms": "en hovedrolle – -rollen – -roller",
+          "ex": "Hun spiller hovedrollen i filmen.",
+          "ex_ar": "تلعب دور البطولة في الفيلم.",
+          "img": ""
+        },
+        {
+          "no": "en skuespiller",
+          "ar": "ممثل",
+          "emoji": "🎬",
+          "pos": "subst. m",
+          "forms": "en skuespiller – -en – -e",
+          "ex": "Hun vil bli skuespiller.",
+          "ex_ar": "تريد أن تصبح ممثلة.",
+          "img": "actor"
+        },
+        {
+          "no": "å lyve",
+          "ar": "يكذب",
+          "emoji": "🤥",
+          "pos": "verb",
+          "forms": "lyver – løy – har løyet",
+          "ex": "Han løy for foreldrene sine.",
+          "ex_ar": "كذب على والديه.",
+          "img": ""
+        },
+        {
+          "no": "å beholde",
+          "ar": "يحتفظ بـ",
+          "emoji": "🧺",
+          "pos": "verb",
+          "forms": "beholder – beholdt – har beholdt",
+          "ex": "Vi har beholdt språket vårt.",
+          "ex_ar": "احتفظنا بلغتنا.",
+          "img": ""
+        },
+        {
+          "no": "en ære",
+          "ar": "شرف",
+          "emoji": "🎖️",
+          "pos": "subst. m",
+          "forms": "en ære – æren",
+          "ex": "Familien var redd for å miste æren.",
+          "ex_ar": "كانت العائلة تخاف أن تفقد شرفها.",
+          "img": ""
+        },
+        {
+          "no": "en ektefelle",
+          "ar": "زوج / زوجة",
+          "emoji": "💍",
+          "pos": "subst. m",
+          "forms": "en ektefelle – -n – -r",
+          "ex": "Man har rett til å velge ektefelle selv.",
+          "ex_ar": "للمرء الحق في اختيار شريك حياته بنفسه.",
+          "img": ""
+        },
+        {
+          "no": "å støtte",
+          "ar": "يدعم",
+          "emoji": "🫂",
+          "pos": "verb",
+          "forms": "støtter – støttet – har støttet",
+          "ex": "Foreldrene har alltid støttet henne.",
+          "ex_ar": "والداها دعماها دائماً.",
+          "img": ""
+        }
+      ],
+      "expressions": [
+        {
+          "no": "å vokse opp i to kulturer",
+          "ar": "ينشأ بين ثقافتين"
+        },
+        {
+          "no": "å følge drømmene sine",
+          "ar": "يتبع أحلامه"
+        },
+        {
+          "no": "å plukke det beste fra begge",
+          "ar": "يأخذ الأفضل من الاثنين"
+        },
+        {
+          "no": "Hva vil folk si?",
+          "ar": "ماذا سيقول الناس؟"
+        }
+      ],
+      "exercises": [
+        {
+          "type": "mcq",
+          "q": "Hvor kommer Maria Mozhdah fra?",
+          "q_ar": "من أين ماريا مُژده؟",
+          "options": [
+            "Afghanistan",
+            "Pakistan",
+            "Iran",
+            "Syria"
+          ],
+          "answer": "Afghanistan",
+          "explain_ar": "«sin afghanske familie».",
+          "tag": "reading"
+        },
+        {
+          "type": "tf",
+          "q": "Maria hadde det samme livet som Nisha i filmen.",
+          "q_ar": "صح أم خطأ؟",
+          "options": [
+            "Riktig",
+            "Galt"
+          ],
+          "answer": "Galt",
+          "explain_ar": "والداها أعطياها الحرية والفرص.",
+          "tag": "reading"
+        },
+        {
+          "type": "mcq",
+          "q": "Foreldrene ___ har alltid støttet Maria.",
+          "q_ar": "والداها (الفاعل ليس Maria)",
+          "options": [
+            "hennes",
+            "sine",
+            "sin",
+            "henne"
+          ],
+          "answer": "hennes",
+          "explain_ar": "الفاعل foreldrene، والمالكة Maria ← hennes.",
+          "tag": "possessive"
+        },
+        {
+          "type": "mcq",
+          "q": "Maria er glad i familien ___.",
+          "q_ar": "عائلتها (هي الفاعل)",
+          "options": [
+            "sin",
+            "hennes",
+            "sine",
+            "sitt"
+          ],
+          "answer": "sin",
+          "explain_ar": "المالك = الفاعل ← sin (en familie).",
+          "tag": "possessive"
+        },
+        {
+          "type": "fill",
+          "q": "Faren reagerte sterkt og sendte ___ til Pakistan. (هي، مفعول به)",
+          "q_ar": "ضمير المفعول",
+          "answer": "henne",
+          "explain_ar": "hun ← henne.",
+          "tag": "pronoun"
+        },
+        {
+          "type": "open",
+          "q": "Hva betyr det å «plukke det beste fra begge kulturer»? Gi et eksempel fra ditt eget liv.",
+          "q_ar": "ماذا يعني أن «نأخذ الأفضل من الثقافتين»؟ أعطِ مثالاً.",
+          "answer": "",
+          "reference": "Det betyr at man beholder det man liker fra sin egen kultur, og lærer det beste fra den norske kulturen. Jeg beholder for eksempel maten og høytidene, men jeg har lært å gå tur i naturen.",
+          "keywords": [
+            "beholde|beholder",
+            "norsk|norske",
+            "for eksempel"
+          ],
+          "explain_ar": "أعط مثالاً ملموساً.",
+          "tag": "reading"
+        }
+      ],
+      "speaking": [
+        {
+          "no": "Hvordan er det å leve i to kulturer?",
+          "ar": "كيف هي الحياة بين ثقافتين؟"
+        },
+        {
+          "no": "Hva vil du at barna dine skal beholde fra din kultur?",
+          "ar": "ماذا تريد أن يحتفظ أطفالك به من ثقافتك؟"
+        }
+      ]
+    }
+  ]
+}

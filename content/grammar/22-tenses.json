@@ -1,0 +1,37 @@
+{
+  "id": "tenses", "order": 22, "tag": "tense_system", "level": "B1–B2", "chapter": 14, "bookPages": [189, 237],
+  "title": "Presenssystemet og preteritumssystemet", "title_ar": "نظام الأزمنة: محور الحاضر ومحور الماضي",
+  "intro_ar": "عند كتابة قصة أو نص تاريخي نختار «نقطة مرجعية»: الآن (الحاضر) أو حينئذٍ (الماضي). كل زمن في محور الحاضر له مقابل في محور الماضي. هذا مهم جداً عند سرد الأحداث (ch. 14: Norges historie) وفي الكلام غير المباشر.",
+  "sections": [
+    {
+      "title": "To systemer", "explain_ar": "محور الحاضر: har spist (قبل الآن) – spiser (الآن) – skal spise (بعد الآن). محور الماضي: hadde spist (قبل حينئذٍ) – spiste (حينئذٍ) – skulle spise (بعد حينئذٍ).",
+      "alt_ar": "hadde + اسم المفعول = الماضي التام بالعربية «كان قد أكل». skulle = «كان سـ…».",
+      "diagram": { "type": "table", "headers": ["", "før (قبل)", "samtidig (في نفس الوقت)", "etter (بعد)"], "rows": [
+        ["presenssystemet (nå)", "har spist", "spiser", "skal spise"], ["preteritumssystemet (da)", "hadde spist", "spiste", "skulle spise"]
+      ], "caption_ar": "إذا بدأت القصة في الماضي، ابقَ في الصف الثاني." },
+      "examples": [
+        { "no": "Da tyskerne *kom* i 1940, *hadde* kongen allerede *reist* fra Oslo.", "ar": "عندما جاء الألمان عام 1940، كان الملك قد غادر أوسلو بالفعل." },
+        { "no": "Hun visste ikke at hun *skulle* bli en kjent forfatter.", "ar": "لم تكن تعرف أنها ستصبح كاتبة مشهورة." }
+      ]
+    },
+    {
+      "title": "Indirekte tale", "explain_ar": "عندما ننقل كلام شخص بفعل ماضٍ (sa, fortalte, spurte) ننقل الأزمنة إلى محور الماضي: «Jeg er trøtt» ← Han sa at han var trøtt. «Jeg har vært syk» ← Han sa at han hadde vært syk. «Jeg skal komme» ← Han sa at han skulle komme.",
+      "alt_ar": "كل فعل «يرجع خطوة إلى الوراء».",
+      "diagram": { "type": "transform", "rows": [["«Jeg *bor* i Tromsø.»", "Hun sa at hun *bodde* i Tromsø."], ["«Jeg *har mistet* jobben.»", "Han fortalte at han *hadde mistet* jobben."], ["«Vi *skal flytte*.»", "De sa at de *skulle flytte*."], ["«Jeg *kan* hjelpe.»", "Hun sa at hun *kunne* hjelpe."]] },
+      "examples": [{ "no": "Kongen sa at han ikke *kunne* godta kravet.", "ar": "قال الملك إنه لا يستطيع قبول الطلب." }]
+    }
+  ],
+  "common_errors": [
+    { "wrong": "Da jeg kom hjem, har jeg spist.", "right": "Da jeg kom hjem, spiste jeg. / … hadde jeg allerede spist.", "why_ar": "لا تخلط محور الحاضر مع محور الماضي." },
+    { "wrong": "Han sa at han er syk i går.", "right": "Han sa at han var syk i går.", "why_ar": "كلام منقول بعد sa ← ماضٍ." }
+  ],
+  "exercises": [
+    { "type": "mcq", "q": "Da vi kom til stasjonen, ___ toget allerede ___.", "q_ar": "كان القطار قد غادر", "options": ["hadde … gått", "har … gått", "skulle … gå", "var … gikk"], "answer": "hadde … gått", "explain_ar": "قبل نقطة في الماضي ← hadde + اسم مفعول.", "tag": "tense_system" },
+    { "type": "mcq", "q": "Hun sa at hun ___ flytte til Bergen.", "q_ar": "إنها ستنتقل", "options": ["skulle", "skal", "har", "vil være"], "answer": "skulle", "explain_ar": "skal ← skulle في الكلام المنقول.", "tag": "tense_system" },
+    { "type": "fill", "q": "«Jeg er sliten.» → Han sa at han ___ sliten.", "q_ar": "حوّل", "answer": "var", "explain_ar": "er ← var.", "tag": "tense_system" },
+    { "type": "fill", "q": "«Vi har kjøpt hus.» → De fortalte at de ___ kjøpt hus.", "q_ar": "حوّل", "answer": "hadde", "explain_ar": "har ← hadde.", "tag": "tense_system" },
+    { "type": "mcq", "q": "I 1814 ___ Norge sin egen grunnlov.", "q_ar": "حصلت النرويج", "options": ["fikk", "har fått", "får", "hadde fått"], "answer": "fikk", "explain_ar": "زمن محدد في الماضي ← preteritum.", "tag": "tense_system" },
+    { "type": "tf", "q": "«Etter at hun hadde spist, gikk hun en tur» er riktig.", "q_ar": "صح أم خطأ؟", "options": ["Riktig", "Galt"], "answer": "Riktig", "explain_ar": "hadde spist (قبل) + gikk (حينئذٍ).", "tag": "tense_system" },
+    { "type": "translate", "q": "Oversett til norsk", "q_ar": "قال إنه كان قد عاش في السويد.", "answer": "Han sa at han hadde bodd i Sverige", "explain_ar": "sa + at + hadde bodd.", "tag": "tense_system" }
+  ]
+}

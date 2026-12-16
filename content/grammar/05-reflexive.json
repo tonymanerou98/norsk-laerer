@@ -1,0 +1,39 @@
+{
+  "id": "reflexive", "order": 5, "tag": "reflexive", "level": "B1", "chapter": 2, "bookPages": [34],
+  "title": "Refleksive verb", "title_ar": "الأفعال الانعكاسية (seg)",
+  "intro_ar": "بعض الأفعال النرويجية تحتاج دائماً ضميراً يعود على الفاعل نفسه، مثل «å glede seg» (يتطلع/يفرح) و«å bestemme seg» (يقرر). يتغيّر الضمير حسب الفاعل: meg, deg, seg, oss, dere, seg.",
+  "sections": [
+    {
+      "title": "Refleksivt pronomen", "explain_ar": "مع jeg ← meg، مع du ← deg، مع han/hun/den/det/de ← seg، مع vi ← oss، مع dere ← dere. الضمير seg يُستخدم فقط مع الغائب (han, hun, de, man).",
+      "alt_ar": "قارن بالعربية: «تزوّجَ» = gifte seg، «استعدَّ» = forberede seg. في العربية الوزن يحمل معنى «النفس»، وفي النرويجية نضيف ضميراً.",
+      "diagram": { "type": "table", "headers": ["subjekt", "objektform", "refleksiv form", "eksempel"], "rows": [
+        ["jeg", "meg", "meg", "Jeg gleder *meg*."], ["du", "deg", "deg", "Du må skynde *deg*!"], ["han", "ham/han", "seg", "Han barberer *seg*."], ["hun", "henne", "seg", "Hun føler *seg* ensom."], ["vi", "oss", "oss", "Vi koser *oss*."], ["dere", "dere", "dere", "Har dere bestemt *dere*?"], ["de", "dem", "seg", "De giftet *seg* i fjor."]
+      ] },
+      "examples": [
+        { "no": "Jeg *konsentrerer meg* om nåtida og framtida.", "ar": "أركّز على الحاضر والمستقبل." },
+        { "no": "Hun *føler seg* ensom i starten.", "ar": "تشعر بالوحدة في البداية." }
+      ]
+    },
+    {
+      "title": "Vanlige refleksive verb", "explain_ar": "احفظ هذه الأفعال مع seg: å glede seg (til) يتطلع إلى، å bestemme seg يقرر، å gifte seg يتزوج، å skynde seg يستعجل، å kle på seg يلبس، å kose seg يستمتع، å like seg يرتاح في مكان، å føle seg يشعر، å bosette seg يستقر، å tilpasse seg يتكيّف، å konsentrere seg يركّز، å forberede seg يستعد.",
+      "alt_ar": "عندما تتعلم فعلاً جديداً اكتبه في بطاقتك مع seg إذا كان انعكاسياً: «å glede seg» وليس «å glede».",
+      "examples": [
+        { "no": "Vi *gleder oss* til sommerferien.", "ar": "نتطلع إلى عطلة الصيف." },
+        { "no": "De *bestemte seg* for å flytte.", "ar": "قرروا أن ينتقلوا." }
+      ]
+    }
+  ],
+  "common_errors": [
+    { "wrong": "Jeg gleder seg.", "right": "Jeg gleder meg.", "why_ar": "مع jeg ← meg. seg للغائب فقط." },
+    { "wrong": "Vi koser seg.", "right": "Vi koser oss.", "why_ar": "مع vi ← oss." }
+  ],
+  "exercises": [
+    { "type": "mcq", "q": "Jeg gleder ___ til helgen.", "q_ar": "اختر الضمير", "options": ["meg", "seg", "deg", "oss"], "answer": "meg", "explain_ar": "jeg ← meg.", "tag": "reflexive" },
+    { "type": "mcq", "q": "Paulina følte ___ ensom i starten.", "q_ar": "اختر الضمير", "options": ["seg", "henne", "meg", "sin"], "answer": "seg", "explain_ar": "الفاعل هي (Paulina) ← seg.", "tag": "reflexive" },
+    { "type": "fill", "q": "Vi må skynde ___, toget går snart!", "q_ar": "أكمل", "answer": "oss", "explain_ar": "vi ← oss.", "tag": "reflexive" },
+    { "type": "fill", "q": "Har dere bestemt ___ for hvor dere skal bo?", "q_ar": "أكمل", "answer": "dere", "explain_ar": "dere ← dere.", "tag": "reflexive" },
+    { "type": "mcq", "q": "Det er viktig å tilpasse ___ det norske arbeidslivet.", "q_ar": "اختر", "options": ["seg", "sin", "dem", "selv"], "answer": "seg", "explain_ar": "مع المصدر العام نستخدم seg: å tilpasse seg.", "tag": "reflexive" },
+    { "type": "tf", "q": "«De giftet dem i 2001» er riktig når «dem» er de samme personene.", "q_ar": "صح أم خطأ؟", "options": ["Riktig", "Galt"], "answer": "Galt", "explain_ar": "عندما يعود الضمير على الفاعل نفسه ← seg: De giftet seg.", "tag": "reflexive" },
+    { "type": "translate", "q": "Oversett til norsk", "q_ar": "أنا أستمتع في النرويج.", "answer": "Jeg trives i Norge", "accept": ["Jeg koser meg i Norge", "Jeg liker meg i Norge", "Jeg har det bra i Norge"], "explain_ar": "يمكن قول Jeg trives أو Jeg liker meg / koser meg (أفعال انعكاسية مع meg).", "tag": "reflexive" }
+  ]
+}
