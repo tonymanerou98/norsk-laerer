@@ -7,6 +7,7 @@ import * as W from './views2.js';
 import { lessonBookPages, bookView } from './bookui.js';
 import { summaryView } from './summaries.js';
 import { content } from './content.js';
+import { formsBtn } from './wordforms.js';
 
 export const state = { user: null, dash: null };
 
@@ -285,12 +286,12 @@ function lessonText(el, L) {
 }
 
 export function vocabCards(el, vocab, { title = '' } = {}) {
-  html(el, `${title}<div class="row" style="margin-bottom:.6rem"><button class="btn small" id="add-all">➕ أضف كل الكلمات إلى البطاقات</button><span class="small muted">🔊 عادي · 🐢 بطيء · الخط تحت الأصوات الصعبة على المتحدث العربي</span></div>
+  html(el, `${title}<div class="row" style="margin-bottom:.6rem"><button class="btn small" id="add-all">➕ أضف كل الكلمات إلى البطاقات</button><span class="small muted">🔊 عادي · 🐢 بطيء · 📚 التصريفات (حاضر، ماضٍ، جمع…) في جمل · الخط تحت الأصوات الصعبة على المتحدث العربي</span></div>
     <div class="grid" style="grid-template-columns:repeat(auto-fill,minmax(230px,1fr))">${vocab.map((v, i) => {
       const hard = markHard(v.no);
       return `<article class="vocab-card card">
         <div class="pic" data-img="${esc(v.img || '')}">${esc(v.emoji || '📝')}</div>
-        <div class="w"><span class="no" lang="nb">${hard.html}</span> ${playBtn(v.no)} ${playBtn(v.no, '🐢', 'ببطء').replace('<button', '<button data-slow')}</div>
+        <div class="w"><span class="no" lang="nb">${hard.html}</span> ${playBtn(v.no)} ${playBtn(v.no, '🐢', 'ببطء').replace('<button', '<button data-slow')} ${formsBtn(v.no, v.ar)}</div>
         ${v.syll ? syll(v.syll) : ''}
         <div><b>${esc(v.ar)}</b> ${v.pos ? `<span class="badge">${esc(v.pos)}</span>` : ''}</div>
         ${v.forms ? `<div class="small muted no" dir="ltr">${esc(v.forms)}</div>` : ''}
@@ -305,7 +306,7 @@ export function vocabCards(el, vocab, { title = '' } = {}) {
   $('#add-all', el).onclick = async (e) => { e.target.disabled = true; let n = 0; for (const v of vocab) { try { await add(v); n++; } catch { /* dup */ } } toast(`أُضيفت ${n} كلمة إلى البطاقات`); $$('.add-card', el).forEach((b) => { b.textContent = '✅ أُضيفت'; b.disabled = true; }); refreshDash(); };
 }
 function expressions(el, list) {
-  html(el, list.length ? `<section class="card"><p class="small muted">تعابير جاهزة من الدرس – احفظها كما هي واستعملها في الكتابة والمحادثة.</p>${list.map((x) => `<div class="example"><div class="row"><span class="no" lang="nb">${hl(x.no)}</span>${playBtn(x.no)}</div><div class="muted">${esc(x.ar)}</div>${x.ex ? `<div class="small"><span class="no">${hl(x.ex)}</span> – ${esc(x.ex_ar || '')}</div>` : ''}</div>`).join('')}</section>` : '<div class="empty card">لا توجد تعابير خاصة في هذا الدرس.</div>');
+  html(el, list.length ? `<section class="card"><p class="small muted">تعابير جاهزة من الدرس – احفظها كما هي واستعملها في الكتابة والمحادثة.</p>${list.map((x) => `<div class="example"><div class="row"><span class="no" lang="nb">${hl(x.no)}</span>${playBtn(x.no)}${formsBtn(x.no, x.ar)}</div><div class="muted">${esc(x.ar)}</div>${x.ex ? `<div class="small"><span class="no">${hl(x.ex)}</span> – ${esc(x.ex_ar || '')}</div>` : ''}</div>`).join('')}</section>` : '<div class="empty card">لا توجد تعابير خاصة في هذا الدرس.</div>');
 }
 function bookPages(el, _book, L) {
   html(el, `<section class="card"><h3>📚 هذا الدرس في كتابك</h3>

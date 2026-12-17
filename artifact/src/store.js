@@ -14,13 +14,14 @@ export const S = {
   cards: [],      // collection
   writings: [],   // collection
   exams: [],      // collection
+  wordforms: [],  // collection: forms + sentences of a word {id, key, data}
   booknotes: [],  // collection: Claude's reading of a book page {id: pdfPage, explain, exercises}
 };
 export const persist = { mode: 'memory', error: null }; // 'cloud' | 'memory'
 
 let base = null;
 const DOCS = ['profile', 'progress', 'scores', 'mastery', 'days', 'chat', 'gen'];
-const COLS = ['mistakes', 'cards', 'writings', 'exams', 'booknotes'];
+const COLS = ['mistakes', 'cards', 'writings', 'exams', 'booknotes', 'wordforms'];
 
 export const nowStr = () => new Date().toISOString().replace('T', ' ').slice(0, 19);
 let lastId = 0;

@@ -1,6 +1,7 @@
 // Flashcards, dictionary, pronunciation lab, mistakes, teacher chat, book library, settings.
 import { $, $$, esc, hl, no, nl2br, pct, html, GET, POST, DEL, api, toast, modal, errorBox, status, speak, playBtn, syll, markHard, hydratePictures, renderExercises, canRecognize, getPref, setPref , ask, recognize} from './core.js';
 import { refreshDash, onLeave, speakingPractice, translationHTML } from './app.js';
+import { formsBtn } from './wordforms.js';
 
 // ================================================================ FLASHCARDS (SM-2)
 export async function cards(view) {
@@ -60,7 +61,7 @@ export async function dictionary(view) {
     last = r.results;
     $('#dtotal').textContent = q ? `${r.total} نتيجة` : `${r.total} كلمة في القاموس`;
     html($('#dres'), r.results.map((w, i) => `<article class="card vocab-card"><div class="pic" data-img="${esc(w.img || '')}">${esc(w.emoji || '📝')}</div>
-      <div class="w"><span class="no" lang="nb">${markHard(w.no).html}</span> ${playBtn(w.no)}</div><div><b>${esc(w.ar)}</b> ${w.pos ? `<span class="badge">${esc(w.pos)}</span>` : ''}</div>
+      <div class="w"><span class="no" lang="nb">${markHard(w.no).html}</span> ${playBtn(w.no)} ${formsBtn(w.no, w.ar)}</div><div><b>${esc(w.ar)}</b> ${w.pos ? `<span class="badge">${esc(w.pos)}</span>` : ''}</div>
       ${w.forms ? `<div class="small muted no" dir="ltr">${esc(w.forms)}</div>` : ''}${w.ex ? `<div class="small"><span class="no">${hl(w.ex)}</span><br><span class="muted">${esc(w.ex_ar || '')}</span></div>` : ''}
       ${w.src ? `<div class="small muted">📍 ${esc(w.src)}</div>` : ''}<button class="btn small" data-add="${i}">➕ إلى البطاقات</button></article>`).join('')
       || `<div class="card empty">لا توجد نتيجة لـ «${esc(q)}» في القاموس المحلي.</div>`);
@@ -96,7 +97,7 @@ export async function pronunciation(view) {
     ${d.sections.map((s) => `<section class="card" id="pr-${esc(s.id)}"><h2>${esc(s.emoji || '')} <span class="no">${esc(s.title)}</span> – ${esc(s.title_ar)}</h2>
       <p>${nl2br(s.explain_ar)}</p>${s.tip_ar ? `<div class="alert ok small">💡 ${nl2br(s.tip_ar)}</div>` : ''}
       <div class="table-wrap"><table class="t"><thead><tr><th>الكلمة</th><th>المقاطع (المشدّد بالأسود)</th><th>المعنى</th><th>ملاحظة</th><th></th></tr></thead><tbody>
-      ${s.items.map((it) => `<tr><td class="no" lang="nb" style="font-size:1.1rem">${markHard(it.no).html}</td><td>${syll(it.syll)}</td><td>${esc(it.ar)}</td><td class="small">${esc(it.note_ar || '')}</td><td style="white-space:nowrap">${playBtn(it.no)} ${playBtn(it.no, '🐢', 'ببطء').replace('<button', '<button data-slow')} ${canRecognize() ? `<button class="play sr1" data-t="${esc(it.no)}" title="قلها">🎙️</button>` : ''}</td></tr>`).join('')}</tbody></table></div>
+      ${s.items.map((it) => `<tr><td class="no" lang="nb" style="font-size:1.1rem">${markHard(it.no).html}</td><td>${syll(it.syll)}</td><td>${esc(it.ar)}</td><td class="small">${esc(it.note_ar || '')}</td><td style="white-space:nowrap">${playBtn(it.no)} ${playBtn(it.no, '🐢', 'ببطء').replace('<button', '<button data-slow')} ${formsBtn(it.no, it.ar)} ${canRecognize() ? `<button class="play sr1" data-t="${esc(it.no)}" title="قلها">🎙️</button>` : ''}</td></tr>`).join('')}</tbody></table></div>
       ${s.pairs?.length ? `<h3>👂 أزواج متشابهة – هل تسمع الفرق؟</h3><div class="grid" style="grid-template-columns:repeat(auto-fill,minmax(220px,1fr))">${s.pairs.map((p) => `<div class="example"><div class="row">${playBtn(p.a, '🔊')}<b class="no">${esc(p.a)}</b><span class="small muted">${esc(p.a_ar)}</span></div><div class="row">${playBtn(p.b, '🔊')}<b class="no">${esc(p.b)}</b><span class="small muted">${esc(p.b_ar)}</span></div></div>`).join('')}</div>
         <button class="btn small quiz" data-s="${esc(s.id)}">🎲 اختبر أذنك</button><div class="quiz-slot"></div>` : ''}
     </section>`).join('')}

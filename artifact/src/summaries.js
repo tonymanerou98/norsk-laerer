@@ -1,6 +1,7 @@
 // Arabic page-by-page summaries of the course book (printed page numbers), shown without needing the PDF.
 import { $, $$, esc, html, speak } from './core.js';
 import { content } from './content.js';
+import { showForms } from './wordforms.js';
 
 const FRONT = { no: 0, title: 'Innledning', title_ar: 'مقدمة الكتاب', emoji: '📘' };
 const BACK = { no: 99, title: 'Minigrammatikk og ordliste', title_ar: 'القواعد المختصرة وقائمة الكلمات', emoji: '📒' };
@@ -34,13 +35,20 @@ export function pageCardHTML(s) {
     <div class="row"><span class="badge primary">ص ${s.p}</span><h3 style="margin:0">${esc(s.t)}</h3><span class="spacer"></span>
     ${lesson ? `<a class="badge" href="#/lesson/${esc(lesson.id)}">📗 الدرس ${esc(lesson.id)}</a>` : ''}</div>
     <p class="sum-text">${esc(s.s)}</p>
-    ${s.w?.length ? `<div class="sum-words">${s.w.map(([no, ar]) => `<button class="chip sum-w" data-say="${esc(no)}" title="استمع"><span class="no" dir="ltr">${esc(no)}</span> <span class="muted">— ${esc(ar)}</span> 🔊</button>`).join('')}</div>` : ''}
+    ${s.w?.length ? `<div class="sum-words">${s.w.map(([no, ar]) => `<span class="chip sum-w"><button class="play" data-say="${esc(no)}" title="استمع">🔊</button> <button class="linkish" data-forms="${esc(no)}" data-forms-ar="${esc(ar)}" title="التصريفات والجمل"><span class="no" dir="ltr">${esc(no)}</span> <span class="muted">— ${esc(ar)}</span> 📚</button></span>`).join('')}</div>
+    <button class="btn small sum-forms" data-p="${s.p}">📚 كل كلمات الصفحة: الحاضر والماضي والمستقبل والجمع + جملة لكل شكل 🔊</button><div class="sum-forms-out stack"></div>` : ''}
     ${s.g ? `<div class="alert small sum-g">📐 <b>القاعدة:</b> <span>${esc(s.g)}</span></div>` : ''}
   </article>`;
 }
 
 export function wireSpeak(root) {
-  $$('.sum-w', root).forEach((b) => { b.onclick = () => speak(b.dataset.say); });
+  $$('.sum-forms', root).forEach((b) => {
+    b.onclick = () => {
+      const s = content.summaries.find((x) => x.p === Number(b.dataset.p));
+      b.hidden = true;
+      showForms(b.nextElementSibling, s.w.map(([no, ar]) => ({ no, ar })));
+    };
+  });
 }
 
 /** Summary block used inside a lesson. */
@@ -69,7 +77,7 @@ export async function summaryView(view, query) {
     const grp = groups.find((x) => String(x.g.no) === String(open));
     if (!grp) {
       html(view, `<section class="card"><h1>📖 ملخص الكتاب كاملاً</h1>
-        <p class="muted">ملخص بالعربية لكل صفحة من كتاب <span class="no">God i norsk 2</span> (${total} صفحة، من ص ${content.summaries[0].p} إلى ص ${content.summaries[total - 1].p})، مع الكلمات المهمة وصوتها والقاعدة. اقرأ الملخص قبل الدرس أو بعده للمراجعة.</p>
+        <p class="muted">ملخص بالعربية لكل صفحة من كتاب <span class="no">God i norsk 2</span> (${total} صفحة، من ص ${content.summaries[0].p} إلى ص ${content.summaries[total - 1].p})، مع الكلمات المهمة وصوتها وتصريفاتها في جمل، والقاعدة. اقرأ الملخص قبل الدرس أو بعده للمراجعة.</p>
         <div class="row"><input id="sum-q" type="search" placeholder="ابحث في الملخصات (كلمة نرويجية أو عربية)…" style="flex:1"><label class="row small">صفحة <input id="sum-p" type="number" min="3" max="250" style="width:5rem"></label></div></section>
         <div id="sum-res" class="stack"></div><div class="stack">${listHTML()}</div>`);
       $('#sum-p').onchange = (e) => { const p = Number(e.target.value); const hit = groups.find((x) => x.pages.some((s) => s.p === p)); if (hit) { open = String(hit.g.no); draw(); setTimeout(() => $(`#sp-${p}`)?.scrollIntoView({ block: 'start' }), 50); } };
@@ -88,7 +96,7 @@ export async function summaryView(view, query) {
     const nav = `<div class="row">${prev ? `<a class="btn small" href="#/summary?c=${prev.g.no}">→ ${esc(prev.g.title_ar)}</a>` : ''}<span class="spacer"></span><a class="btn small" href="#/summary">كل الفصول</a><span class="spacer"></span>${next ? `<a class="btn small" href="#/summary?c=${next.g.no}">${esc(next.g.title_ar)} ←</a>` : ''}</div>`;
     html(view, `<section class="card"><h1>${grp.g.emoji || '📗'} ${grp.g.no && grp.g.no < 99 ? `الفصل ${grp.g.no}: ` : ''}${esc(grp.g.title_ar)}</h1>
       <div class="muted no" dir="ltr">${esc(grp.g.title)}</div>
-      <p class="small muted">الصفحات ${grp.pages[0].p}–${grp.pages[grp.pages.length - 1].p}: ملخص كل صفحة بالعربية. اضغط على أي كلمة لتسمع نطقها.</p>${nav}</section>
+      <p class="small muted">الصفحات ${grp.pages[0].p}–${grp.pages[grp.pages.length - 1].p}: ملخص كل صفحة بالعربية. اضغط 🔊 لتسمع الكلمة، واضغط على الكلمة نفسها 📚 لترى تصريفها (الحاضر، الماضي، المستقبل، الجمع…) مع جملة مسموعة لكل شكل.</p>${nav}</section>
       <div class="stack">${grp.pages.map(pageCardHTML).join('')}</div><section class="card">${nav}</section>`);
     wireSpeak(view);
   };

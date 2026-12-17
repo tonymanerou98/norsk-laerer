@@ -235,3 +235,16 @@ table.slots { direction: ltr; font-family: var(--font-no); }
 .sum-ch { text-decoration: none; color: inherit; align-items: center; gap: .8rem; }
 .sum-ch:hover { border-color: var(--primary); }
 .sum-lesson > summary { cursor: pointer; }
+
+/* word forms */
+.linkish { background: none; border: 0; padding: 0; cursor: pointer; font: inherit; color: inherit; }
+.linkish:hover .no { text-decoration: underline; color: var(--primary); }
+.sum-w { display: inline-flex; align-items: center; gap: .25rem; cursor: default; }
+.wf { margin: .5rem 0; }
+.wf-t th { white-space: nowrap; font-weight: 600; font-size: .9rem; vertical-align: top; }
+.wf-t td { vertical-align: top; }
+.wf-t td.no { white-space: nowrap; }
+@media (max-width: 640px) {
+  .wf-t tr { display: grid; grid-template-columns: 1fr; border-bottom: 1px solid var(--border); padding: .4rem 0; }
+  .wf-t th, .wf-t td { border: 0; padding: .15rem .3rem; }
+}
