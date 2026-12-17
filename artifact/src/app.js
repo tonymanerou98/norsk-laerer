@@ -7,6 +7,7 @@ import * as W from './views2.js';
 import { lessonBookPages, bookView } from './bookui.js';
 import { summaryView } from './summaries.js';
 import { content } from './content.js';
+import { startTranslit, trOn, TR_LEGEND } from './translit.js';
 import { fjordScene, chapterCover, chColor } from './art.js';
 import { formsBtn } from './wordforms.js';
 
@@ -107,6 +108,11 @@ window.addEventListener('nl:route', route);
 
 // ---------------------------------------------------------------- boot
 async function boot() {
+  startTranslit();
+  const trb = $('#tr-btn');
+  const trSet = () => { trb.classList.toggle('on', trOn()); trb.title = trOn() ? 'إخفاء النطق بالحروف العربية' : 'إظهار النطق بالحروف العربية'; document.documentElement.classList.toggle('no-tr', !trOn()); };
+  trb.onclick = () => { setPref('translit', !trOn()); trSet(); toast(trOn() ? '🔤 النطق بالحروف العربية: ظاهر' : 'النطق بالحروف العربية: مخفي'); };
+  trSet();
   html($('#view'), '<div class="loading">جارٍ تجهيز معلّمك وتحميل تقدّمك…</div>');
   if (!caps.ready) await initCaps();
   try { await loadStore(); }

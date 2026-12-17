@@ -37,6 +37,7 @@ const html = `<!DOCTYPE html>
         <button id="menu-btn" class="icon-btn" aria-label="فتح القائمة">☰</button>
         <div id="crumb"></div>
         <div id="top-actions"></div>
+        <button id="tr-btn" class="tr-btn" type="button" aria-label="النطق بالحروف العربية">🔤 النطق بالعربية</button>
       </header>
       <main id="view" tabindex="-1"><div class="loading">…</div></main>
     </div>

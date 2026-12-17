@@ -2,6 +2,7 @@
 import { $, $$, esc, hl, no, nl2br, pct, html, GET, POST, DEL, api, toast, modal, errorBox, status, speak, playBtn, syll, markHard, hydratePictures, renderExercises, canRecognize, getPref, setPref , ask, recognize} from './core.js';
 import { refreshDash, onLeave, speakingPractice, translationHTML } from './app.js';
 import { formsBtn } from './wordforms.js';
+import { TR_LEGEND } from './translit.js';
 
 // ================================================================ FLASHCARDS (SM-2)
 export async function cards(view) {
@@ -89,7 +90,7 @@ export async function dictionary(view) {
 export async function pronunciation(view) {
   const d = await GET('/pronunciation');
   const st = await status();
-  html(view, `<section class="card"><h1>🗣️ مختبر النطق والاستماع</h1><p>${nl2br(d.intro_ar)}</p>
+  html(view, `<section class="card"><h1>🗣️ مختبر النطق والاستماع</h1><p>${nl2br(d.intro_ar)}</p><div class="alert small">🔤 ${esc(TR_LEGEND)}</div>
     <div class="row small"><span>الصوت: <b>${st.tts?.provider === 'claude' ? 'صوت Claude' : 'صوت المتصفح'}</b></span>
     <label class="row"><input type="checkbox" id="slow" ${getPref('slow', false) ? 'checked' : ''}> 🐢 تشغيل بطيء دائماً</label></div>
     
@@ -183,6 +184,7 @@ export async function settings(view) {
   const ok = (b, y = '✅ يعمل', n = '❌ غير متاح هنا') => (b ? `<span class="badge ok">${y}</span>` : `<span class="badge bad">${n}</span>`);
   const VOICES = [['', 'صوتك المعتاد في Claude'], ['buttery', 'Buttery'], ['airy', 'Airy'], ['glassy', 'Glassy'], ['rounded', 'Rounded']];
   html(view, `<section class="card"><h1>⚙️ الإعدادات</h1>
+    <div class="alert"><label class="row"><input type="checkbox" id="tr-pref" ${getPref('translit', true) ? 'checked' : ''} style="min-height:0;width:22px;height:22px"> <b>🔤 اكتب النطق بالحروف العربية تحت كل كلمة وجملة نرويجية</b></label><p class="small" style="margin:.4rem 0 0">${esc(TR_LEGEND)}</p></div>
     <div class="table-wrap"><table class="t"><thead><tr><th>الميزة</th><th>الحالة</th><th>ما الذي تفعله</th></tr></thead><tbody>
       <tr><td>☁️ حفظ التقدّم</td><td>${ok(st.storage === 'cloud', '✅ محفوظ في حسابك', '⚠️ مؤقت فقط')}</td><td>دروسك ودرجاتك وأخطاؤك وبطاقاتك ونصوصك تُحفظ في حسابك في Claude، خاصة بك وحدك.</td></tr>
       <tr><td>🧠 المعلم الذكي (Claude)</td><td>${ok(st.ai?.available)}</td><td>تصحيح الكتابة الكامل، الإجابات المفتوحة، المحادثة، تمارين جديدة لأخطائك، الترجمة، «اشرح بطريقة أخرى». يُطلب منك السماح مرة واحدة عند أول استعمال.</td></tr>
@@ -197,6 +199,7 @@ export async function settings(view) {
   $('#voice') && ($('#voice').onchange = (e) => setPref('voice', e.target.value));
   $('#pslow').onchange = (e) => setPref('slow', e.target.checked);
   $('#pdark').onchange = (e) => { setPref('theme', e.target.value); applyTheme(); };
+  $('#tr-pref').onchange = (e) => { setPref('translit', e.target.checked); document.documentElement.classList.toggle('no-tr', !e.target.checked); $('#tr-btn')?.classList.toggle('on', e.target.checked); };
   return '⚙️ الإعدادات';
 }
 export function applyTheme() { const t = getPref('theme'); document.documentElement.dataset.theme = t || ''; }
