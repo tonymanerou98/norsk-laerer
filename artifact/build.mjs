@@ -23,8 +23,10 @@ const html = `<!DOCTYPE html>
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;600;700&family=Inter:wght@400;600;700&display=swap">
 <title>Norsk Lærer – معلّمك للنرويجية</title>
-<meta name="claude:search" content="Norwegian B1–B2 course for Arabic speakers: lessons, grammar, reading, writing correction, flashcards, pronunciation, Norskprøven practice exams">
+<meta name="claude:search" content="A Norwegian B1–B2 course for Arabic speakers built on the God i norsk 2 textbook: an Arabic summary of every book page, lessons, grammar, reading, writing correction, flashcards, pronunciation with word forms in spoken sentences, and Norskprøven-style practice exams. Right-to-left Arabic layout with a fjord illustration and a picture cover for each chapter, like a personal study app.">
 <style>${css}</style>
 </head>
 <body>

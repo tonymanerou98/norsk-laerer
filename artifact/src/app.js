@@ -7,36 +7,40 @@ import * as W from './views2.js';
 import { lessonBookPages, bookView } from './bookui.js';
 import { summaryView } from './summaries.js';
 import { content } from './content.js';
+import { fjordScene, chapterCover, chColor } from './art.js';
 import { formsBtn } from './wordforms.js';
 
 export const state = { user: null, dash: null };
 
 // ---------------------------------------------------------------- navigation
 const NAV = [
-  ['#/', '🏠', 'لوحة التحكم'],
+  ['#/', '🏠', 'الرئيسية'],
+  ['sep', 'ادرس من الكتاب'],
   ['#/path', '🗺️', 'مسار الدروس'],
-  ['#/summary', '📖', 'ملخص الكتاب (كل الصفحات)'],
-  ['#/book', '📚', 'كتابي (الصفحات الحقيقية)'],
+  ['#/summary', '📖', 'ملخص الكتاب صفحة بصفحة'],
+  ['#/book', '📚', 'صفحات كتابي الحقيقية'],
   ['#/grammar', '📘', 'القواعد'],
-  ['#/reading', '📖', 'القراءة'],
-  ['#/writing', '✍️', 'الكتابة'],
+  ['sep', 'تدرّب كل يوم'],
+  ['#/cards', '🃏', 'بطاقات الكلمات', 'cards'],
   ['#/pronunciation', '🗣️', 'النطق والاستماع'],
-  ['#/cards', '🃏', 'البطاقات', 'cards'],
+  ['#/reading', '📰', 'القراءة'],
+  ['#/writing', '✍️', 'الكتابة والتصحيح'],
   ['#/dictionary', '🔎', 'القاموس'],
+  ['#/chat', '💬', 'اسأل المعلم'],
+  ['sep', 'قِس مستواك'],
   ['#/mistakes', '⚠️', 'أخطائي', 'mistakes'],
   ['#/exams', '⏱️', 'امتحانات تجريبية'],
-  ['#/chat', '💬', 'اسأل المعلم'],
-  ['sep'],
-  ['#/diagnostic', '🎯', 'اختبار تحديد المستوى'],
+  ['#/diagnostic', '🎯', 'تحديد المستوى'],
+  ['sep', ''],
   ['#/settings', '⚙️', 'الإعدادات'],
 ];
 function renderSidebar() {
   const d = state.dash;
   const badge = { cards: d?.cards?.due, mistakes: d?.openMistakes };
   html($('#sidebar'), `
-    <div class="brand">🇳🇴 Norsk Lærer<small>معلّمك الشخصي للنرويجية</small></div>
+    <div class="brand"><span class="flag" aria-hidden="true"></span><div>Norsk Lærer<small>معلّمك الشخصي للنرويجية B1–B2</small></div></div>
     ${state.user ? `<div class="row small" style="padding:0 .9rem .6rem"><span>👋 أهلاً</span><span class="level-pill">${esc(d?.level || '—')}</span>${d?.streak ? `<span title="أيام متتالية">🔥 ${d.streak}</span>` : ''}</div>` : ''}
-    <nav>${NAV.map(([href, ic, label, b]) => href === 'sep' ? '<div class="sep"></div>' : `<a href="${href}" data-nav="${href}">${ic} <span>${label}</span>${b && badge[b] ? `<span class="badge ${b === 'mistakes' ? 'bad' : 'primary'}">${badge[b]}</span>` : ''}</a>`).join('')}
+    <nav>${NAV.map(([href, ic, label, b]) => href === 'sep' ? `<div class="sep">${esc(ic)}</div>` : `<a href="${href}" data-nav="${href}">${ic} <span>${label}</span>${b && badge[b] ? `<span class="badge ${b === 'mistakes' ? 'bad' : 'primary'}">${badge[b]}</span>` : ''}</a>`).join('')}
 </nav>
     <div class="small muted" style="padding:.6rem .9rem">${persist.mode === 'cloud' ? '☁️ تقدّمك محفوظ في حسابك' : '⚠️ التقدّم غير محفوظ (افتح الصفحة وأنت مسجّل في Claude)'}</div>`);
   markActive();
@@ -123,38 +127,55 @@ const PLAN_IC = { diagnostic: '🎯', remedial: '🛠️', cards: '🃏', lesson
 async function viewDashboard(view) {
   const d = await refreshDash();
   const st = await status();
+  const { chapters } = await GET('/curriculum');
   const p = (a, b) => (b ? Math.round((a / b) * 100) : 0);
+  const cur = d.lessons.current ? content.lessonById.get(d.lessons.current) : null;
+  const h = new Date().getHours();
+  const hello = h < 11 ? 'God morgen' : h < 18 ? 'God dag' : 'God kveld';
   html(view, `
-    ${!st.ai?.available ? `<div class="alert warn small">ℹ️ التصحيح الذكي (Claude) غير متاح في هذه النافذة: التمارين المغلقة تُصحَّح بالكامل، أما تصحيح الكتابة والمحادثة فيعملان عند فتح الصفحة داخل Claude والسماح لها باستعمال Claude.</div>` : ''}
-    ${!d.diagnosticDone ? `<div class="alert"><b>🎯 ابدأ باختبار تحديد المستوى</b> (15–20 دقيقة) حتى أعرف من أين نبدأ وما هي نقاط ضعفك. <a class="btn primary small" href="#/diagnostic">ابدأ الآن</a></div>` : ''}
-    <div class="grid" style="grid-template-columns:repeat(auto-fit,minmax(150px,1fr))">
-      <div class="stat card"><b>${esc(d.level || '—')}</b><span>مستواك الحالي</span></div>
-      <div class="stat card"><b>🔥 ${d.streak}</b><span>أيام متتالية</span></div>
-      <div class="stat card"><b>${d.answeredToday}</b><span>تمارين اليوم</span></div>
-      <div class="stat card"><b>${d.cards.due}</b><span>بطاقات للمراجعة</span></div>
-      <div class="stat card"><b>${d.openMistakes}</b><span>أخطاء مفتوحة</span></div>
+    <section class="hero">
+      <div class="hero-pic">${fjordScene()}</div>
+      <div class="hero-text">
+        <div class="hello"><span class="no" lang="nb">${hello}!</span> 👋</div>
+        <h1>معلّمك جاهز لدرس اليوم</h1>
+        <div class="row hero-meta"><span class="pill">مستواك: <b>${esc(d.level || 'لم يُحدَّد بعد')}</b></span><span class="pill">🔥 ${d.streak} أيام متتالية</span><span class="pill">✏️ ${d.answeredToday} تمارين اليوم</span></div>
+        ${cur ? `<a class="btn primary big cta" href="#/lesson/${esc(cur.id)}"><span>▶️ تابع الدرس ${esc(cur.id)}</span><span class="no" lang="nb">${esc(cur.title)}</span></a>
+        <div class="row small"><span>📄 صفحات الكتاب ${cur.page}–${cur.pageEnd || cur.page}</span><a href="#/summary?p=${cur.page}">📖 اقرأ ملخص هذه الصفحات</a></div>` : ''}
+        ${!d.diagnosticDone ? `<a class="btn ghost" href="#/diagnostic">🎯 ابدأ باختبار تحديد المستوى (15 دقيقة)</a>` : ''}
+      </div>
+    </section>
+    ${!st.ai?.available ? `<div class="alert warn small">ℹ️ التصحيح الذكي (Claude) غير متاح في هذه النافذة: التمارين المغلقة تُصحَّح بالكامل، أما تصحيح الكتابة والمحادثة والتصريفات فتعمل عند فتح الصفحة داخل Claude والسماح لها باستعمال Claude.</div>` : ''}
+    <div class="stats">
+      ${[[d.lessons.completed + '/' + d.lessons.total, 'دروس مكتملة', '#/path'], [d.cards.due, 'بطاقات للمراجعة اليوم', '#/cards'], [d.openMistakes, 'أخطاء تحتاج تصحيحاً', '#/mistakes'], [d.writing.count, 'نصوص كتبتها', '#/writing']].map(([n, l, href]) => `<a class="stat" href="${href}"><b>${esc(n)}</b><span>${l}</span></a>`).join('')}
     </div>
+    <section class="sec"><h2>📋 خطة اليوم</h2>
+      <p class="muted small">رتّبها المعلم حسب أولويتك: الأخطاء المتكررة أولاً، ثم المراجعة، ثم الدرس الجديد.</p>
+      <ol class="plan">${d.plan.map((x, i) => `<li><a href="${esc(x.href)}"><span class="num">${i + 1}</span><span class="ic">${PLAN_IC[x.type] || '•'}</span><span class="t">${esc(x.title_ar)}</span>${x.type === 'remedial' && x.priority === 1 ? '<span class="badge bad">إلزامي</span>' : ''}<span class="go">←</span></a></li>`).join('') || '<li class="empty">لا شيء الآن 🎉</li>'}</ol>
+    </section>
+    <section class="sec"><div class="row"><h2 style="margin:0">📚 فصول الكتاب</h2><span class="spacer"></span><a href="#/summary">ملخص كل الصفحات ←</a></div>
+      <div class="covers">${chapters.map((c) => {
+        const done = c.lessons.filter((l) => l.state === 'completed').length;
+        return `<a class="cover" href="#/path?c=${c.no}">${chapterCover(c)}<div class="cv-body"><b>${esc(c.title_ar)}</b><span class="no small muted" lang="nb">${esc(c.title)}</span>
+          <div class="row small muted"><span>ص ${esc((c.pages || []).join('–'))}</span><span class="spacer"></span><span>${done}/${c.lessons.length}</span></div><div class="progress"><i style="width:${p(done, c.lessons.length)}%"></i></div></div></a>`;
+      }).join('')}</div>
+    </section>
     <div class="grid grid-2">
-      <section class="card"><h2>📋 خطة اليوم</h2>
-        <p class="small muted">رتّبها المعلم حسب أولويتك: الأخطاء المتكررة أولاً، ثم المراجعة، ثم الدرس الجديد.</p>
-        <div class="stack">${d.plan.map((x, i) => `<a class="lesson-row" href="${esc(x.href)}"><span class="ic">${PLAN_IC[x.type] || '•'}</span><span>${i + 1}. ${esc(x.title_ar)}</span><span class="spacer"></span>${x.type === 'remedial' && x.priority === 1 ? '<span class="badge bad">إلزامي</span>' : ''}<span class="st">←</span></a>`).join('') || '<div class="empty">لا شيء الآن 🎉</div>'}</div>
-      </section>
       <section class="card"><h2>📈 تقدّمك</h2>
         ${[['الدروس', d.lessons.completed, d.lessons.total, '#/path'], ['القواعد', d.grammar.completed, d.grammar.total, '#/grammar'], ['نصوص القراءة', d.reading.completed, d.reading.total, '#/reading']].map(([l, a, b, h]) => `
           <a href="${h}" class="row" style="justify-content:space-between"><span>${l}</span><span class="small muted">${a}/${b}</span></a><div class="progress"><i style="width:${p(a, b)}%"></i></div>`).join('')}
-        <p class="small">✍️ نصوص كتبتها: <b>${d.writing.count}</b>${d.writing.avg != null ? ` · متوسط الدرجة <b>${Math.round(d.writing.avg)}/100</b>` : ''}</p>
-        ${d.lessons.current ? `<a class="btn primary" href="#/lesson/${esc(d.lessons.current)}">▶️ تابع الدرس ${esc(d.lessons.current)}</a>` : ''}
-        <canvas id="chart" height="120" style="width:100%;margin-top:1rem" aria-label="نشاطك خلال 14 يوماً"></canvas>
+        ${d.writing.avg != null ? `<p class="small">✍️ متوسط درجة الكتابة <b>${Math.round(d.writing.avg)}/100</b></p>` : ''}
+        <h3 style="margin-top:1rem">نشاطك خلال 14 يوماً</h3>
+        <canvas id="chart" height="120" style="width:100%" aria-label="نشاطك خلال 14 يوماً"></canvas>
+      </section>
+      <section class="card"><h2>🎯 نقاط الضعف</h2>
+      ${d.weak.length ? `<div class="table-wrap"><table class="t"><thead><tr><th>الموضوع</th><th>الإتقان</th><th></th></tr></thead><tbody>
+      ${d.weak.map((w) => `<tr><td>${esc(w.label_ar)} <span class="muted small no">${esc(w.label_no || '')}</span><div class="small muted">${w.attempts} محاولات · ${w.openMistakes} أخطاء مفتوحة</div></td><td><div class="progress" style="min-width:70px"><i style="width:${w.mastery}%;background:var(--bad)"></i></div> ${w.mastery}%</td><td><a class="btn small ${w.required ? 'danger' : ''}" href="#/practice/${esc(w.tag)}">تدرّب</a>${w.grammar ? ` <a class="btn small" href="#/grammar/${esc(w.grammar)}">الشرح</a>` : ''}</td></tr>`).join('')}
+      </tbody></table></div>` : '<p class="muted">لم أكتشف نقاط ضعف بعد. حلّ تمارين أكثر وسأتابعك.</p>'}
       </section>
     </div>
-    <section class="card"><h2>🎯 نقاط الضعف</h2>
-      ${d.weak.length ? `<div class="table-wrap"><table class="t"><thead><tr><th>الموضوع</th><th>الإتقان</th><th>محاولات</th><th>أخطاء مفتوحة</th><th></th></tr></thead><tbody>
-      ${d.weak.map((w) => `<tr><td>${esc(w.label_ar)} <span class="muted small no">${esc(w.label_no || '')}</span></td><td><div class="progress" style="min-width:80px"><i style="width:${w.mastery}%;background:var(--bad)"></i></div> ${w.mastery}%</td><td>${w.attempts}</td><td>${w.openMistakes}</td><td><a class="btn small ${w.required ? 'danger' : ''}" href="#/practice/${esc(w.tag)}">تدرّب</a>${w.grammar ? ` <a class="btn small" href="#/grammar/${esc(w.grammar)}">الشرح</a>` : ''}</td></tr>`).join('')}
-      </tbody></table></div>` : '<p class="muted">لم أكتشف نقاط ضعف بعد. حلّ تمارين أكثر وسأتابعك.</p>'}
-    </section>
     ${d.exams.length ? `<section class="card"><h2>⏱️ آخر الامتحانات</h2>${d.exams.map((x) => `<div class="row"><span>${esc(x.result.exam || x.exam_id)}</span><span class="small muted">${esc(String(x.finished_at || '').slice(0, 10))}</span><span class="spacer"></span><span class="badge ${x.result.passed ? 'ok' : 'bad'}">${x.result.pct}% · ${esc(x.result.level || '')}</span></div>`).join('')}</section>` : ''}`);
   GET('/stats').then((s) => drawChart($('#chart'), s.days)).catch(() => {});
-  return '🏠 لوحة التحكم';
+  return '🏠 الرئيسية';
 }
 function drawChart(cv, days) {
   if (!cv || !days?.length) return;
@@ -201,23 +222,31 @@ async function viewDiagnostic(view) {
 
 // ---------------------------------------------------------------- learning path
 const ST_IC = { locked: '🔒', open: '▶️', in_progress: '⏳', completed: '✅' };
-async function viewPath(view) {
+async function viewPath(view, query) {
   const { chapters } = await GET('/curriculum');
-  html(view, `<section class="card"><h1>🗺️ مسار الدروس</h1><p class="muted">مبني على فصول الكتاب بالترتيب (أرقام الصفحات بجانب كل درس). يُفتح الدرس التالي عندما تُنهي كل تمارين الدرس الحالي بنسبة 70% أو أكثر.</p></section>
+  const want = Number(query?.get('c')) || 0;
+  html(view, `<section class="page-head"><h1>🗺️ مسار الدروس</h1><p class="muted">الكتاب كله بالترتيب: 15 فصلاً، وكل درس عليه أرقام صفحاته. يُفتح الدرس التالي عندما تُنهي تمارين الدرس الحالي بنسبة 70% أو أكثر. الملخصات مفتوحة دائماً.</p></section>
     ${chapters.map((c) => {
       const done = c.lessons.filter((l) => l.state === 'completed').length;
       const open = c.lessons.some((l) => l.state !== 'locked');
-      return `<details class="card path-chapter" ${open && done < c.lessons.length ? 'open' : ''}>
-        <summary><h2 style="display:inline">${c.emoji || '📗'} ${c.no}. <span class="no">${esc(c.title)}</span> – ${esc(c.title_ar)}</h2>
-        <div class="row small muted"><span>📄 ص ${esc(c.pages || '')}</span><span>${done}/${c.lessons.length} مكتمل</span>${(c.grammar || []).map((g) => `<a class="badge primary" href="#/grammar/${esc(g)}">📘 ${esc(g)}</a>`).join('')}</div>
-        <div class="progress"><i style="width:${(done / c.lessons.length) * 100}%"></i></div></summary>
-        ${c.theme_ar ? `<p class="small">${esc(c.theme_ar)}</p>` : ''}
-        <div class="path-lessons">${c.lessons.map((l) => `<a class="lesson-row ${l.state === 'locked' ? 'locked' : ''}" href="${l.state === 'locked' ? 'javascript:void 0' : '#/lesson/' + esc(l.id)}" data-locked="${l.state === 'locked' ? 1 : ''}">
-          <span class="ic">${l.emoji || '📄'}</span><span><b>${esc(l.id)}</b> <span class="no">${esc(l.title)}</span><br><span class="small muted">${esc(l.title_ar)} · ص ${l.page}${l.pageEnd && l.pageEnd !== l.page ? '–' + l.pageEnd : ''}</span></span>
-          <span class="spacer"></span>${l.answered ? `<span class="small muted">${l.answered}/${l.total} · ${pct(l.score)}</span>` : ''}<span class="st" title="${l.state}">${ST_IC[l.state]}</span></a>`).join('')}</div>
+      const isOpen = want ? want === c.no : open && done < c.lessons.length;
+      return `<details class="chapter" id="ch-${c.no}" ${isOpen ? 'open' : ''} style="--ch:${chColor(c.no)[0]};--ch2:${chColor(c.no)[1]}">
+        <summary><div class="ch-cover">${chapterCover(c)}</div><div class="ch-info">
+          <div class="small muted">الفصل ${c.no} · ص ${esc((c.pages || []).join('–'))}</div>
+          <h2>${esc(c.title_ar)}</h2><div class="no muted" lang="nb">${esc(c.title)}</div>
+          <div class="row small"><span>${done}/${c.lessons.length} دروس مكتملة</span><div class="progress" style="flex:1;min-width:80px"><i style="width:${(done / c.lessons.length) * 100}%"></i></div></div>
+          <div class="row small"><a class="badge" href="#/summary?c=${c.no}">📖 ملخص صفحات الفصل</a>${(c.grammar || []).map((g) => `<a class="badge primary" href="#/grammar/${esc(g)}">📘 ${esc(content.grammarById.get(g)?.title_ar || g)}</a>`).join('')}</div>
+        </div></summary>
+        ${c.theme_ar ? `<p class="small ch-theme">${esc(c.theme_ar)}</p>` : ''}
+        <ol class="timeline">${c.lessons.map((l) => `<li class="st-${l.state}"><a href="${l.state === 'locked' ? 'javascript:void 0' : '#/lesson/' + esc(l.id)}" data-locked="${l.state === 'locked' ? 1 : ''}">
+          <span class="dot">${l.state === 'completed' ? '✓' : l.state === 'locked' ? '🔒' : esc(l.id.split('.')[1])}</span>
+          <span class="ic">${l.emoji || '📄'}</span>
+          <span class="t"><b>${esc(l.id)}</b> <span class="no" lang="nb">${esc(l.title)}</span><br><span class="small muted">${esc(l.title_ar)} · ص ${l.page}${l.pageEnd && l.pageEnd !== l.page ? '–' + l.pageEnd : ''}</span></span>
+          <span class="spacer"></span>${l.answered ? `<span class="small muted">${l.answered}/${l.total} · ${pct(l.score)}</span>` : ''}${l.state === 'open' || l.state === 'in_progress' ? '<span class="badge primary">ابدأ ←</span>' : ''}</a></li>`).join('')}</ol>
       </details>`;
     }).join('')}`);
-  view.addEventListener('click', (e) => { if (e.target.closest('[data-locked="1"]')) toast('🔒 هذا الدرس مقفل: أكمل الدرس السابق أولاً (كل التمارين بنسبة 70% على الأقل).'); });
+  view.addEventListener('click', (e) => { if (e.target.closest('[data-locked="1"]')) toast('🔒 هذا الدرس مقفل: أكمل الدرس السابق أولاً (كل التمارين بنسبة 70% على الأقل). يمكنك قراءة ملخص صفحاته من «ملخص الكتاب».'); });
+  if (want) setTimeout(() => $('#ch-' + want)?.scrollIntoView({ block: 'start' }), 60);
   return '🗺️ مسار الدروس';
 }
 
@@ -230,18 +259,21 @@ async function viewLesson(view, id, tab = 'book') {
     throw e;
   }
   const L = d.lesson;
-  const tabs = [['book', `📖 صفحات الكتاب (ص ${L.page}${L.pageEnd && L.pageEnd !== L.page ? '–' + L.pageEnd : ''})`], ['text', '📄 ملخص مع ترجمة'], ['vocab', `🧠 المفردات (${L.vocab?.length || 0})`], ['expr', '💬 التعابير'], ['ex', `✏️ التمارين (${L.exercises.length})`], ['speak', '🗣️ تحدّث']];
+  const tabs = [['book', `📖 ملخص وصفحات الكتاب`], ['text', '📄 نص الدرس مع ترجمة'], ['vocab', `🧠 المفردات (${L.vocab?.length || 0})`], ['expr', '💬 التعابير'], ['ex', `✏️ التمارين (${L.exercises.length})`], ['speak', '🗣️ تحدّث']];
   const answered = Object.keys(d.scores || {}).length;
   html(view, `
-    <section class="card">
-      <div class="row small muted"><a href="#/path">🗺️ المسار</a><span>›</span><span>الفصل ${d.chapter.no}: <span class="no">${esc(d.chapter.title)}</span></span><span class="spacer"></span><span>📄 الكتاب ص ${L.page}${L.pageEnd && L.pageEnd !== L.page ? '–' + L.pageEnd : ''}</span></div>
-      <h1>${L.emoji || '📗'} <span class="no">${esc(L.id)} ${esc(L.title)}</span></h1>
-      <p class="muted">${esc(L.title_ar)}</p>
+    <section class="lesson-head" style="--ch:${chColor(d.chapter.no)[0]};--ch2:${chColor(d.chapter.no)[1]}">
+      <div class="lh-art">${chapterCover({ ...(content.chapters.find((c) => c.no === d.chapter.no) || {}), no: d.chapter.no, emoji: L.emoji || '📗' })}</div>
+      <div class="lh-text">
+      <div class="row small crumbs"><a href="#/path?c=${d.chapter.no}">🗺️ الفصل ${d.chapter.no}: ${esc(d.chapter.title_ar)}</a><span class="spacer"></span><span class="pill">📄 الكتاب ص ${L.page}${L.pageEnd && L.pageEnd !== L.page ? '–' + L.pageEnd : ''}</span></div>
+      <h1><span class="no" lang="nb">${esc(L.id)} ${esc(L.title)}</span></h1>
+      <p class="lh-ar">${esc(L.title_ar)}</p>
       ${L.summary_ar ? `<p>${esc(L.summary_ar)}</p>` : ''}
       ${L.goals_ar?.length ? `<details><summary>🎯 أهداف الدرس</summary><ul>${L.goals_ar.map((g) => `<li>${esc(g)}</li>`).join('')}</ul></details>` : ''}
       <div class="row"><span class="small">التمارين: ${answered}/${L.exercises.length}</span><div class="progress" style="flex:1"><i id="lprog" style="width:${(answered / L.exercises.length) * 100}%"></i></div>
       ${d.state.state === 'completed' ? '<span class="badge ok">✅ مكتمل</span>' : ''}</div>
       ${d.chapter.grammar?.length ? `<div class="row small">قواعد الفصل: ${d.chapter.grammar.map((g) => `<a class="badge primary" href="#/grammar/${esc(g.id)}">📘 ${esc(g.title_ar || g.id)}</a>`).join('')}</div>` : ''}
+      </div>
     </section>
     <div class="tabs" role="tablist">${tabs.map(([k, l]) => `<button role="tab" data-tab="${k}" class="${k === tab ? 'active' : ''}">${l}</button>`).join('')}</div>
     <div id="ltab"></div>
