@@ -4,6 +4,7 @@ import { initCaps, caps } from './caps.js';
 import { loadStore, persist } from './store.js';
 import * as V from './views.js';
 import * as W from './views2.js';
+import { lessonBookPages, bookView } from './bookui.js';
 
 export const state = { user: null, dash: null };
 
@@ -11,6 +12,7 @@ export const state = { user: null, dash: null };
 const NAV = [
   ['#/', '🏠', 'لوحة التحكم'],
   ['#/path', '🗺️', 'مسار الدروس'],
+  ['#/book', '📚', 'كتابي (الصفحات الحقيقية)'],
   ['#/grammar', '📘', 'القواعد'],
   ['#/reading', '📖', 'القراءة'],
   ['#/writing', '✍️', 'الكتابة'],
@@ -66,6 +68,7 @@ const routes = [
   [/^\/mistakes$/, W.mistakes],
   [/^\/chat$/, W.chat],
   [/^\/settings$/, W.settings],
+  [/^\/book$/, bookView],
 ];
 let cleanup = null;
 export function onLeave(fn) { cleanup = fn; }
@@ -214,7 +217,7 @@ async function viewPath(view) {
 }
 
 // ---------------------------------------------------------------- lesson
-async function viewLesson(view, id, tab = 'text') {
+async function viewLesson(view, id, tab = 'book') {
   let d;
   try { d = await GET('/lessons/' + encodeURIComponent(id)); }
   catch (e) {
@@ -222,7 +225,7 @@ async function viewLesson(view, id, tab = 'text') {
     throw e;
   }
   const L = d.lesson;
-  const tabs = [['text', '📄 النص'], ['vocab', `🧠 المفردات (${L.vocab?.length || 0})`], ['expr', '💬 التعابير'], ['book', '📚 صفحات الكتاب'], ['ex', `✏️ التمارين (${L.exercises.length})`], ['speak', '🗣️ تحدّث']];
+  const tabs = [['book', `📖 صفحات الكتاب (ص ${L.page}${L.pageEnd && L.pageEnd !== L.page ? '–' + L.pageEnd : ''})`], ['text', '📄 ملخص مع ترجمة'], ['vocab', `🧠 المفردات (${L.vocab?.length || 0})`], ['expr', '💬 التعابير'], ['ex', `✏️ التمارين (${L.exercises.length})`], ['speak', '🗣️ تحدّث']];
   const answered = Object.keys(d.scores || {}).length;
   html(view, `
     <section class="card">
@@ -246,12 +249,12 @@ async function viewLesson(view, id, tab = 'text') {
     if (k === 'text') return lessonText(el, L);
     if (k === 'vocab') return vocabCards(el, L.vocab || []);
     if (k === 'expr') return expressions(el, L.expressions || []);
-    if (k === 'book') return bookPages(el, d.book, L);
+    if (k === 'book') return lessonBookPages(el, L);
     if (k === 'ex') return lessonExercises(el, L, d);
     if (k === 'speak') return speakingPractice(el, L.speaking?.length ? L.speaking : (L.text || []).slice(0, 6));
   };
   $('.tabs', view).onclick = (e) => { const b = e.target.closest('[data-tab]'); if (b) show(b.dataset.tab); };
-  show(tabs.some((t) => t[0] === tab) ? tab : 'text');
+  show(tabs.some((t) => t[0] === tab) ? tab : 'book');
   return `📗 <span class="no">${esc(L.id)} ${esc(L.title)}</span>`;
 }
 const nextBtn = (n) => !n ? '<span class="badge ok">🏁 آخر درس في المسار</span>' : n.state === 'locked' ? `<span class="btn" aria-disabled="true" title="أكمل تمارين هذا الدرس أولاً">🔒 الدرس التالي ${esc(n.id)}</span>` : `<a class="btn primary" href="#/lesson/${esc(n.id)}">الدرس التالي ${esc(n.id)} ←</a>`;

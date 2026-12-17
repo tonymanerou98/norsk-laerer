@@ -221,3 +221,7 @@ table.slots { direction: ltr; font-family: var(--font-no); }
 
 @media print { #sidebar, #topbar { display: none; } }
 @media (prefers-reduced-motion: reduce) { * { transition: none !important; animation: none !important; } }
+
+.book-canvas { width: 100%; height: auto; border-radius: 10px; border: 1px solid var(--border); background: #fff; display: block; }
+.book-open { text-align: center; }
+.book-page .grid-2 { align-items: start; }

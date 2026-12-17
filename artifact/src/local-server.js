@@ -183,8 +183,11 @@ function dashboard() {
 // ================================================================ helpers
 function findExercise(id) {
   if (content.exercise.has(id)) return content.exercise.get(id);
+  const m = /^book:p(\d+)#/.exec(id);
+  if (m) return S.booknotes.find((n) => String(n.id) === m[1])?.exercises?.find((e) => e.id === id) || null;
   return S.gen.find((e) => e.id === id) || null;
 }
+export const tagList = () => Object.keys(content.tags);
 
 async function evaluateWriting(taskId, text, source) {
   const task = content.writingById.get(taskId);
@@ -252,6 +255,7 @@ on('POST', '/answer', async ({ b }) => {
   if (kind === 'lesson') progress = updateItemProgress('lesson', ref, content.lessonById.get(ref).exercises.map((e) => e.id));
   if (kind === 'grammar') progress = updateItemProgress('grammar', ref, content.grammarById.get(ref).exercises.map((e) => e.id));
   if (kind === 'reading') progress = updateItemProgress('reading', ref, content.readingById.get(ref).questions.map((e) => e.id));
+  if (kind === 'book') { const n = S.booknotes.find((x) => 'p' + x.id === ref); if (n?.exercises) progress = updateItemProgress('book', ref, n.exercises.map((e) => e.id)); }
   let remedial = null;
   if (result.score < 0.6 && ex.tag) { const n = openMistakeCount(ex.tag); if (n >= 3) remedial = { tag: ex.tag, count: n, label_ar: content.tags[ex.tag]?.ar || ex.tag }; }
   return { ...result, correct: result.score >= 0.6, progress, remedial, grammarLink: content.tags[ex.tag]?.grammar || null };
@@ -484,6 +488,33 @@ on('POST', '/pronunciation/feedback', async ({ b }) => {
   if (ai.aiAvailable() && heard && local.score < 1 && !String(id || '').startsWith('pair:')) { try { aiFb = await ai.pronunciationFeedback({ target, heard }); } catch { /* optional */ } }
   logAttempt({ kind: 'pron', ref: 'pron', exerciseId: String(id || target).slice(0, 100), tag: 'pronunciation', score: local.score, keepScore: false });
   return { ...local, ai: aiFb };
+});
+
+// ---- the learner's own book: Claude's reading of each page, kept privately per learner
+on('GET', '/booknotes/:page', ({ p }) => {
+  const n = S.booknotes.find((x) => String(x.id) === p[0]);
+  if (!n) return { note: null };
+  return { note: { ...n, exercises: (n.exercises || []).map(publicExercise) }, scores: itemScores('book', 'p' + n.id) };
+});
+on('POST', '/booknotes/:page', ({ p, b }) => {
+  const id = Number(p[0]); if (!(id > 0)) fail(400, 'صفحة غير صالحة');
+  let n = S.booknotes.find((x) => x.id === id);
+  if (!n) { n = { id, created_at: nowStr() }; S.booknotes.push(n); }
+  if (b.explain) n.explain = b.explain;
+  if (b.exercises) {
+    n.exercises = b.exercises.filter((e) => e && e.q && e.answer && ['mcq', 'tf', 'fill', 'translate', 'order'].includes(e.type)).map((e, i) => {
+      const x = { type: e.type, q: String(e.q), q_ar: String(e.q_ar || ''), answer: String(e.answer), explain_ar: String(e.explain_ar || ''), tag: content.tags[e.tag] ? e.tag : 'reading', id: `book:p${id}#${i + 1}` };
+      if (e.accept?.length) x.accept = e.accept.map(String);
+      if (e.type === 'tf') x.options = ['Riktig', 'Galt'];
+      else if (e.options?.length) x.options = e.options.map(String);
+      if (e.type === 'order' && !x.options) x.options = x.answer.split(/\s+/);
+      if (e.type === 'mcq' && !x.options?.includes(x.answer)) return null;
+      return x;
+    }).filter(Boolean);
+    delete S.progress['book|p' + id]; delete S.scores['book|p' + id];
+  }
+  n.updated_at = nowStr(); saveItem('booknotes', n);
+  return { ok: true };
 });
 
 on('GET', '/stats', () => ({ days: Object.entries(S.days).sort((a, b) => (a[0] < b[0] ? -1 : 1)).slice(-30).map(([d, v]) => ({ d, n: v.n, avg: v.n ? v.sum / v.n : 0 })) }));
