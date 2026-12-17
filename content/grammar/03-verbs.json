@@ -1,5 +1,5 @@
 {
-  "id": "verbs", "order": 3, "tag": "verb_tense", "level": "A2–B1", "chapter": 2, "bookPages": [34, 224],
+  "id": "verbs", "order": 3, "tag": "verb_tense", "level": "B1", "chapter": 2, "bookPages": [34, 224],
   "title": "Verb – presens, preteritum og perfektum", "title_ar": "تصريف الأفعال: المضارع والماضي والتام",
   "intro_ar": "الفعل النرويجي لا يتغيّر مع الفاعل (jeg/du/han/vi كلهم: jobber). المهم هو الزمن. هناك أربع مجموعات للأفعال المنتظمة، وأفعال شاذة يجب حفظها.",
   "sections": [

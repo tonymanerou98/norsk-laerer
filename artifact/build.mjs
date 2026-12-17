@@ -10,7 +10,7 @@ const C = path.join(root, 'content');
 const rd = (f) => JSON.parse(fs.readFileSync(f, 'utf8'));
 const dir = (d) => fs.readdirSync(path.join(C, d)).filter((x) => x.endsWith('.json')).sort((a, b) => parseInt(a) - parseInt(b)).map((f) => rd(path.join(C, d, f)));
 const content = {
-  chapters: dir('chapters'), grammar: dir('grammar'),
+  chapters: dir('chapters'), grammar: dir('grammar'), summaries: dir('summaries').flat(),
   ...Object.fromEntries(['reading', 'writing', 'exams', 'diagnostic', 'pronunciation', 'tags', 'dictionary'].map((k) => [k, rd(path.join(C, k + '.json'))])),
 };
 fs.writeFileSync(path.join(here, 'src', 'content.json'), JSON.stringify(content));

@@ -225,3 +225,13 @@ table.slots { direction: ltr; font-family: var(--font-no); }
 .book-canvas { width: 100%; height: auto; border-radius: 10px; border: 1px solid var(--border); background: #fff; display: block; }
 .book-open { text-align: center; }
 .book-page .grid-2 { align-items: start; }
+
+/* book summaries */
+.sum-page h3 { font-size: 1.05rem; }
+.sum-text { line-height: 1.9; margin: .6rem 0; }
+.sum-words { display: flex; flex-wrap: wrap; gap: .4rem; margin: .4rem 0; }
+.sum-w { font-family: inherit; text-align: start; }
+.sum-g span { font-family: var(--font-no), inherit; }
+.sum-ch { text-decoration: none; color: inherit; align-items: center; gap: .8rem; }
+.sum-ch:hover { border-color: var(--primary); }
+.sum-lesson > summary { cursor: pointer; }

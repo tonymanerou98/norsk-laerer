@@ -21,6 +21,7 @@ export function loadContent() {
   content.diagnostic = RAW.diagnostic;
   content.pronunciation = RAW.pronunciation;
   content.tags = RAW.tags;
+  content.summaries = RAW.summaries || [];
 
   // give every exercise a stable id and remember where it lives
   content.exercise = new Map();

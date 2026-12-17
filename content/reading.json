@@ -1,5 +1,5 @@
 {"texts":[
-{"id":"r01","title":"En vanlig dag for Ahmed","title_ar":"يوم عادي لأحمد","level":"A2","emoji":"🌅","topic_ar":"الحياة اليومية والعمل","sentences":[
+{"id":"r01","title":"En vanlig dag for Ahmed","title_ar":"يوم عادي لأحمد","level":"B1","emoji":"🌅","topic_ar":"الحياة اليومية والعمل","sentences":[
 {"no":"Ahmed er 34 år og kommer fra Syria.","ar":"أحمد عمره 34 سنة ومن سوريا."},
 {"no":"Han har bodd i Trondheim i tre år sammen med kona og to barn.","ar":"يسكن في تروندهايم منذ ثلاث سنوات مع زوجته وطفلين."},
 {"no":"Hver morgen står han opp klokka seks.","ar":"كل صباح يستيقظ في السادسة.","p":true},
@@ -26,7 +26,7 @@
 {"type":"fill","q":"Ahmed har bodd i Trondheim i ___ år.","q_ar":"يسكن أحمد في تروندهايم منذ ___ سنوات.","answer":"tre","accept":["3"],"explain_ar":"i tre år.","tag":"reading"},
 {"type":"open","q":"Hvorfor går Ahmed på norskkurs? Svar med en hel setning.","q_ar":"لماذا يحضر أحمد دورة اللغة؟ أجب بجملة كاملة.","answer":"","reference":"Han går på norskkurs fordi han vil jobbe som elektriker og bestå norskprøven.","keywords":["fordi|for","elektriker|norskprøven|B1"],"explain_ar":"الجواب في جملة «Derfor går han på norskkurs» — السبب ما قبلها: يريد العمل كهربائياً.","tag":"reading"}]},
 
-{"id":"r02","title":"Dugnad i borettslaget","title_ar":"العمل التطوعي في جمعية السكن","level":"A2","emoji":"🧹","topic_ar":"السكن والجيران والثقافة النرويجية","sentences":[
+{"id":"r02","title":"Dugnad i borettslaget","title_ar":"العمل التطوعي في جمعية السكن","level":"B1","emoji":"🧹","topic_ar":"السكن والجيران والثقافة النرويجية","sentences":[
 {"no":"Til alle beboere i Solbakken borettslag!","ar":"إلى جميع سكان جمعية سولباكن السكنية!"},
 {"no":"Lørdag 4. mai klokka 10–14 er det vårdugnad.","ar":"يوم السبت 4 مايو من 10 إلى 14 سيكون العمل التطوعي الربيعي.","p":true},
 {"no":"Vi skal rydde søppel, male benkene og plante blomster foran inngangen.","ar":"سنجمع القمامة ونطلي المقاعد ونزرع الزهور أمام المدخل."},

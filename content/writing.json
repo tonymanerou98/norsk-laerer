@@ -1,5 +1,5 @@
 {"tasks":[
-{"id":"w01","type":"email","type_ar":"بريد إلكتروني غير رسمي","level":"A2","title":"E-post til en venn","title_ar":"بريد إلكتروني إلى صديق","emoji":"📧","minutes":25,"minWords":80,"maxWords":120,
+{"id":"w01","type":"email","type_ar":"بريد إلكتروني غير رسمي","level":"B1","title":"E-post til en venn","title_ar":"بريد إلكتروني إلى صديق","emoji":"📧","minutes":25,"minWords":80,"maxWords":120,
 "prompt":"Du har nettopp flyttet til en ny leilighet. Skriv en e-post til en venn.","prompt_ar":"انتقلت للتو إلى شقة جديدة. اكتب بريداً إلكترونياً إلى صديق.",
 "points":["Fortell om leiligheten","Hvordan er nabolaget?","Hva gjør du i fritiden nå?","Inviter vennen på besøk"],"points_ar":["احكِ عن الشقة","كيف هو الحي؟","ماذا تفعل في وقت فراغك الآن؟","ادعُ صديقك للزيارة"],
 "structure_ar":["التحية: Hei …!","جملة افتتاحية: Takk for sist / Nå har jeg flyttet …","فقرة لكل نقطة من النقاط الأربع","الختام: Håper vi ses snart! + Hilsen/Klem + الاسم"],

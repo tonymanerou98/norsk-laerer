@@ -3,6 +3,7 @@ import { $, $$, esc, html, GET, POST, toast, errorBox, renderExercises, pct } fr
 import { book, openBook, pdfPagesFor, printedFor, renderPage, explainPage, pageExercises, onBookChange } from './book.js';
 import { tagList } from './local-server.js';
 import { content } from './content.js';
+import { lessonSummaryHTML, wireSpeak } from './summaries.js';
 
 /** "Open my book" card. Calls onOpen after the PDF is ready. */
 export function bookOpener(el, onOpen) {
@@ -81,11 +82,14 @@ async function pageSection(pdfPage) {
 }
 
 /** Lesson tab: the real pages of the lesson. */
-export function lessonBookPages(el, L) {
+export function lessonBookPages(outer, L) {
+  html(outer, `${lessonSummaryHTML(L)}<div class="bk-real"></div>`);
+  wireSpeak(outer);
+  const el = $('.bk-real', outer);
   const range = `${L.page}${L.pageEnd && L.pageEnd !== L.page ? '–' + L.pageEnd : ''}`;
   if (!book.doc) {
     html(el, `<div class="alert">📖 هذا الدرس = <b>الصفحات ${range}</b> في كتابك.</div><div class="bk-opener"></div>`);
-    bookOpener($('.bk-opener', el), () => lessonBookPages(el, L));
+    bookOpener($('.bk-opener', el), () => lessonBookPages(outer, L));
     return;
   }
   const printed = []; for (let p = L.page; p <= (L.pageEnd || L.page); p++) printed.push(p);

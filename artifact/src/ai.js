@@ -64,7 +64,7 @@ const exerciseSchema = obj({
 export async function correctWriting({ task, text, level = 'B1' }) {
   const schema = obj({
     score: num,
-    cefr: S('string', { enum: ['A1', 'A2', 'A2+', 'B1', 'B1+', 'B2', 'B2+', 'C1'] }),
+    cefr: S('string', { enum: ['B1-', 'B1', 'B1+', 'B2', 'B2+', 'C1'] }),
     criteria: obj({ task: num, vocabulary: num, grammar: num, structure: num, coherence: num }),
     criteria_comments_ar: obj({ task: str, vocabulary: str, grammar: str, structure: str, coherence: str }),
     corrections: arr(obj({
@@ -93,7 +93,7 @@ ${text}
 Instructions:
 1. Find EVERY grammatical, spelling, word-order, preposition and vocabulary error. One entry per error sentence/phrase in "corrections": "original" = the student's exact sentence or phrase, "corrected" = corrected version, "corrected_ar" = Arabic translation of the corrected sentence, "explanation_ar" = why it is wrong (in Arabic, name the rule simply), "cause_ar" = in Arabic, the likely reason THIS learner made the mistake (e.g. transfer from Arabic word order or grammar, confusion with English, over-generalising a Norwegian rule, a spelling-by-ear habit) and a short tip to avoid it, "rule" = short Norwegian rule name (e.g. "V2-regelen", "inversjon", "adjektiv samsvarsbøyning").
 2. Score each criterion 0–10 (task fulfilment, vocabulary, grammar, sentence structure, coherence/cohesion) with Arabic comments. "score" = overall 0–100.
-3. Estimate the CEFR level honestly in the Norskprøven scale (A2, B1, B2...).
+3. Estimate the CEFR level honestly in the Norskprøven scale B1-/B1/B1+/B2/B2+/C1 (use B1- for any text below B1; never output A1 or A2).
 4. "corrected_text" = the student's text with minimal corrections only.
 5. "b2_version" = a rewritten model text at B2 level that keeps the student's ideas, using richer connectors (dessuten, derimot, likevel, på den ene siden...), varied sentence structure and precise vocabulary. "b2_version_ar" = its Arabic translation. "b2_notes_ar" = 3–6 notes explaining in Arabic what makes the rewrite B2.
 6. strengths_ar / improve_ar: concrete points in Arabic. summary_ar: 2–3 encouraging sentences in Arabic.

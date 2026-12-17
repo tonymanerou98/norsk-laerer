@@ -123,14 +123,15 @@ function reviewCard(card, quality) {
   const due = new Date(Date.now() + (interval === 0 ? 10 * 60e3 : interval * 864e5)).toISOString().replace('T', ' ').slice(0, 19);
   return { ease, interval, reps, lapses, due };
 }
-const LEVELS = ['A1', 'A2', 'B1', 'B2'];
+const LEVELS = ['B1-', 'B1', 'B2'];
+const normLevel = (l) => { l = String(l || '').replace('+', ''); return /^A/.test(l) ? 'B1-' : /^C/.test(l) ? 'B2' : l; };
 function estimateLevel() {
   const evidence = [];
-  if (S.profile.diagnostic) evidence.push(S.profile.diagnostic.level);
-  for (const w of [...S.writings].reverse().filter((x) => x.cefr).slice(0, 3)) evidence.push(w.cefr.replace('+', ''));
-  for (const e of [...S.exams].reverse().filter((x) => x.result).slice(0, 3)) if (e.result.level) evidence.push(e.result.level);
+  if (S.profile.diagnostic) evidence.push(normLevel(S.profile.diagnostic.level));
+  for (const w of [...S.writings].reverse().filter((x) => x.cefr).slice(0, 3)) evidence.push(normLevel(w.cefr));
+  for (const e of [...S.exams].reverse().filter((x) => x.result).slice(0, 3)) if (e.result.level) evidence.push(normLevel(e.result.level));
   const idx = evidence.map((l) => LEVELS.indexOf(l)).filter((i) => i >= 0);
-  if (!idx.length) return S.profile.level || null;
+  if (!idx.length) return S.profile.level ? normLevel(S.profile.level) : null;
   return LEVELS[Math.round(idx.reduce((a, b) => a + b, 0) / idx.length)];
 }
 
@@ -164,7 +165,7 @@ function dashboard() {
   const weakOptional = weak.find((w) => !w.required);
   if (weakOptional) plan.push({ type: 'remedial', title_ar: `نقطة ضعف: ${weakOptional.label_ar} (${weakOptional.mastery}%)`, href: `#/practice/${encodeURIComponent(weakOptional.tag)}`, priority: 5 });
   const lvl = level || 'B1';
-  const nextReading = content.reading.texts.find((t) => !t.examOnly && reading[t.id]?.status !== 'completed' && (lvl === 'B2' || t.level.startsWith('B1') || t.level.startsWith('A2')));
+  const nextReading = content.reading.texts.find((t) => !t.examOnly && reading[t.id]?.status !== 'completed' && (lvl === 'B2' || t.level.startsWith('B1')));
   if (nextReading) plan.push({ type: 'reading', title_ar: `قراءة: ${nextReading.title} (${nextReading.level})`, href: `#/reading/${nextReading.id}`, priority: 6 });
   const lastWriting = S.writings[S.writings.length - 1];
   if (!lastWriting || Date.now() - new Date(lastWriting.created_at.replace(' ', 'T') + 'Z') > 3 * 864e5) plan.push({ type: 'writing', title_ar: 'مهمة كتابة (مرة كل 2–3 أيام)', href: '#/writing', priority: 7 });
@@ -342,8 +343,9 @@ on('POST', '/diagnostic/submit', async ({ b }) => {
     details.push({ id: q.id, score: r.score, correct_answer: r.correct_answer, explain_ar: r.explain_ar });
   }
   const pct = (a) => a.reduce((x, y) => x + y, 0) / a.length;
-  let level = 'A1';
-  for (const l of ['A2', 'B1', 'B2']) { const prevOk = level === (l === 'A2' ? 'A1' : l === 'B1' ? 'A2' : 'B1'); if (prevOk && byLevel[l] && pct(byLevel[l]) >= 0.6) level = l; }
+  let level = 'B1-';
+  if (byLevel.B1 && pct(byLevel.B1) >= 0.6) level = 'B1';
+  if (level === 'B1' && byLevel.B2 && pct(byLevel.B2) >= 0.6) level = 'B2';
   const levelScores = Object.fromEntries(Object.entries(byLevel).map(([k, v]) => [k, Math.round(pct(v) * 100)]));
   const weakTags = Object.entries(byTag).filter(([, v]) => pct(v) < 0.6).map(([t]) => ({ tag: t, ar: content.tags[t]?.ar || t, grammar: content.tags[t]?.grammar || null }));
   const data = { level, levelScores, weakTags, details, date: new Date().toISOString() };
@@ -396,7 +398,7 @@ on('POST', '/exams/session/:sid/finish', async ({ p, b }) => {
     }
   }
   const pct = max ? total / max : 0;
-  const level = exam.level === 'B2' ? (pct >= 0.7 ? 'B2' : pct >= 0.45 ? 'B1' : 'A2') : (pct >= 0.7 ? 'B1' : pct >= 0.45 ? 'A2' : 'A1');
+  const level = exam.level === 'B2' ? (pct >= 0.7 ? 'B2' : pct >= 0.45 ? 'B1' : 'B1-') : (pct >= 0.7 ? 'B1' : 'B1-');
   const result = { exam: exam.title, pct: Math.round(pct * 100), level, passed: pct >= 0.7, late, parts, finished: new Date().toISOString() };
   s.finished_at = nowStr(); s.answers = answers; s.result = result; saveItem('exams', s);
   return result;

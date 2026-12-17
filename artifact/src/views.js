@@ -99,7 +99,7 @@ export async function practice(view, tag, query) {
 // ================================================================ READING
 export async function readingList(view) {
   const { texts } = await GET('/reading');
-  html(view, `<section class="card"><h1>📖 القراءة</h1><p class="muted">نصوص من A2 إلى B2 بالترتيب. لكل نص: ترجمة جملة بجملة، صوت، مفردات، وأسئلة (اختيار، صح/خطأ، فهم الفكرة الرئيسية والتفاصيل، إجابة مكتوبة) تُصحّح بالعربية.</p></section>
+  html(view, `<section class="card"><h1>📖 القراءة</h1><p class="muted">نصوص من B1 إلى B2 بالترتيب. لكل نص: ترجمة جملة بجملة، صوت، مفردات، وأسئلة (اختيار، صح/خطأ، فهم الفكرة الرئيسية والتفاصيل، إجابة مكتوبة) تُصحّح بالعربية.</p></section>
     <div class="grid" style="grid-template-columns:repeat(auto-fill,minmax(260px,1fr))">${texts.map((t) => `<a class="card link" href="#/reading/${esc(t.id)}">
       <div class="row">${LV(t.level)}<span class="spacer"></span>${STATUS_B(t.status, t.score)}</div>
       <h3>${esc(t.emoji || '📄')} <span class="no">${esc(t.title)}</span></h3><div class="muted">${esc(t.title_ar)}</div><div class="small muted">${esc(t.topic_ar || '')} · ${t.words} كلمة</div></a>`).join('')}</div>

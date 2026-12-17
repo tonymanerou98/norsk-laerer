@@ -5,6 +5,8 @@ import { loadStore, persist } from './store.js';
 import * as V from './views.js';
 import * as W from './views2.js';
 import { lessonBookPages, bookView } from './bookui.js';
+import { summaryView } from './summaries.js';
+import { content } from './content.js';
 
 export const state = { user: null, dash: null };
 
@@ -12,6 +14,7 @@ export const state = { user: null, dash: null };
 const NAV = [
   ['#/', '🏠', 'لوحة التحكم'],
   ['#/path', '🗺️', 'مسار الدروس'],
+  ['#/summary', '📖', 'ملخص الكتاب (كل الصفحات)'],
   ['#/book', '📚', 'كتابي (الصفحات الحقيقية)'],
   ['#/grammar', '📘', 'القواعد'],
   ['#/reading', '📖', 'القراءة'],
@@ -69,6 +72,7 @@ const routes = [
   [/^\/chat$/, W.chat],
   [/^\/settings$/, W.settings],
   [/^\/book$/, bookView],
+  [/^\/summary$/, summaryView],
 ];
 let cleanup = null;
 export function onLeave(fn) { cleanup = fn; }
@@ -172,7 +176,7 @@ async function viewDiagnostic(view) {
   const d = await GET('/diagnostic');
   html(view, `<section class="card"><h1>🎯 اختبار تحديد المستوى</h1><p>${nl2br(d.intro_ar)}</p>
     ${d.previous ? `<div class="alert ok">آخر نتيجة: <b>${esc(d.previous.level)}</b> (${esc(String(d.previous.date || '').slice(0, 10))}). يمكنك إعادة الاختبار في أي وقت.</div>` : ''}
-    <p class="small muted">${d.questions.length} سؤالاً من A1 إلى B2. أجب بصدق ولا تخمّن عشوائياً – اترك السؤال فارغاً إن لم تعرف.</p></section>
+    <p class="small muted">${d.questions.length} سؤالاً من B1 إلى B2. أجب بصدق ولا تخمّن عشوائياً – اترك السؤال فارغاً إن لم تعرف.</p></section>
     <div id="dq"></div><div class="row"><button class="btn primary" id="dsend">✅ أنهِ الاختبار واعرف مستواك</button><span class="small muted" id="dcount"></span></div><div id="dres"></div>`);
   const { answers } = renderExercises($('#dq'), d.questions, { mode: 'collect' });
   const upd = () => ($('#dcount').textContent = `أجبت عن ${Object.values(answers).filter((v) => v != null && v !== '' && !(Array.isArray(v) && v.some((x) => !x))).length} من ${d.questions.length}`);
@@ -221,7 +225,7 @@ async function viewLesson(view, id, tab = 'book') {
   let d;
   try { d = await GET('/lessons/' + encodeURIComponent(id)); }
   catch (e) {
-    if (e.status === 403) { html(view, `<div class="card empty"><h2>🔒 الدرس ${esc(id)} مقفل</h2><p>${esc(e.message)}</p>${e.body?.previous ? `<a class="btn primary" href="#/lesson/${esc(e.body.previous)}">اذهب إلى الدرس ${esc(e.body.previous)}</a>` : ''}</div>`); return '🔒'; }
+    if (e.status === 403) { html(view, `<div class="card empty"><h2>🔒 الدرس ${esc(id)} مقفل</h2><p>${esc(e.message)}</p>${e.body?.previous ? `<a class="btn primary" href="#/lesson/${esc(e.body.previous)}">اذهب إلى الدرس ${esc(e.body.previous)}</a>` : ''} ${content.lessonById.get(id) ? `<a class="btn" href="#/summary?p=${content.lessonById.get(id).page}">📖 اقرأ ملخص صفحات هذا الدرس</a>` : ''}</div>`); return '🔒'; }
     throw e;
   }
   const L = d.lesson;
